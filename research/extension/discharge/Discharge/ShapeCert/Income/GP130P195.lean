@@ -1,0 +1,277 @@
+import Discharge.ShapeCert.Income.Coverage
+import Discharge.ShapeCert.Charts.Atlas
+import Discharge.ShapeCert.Income.Stream
+import Mathlib.Tactic.Eval
+
+namespace Witsenhausen.Anchor.Discharge.ShapeCert.Income.GP130P195
+
+set_option maxHeartbeats 400000000
+set_option maxRecDepth 32000
+set_option exponentiation.threshold 1024
+
+private def heights : ℕ := eval% ([
+        0x0000078be878b9f78b2678a81789b0788bd787a17866878513783a5782217808,
+        0xf77eee77d4077b89779ce7780d7764b77487772c37710176f4176d8476bca76a,
+        0x1576865766b87651276370761d47603e75eae75d2375b9e75a1e758a57573175,
+        0x5c275459752f5751967503d74ee974d9a74c4f74b0a749c97488d74755746227,
+        0x44f3743c8742a17417e7406073f4573e2d73d1a73c0a73afe739f5738ef737ed,
+        0x736ed735f1734f8734027330f7321e731317304672f5e72e7972d9672cb672bd,
+        0x872afc72a237294c72878727a5726d5726077253b72471723aa722e472220721,
+        0x5e7209e71fdf71f2371e6871daf71cf871c4271b8e71adc71a2b7197c718ce71,
+        0x82271777716ce716267157f714da7143771395712f471254711b6711187107c7,
+        0x0fe270f4870eb070e1970d8370cee70c5b70bc870b3670aa670a1770988708fb,
+        0x7086f707e370759706d070647705c070539704b47042f703ab70328702a67022,
+        0x5701a570125700a7700296ffac6ff306feb46fe396fdc06fd466fcce6fc566fb,
+        0xdf6fb696faf46fa7f6fa0b6f9986f9256f8b36f8426f7d16f7616f6f16f6836f,
+        0x6156f5a76f53a6f4ce6f4626f3f76f38d6f3236f2ba6f2516f1e96f1816f11a6,
+        0xf0b46f04e6efe96ef846ef1f6eebc6ee586edf56ed936ed326ecd06ec6f6ec0f,
+        0x6ebaf6eb506eaf16ea936ea356e9d86e97b6e91e6e8c26e8666e80b6e7b16e75,
+        0x66e6fc6e6a36e64a6e5f16e5996e5416e4ea6e4936e43c6e3e66e3906e33b6e2,
+        0xe66e2926e23d6e1e96e1966e1436e0f06e09e6e04c6dffa6dfa96df586df076d,
+        0xeb76de676de186ddc86dd7a6dd2b6dcdd6dc8f6dc416dbf46dba76db5b6db0f6,
+        0xdac36da776da2c6d9e16d9966d94c6d9026d8b86d86e6d8256d7dc6d7946d74b,
+        0x6d7036d6bb6d6746d62d6d5e66d59f6d5596d5136d4cd6d4876d4426d3fd6d3b,
+        0x86d3746d3306d2ec6d2a86d2656d2216d1df6d19c6d1596d1176d0d56d0946d0,
+        0x526d0116cfd06cf8f6cf4f6cf0e6cece6ce8f6ce4f6ce106cdd16cd926cd536c,
+        0xd156ccd66cc986cc5b6cc1d6cbe06cba36cb666cb296caed6cab06ca746ca386,
+        0xc9fd6c9c16c9866c94b6c9106c8d66c89b6c8616c8276c7ed6c7b36c77a6c741,
+        0x6c7086c6cf6c6966c65e6c6256c5ed6c5b56c57e6c5466c50f6c4d86c4a16c46,
+        0xa6c4336c3fd6c3c66c3906c35a6c3246c2ef6c2b96c2846c24f6c21a6c1e66c1,
+        0xb16c17d6c1486c1146c0e06c0ad6c0796c0466c0126bfdf6bfac6bf7a6bf476b,
+        0xf156bee26beb06be7e6be4d6be1b6bde96bdb86bd876bd566bd256bcf46bcc36,
+        0xbc936bc636bc336bc036bbd36bba36bb736bb446bb156bae66bab76ba886ba59,
+        0x6ba2a6b9fc6b9ce6b9a06b9726b9446b9166b8e86b8bb6b88d6b8606b8336b80,
+        0x66b7d96b7ad6b7806b7546b7286b6fb6b6cf6b6a36b6786b64c6b6216b5f56b5,
+        0xca6b59f6b5746b5496b51e6b4f46b4c96b49f6b4746b44a6b4206b3f66b3cd6b,
+        0x3a36b3796b3506b3276b2fd6b2d46b2ab6b2836b25a6b2316b2096b1e06b1b86,
+        0xb1906b1686b1406b1186b0f16b0c96b0a16b07a6b0536b02c6b0056afde6afb7,
+        0x6af906af6a6af436af1d6aef76aed06aeaa6ae846ae5f6ae396ae136adee6adc,
+        0x86ada36ad7e6ad596ad346ad0f6acea6acc56aca16ac7c6ac586ac336ac0f6ab,
+        0xeb6abc76aba36ab7f6ab5c6ab386ab156aaf16aace6aaab6aa876aa646aa416a,
+        0xa1f6a9fc6a9d96a9b76a9946a9726a9506a92d6a90b6a8e96a8c86a8a66a8846,
+        0xa8626a8416a81f6a7fe6a7dd6a7bc6a79b6a77a6a7596a7386a7176a6f76a6d6,
+        0x6a6b66a6956a6756a6556a6356a6156a5f56a5d56a5b56a5966a5766a5576a53,
+        0x76a5186a4f96a4d96a4ba6a49b6a47d6a45e6a43f6a4206a4026a3e36a3c56a3,
+        0xa76a3886a36a6a34c6a32e6a3106a2f26a2d56a2b76a2996a27c6a25f6a2416a,
+        0x2246a2076a1ea6a1cd6a1b06a1936a1766a1596a13d6a1206a1046a0e76a0cb6,
+        0xa0af6a0936a0776a05b6a03f6a0236a00769feb69fd069fb469f9969f7d69f62,
+        0x69f4769f2b69f1069ef569eda69ec069ea569e8a69e6f69e5569e3a69e2069e0,
+        0x569deb69dd169db769d9d69d8369d6969d4f69d3569d1b69d0269ce869ccf69c,
+        0xb569c9c69c8369c6a69c5069c3769c1e69c0569bed69bd469bbb69ba269b8a69,
+        0xb7169b5969b4069b2869b1069af869ae069ac869ab069a9869a8069a6869a506,
+        0x9a3969a2169a0a699f2699db699c4699ad699956997e69967699506993969923,
+        0x6990c698f5698df698c8698b16989b698856986e69858698426982c698166980,
+        0x0697ea697d4697be697a9697936977d69768697526973d6972869712696fd696,
+        0xe8696d3696be696a9696946967f6966b69656696416962d6961869604695ef69,
+        0x5db695c7695b36959e6958a69576695626954f6953b695276951369500694ec6,
+        0x94d9694c5694b26949e6948b6947869465694526943f6942c6941969406693f3,
+        0x693e0693ce693bb693a96939669384693716935f6934d6933a69328693166930,
+        0x4692f2692e0692cf692bd692ab69299692886927669265692536924269231692,
+        0x206920e691fd691ec691db691ca691b9691a9691986918769176691666915569,
+        0x14569134691246911469103690f3690e3690d3690c3690b3690a369093690836,
+        0x90746906469054690456903569026690176900768ff868fe968fda68fca68fbb,
+        0x68fac68f9e68f8f68f8068f7168f6268f5468f4568f3768f2868f1a68f0b68ef,
+        0xd68eef68ee168ed268ec468eb668ea868e9a68e8d68e7f68e7168e6368e5668e,
+        0x4868e3b68e2d68e2068e1268e0568df868deb68dde68dd168dc468db768daa68,
+        0xd9d68d9068d8368d7768d6a68d5e68d5168d4568d3868d2c68d2068d1368d076,
+        0x8cfb68cef68ce368cd768ccb68cbf68cb468ca868c9c68c9168c8568c7968c6e,
+        0x68c6368c5768c4c68c4168c3668c2b68c1f68c1468c0a68bff68bf468be968bd,
+        0xe68bd468bc968bbf68bb468baa68b9f68b9568b8b68b8068b7668b6c68b6268b,
+        0x5868b4e68b4468b3a68b3168b2768b1d68b1468b0a68b0168af768aee68ae568,
+        0xadb68ad268ac968ac068ab768aae68aa568a9c68a9368a8a68a8268a7968a716,
+        0x8a6868a6068a5768a4f68a4668a3e68a3668a2e68a2668a1e68a1668a0e68a06,
+        0x689fe689f7689ef689e7689e0689d8689d1689c9689c2689bb689b3689ac689a,
+        0x56899e689976899068989689826897c689756896e68968689616895b68954689,
+        0x4e68948689416893b689356892f68929689236891d68917689116890c6890668,
+        0x900688fb688f5688f0688eb688e5688e0688db688d6688d1688cc688c7688c26,
+        0x88bd688b8688b3688af688aa688a6688a16889d6889868894688906888c68887,
+        0x688836887f6887b6887868874688706886c6886968865688616885e6885b6885,
+        0x768854688516884e6884b6884768845688426883f6883c688396883768834688,
+        0x316882f6882d6882a688286882668824688216881f6881d6881c6881a6881868,
+        0x816688146881368811688106880e6880d6880c6880b6880a6880868807688066,
+        0x8806688056880468803688036880268802688016880168801688006880068800
+    ] : List ℕ).foldl (fun a b => (a <<< 256)+b) 0
+
+private def middles : ℕ := eval% ([
+        0x78bf478bc378b6278ad378a18789367882d78703785bc7845a782e17815677fb,
+        0xc77e1477c6277aa9778eb7772977566773a2771df7701e76e6076ca476aed769,
+        0x3a7678c765e37643f762a07610775f7475de675c5e75adc7595f757e97567775,
+        0x50c753a575244750e874f9174e4074cf374bab74a687492a747f0746ba745897,
+        0x445c743337420f740ee73fd173eb873da373c9173b8373a78739717386d7376c,
+        0x7366e735747347c7338873296731a7730bb72fd272eeb72e0772d2572c4672b6,
+        0x972a8f729b7728e17280e7273d7266e725a1724d67240d7234672281721be720,
+        0xfd7203e71f8171ec571e0b71d5371c9c71be871b3471a83719d3719247187771,
+        0x7cc7172271679715d27152d71488713e571344712a37120471167710ca7102f7,
+        0x0f9570efc70e6470dce70d3870ca470c1170b7f70aee70a5e709cf70941708b5,
+        0x708297079e707147068b706037057c704f670471703ed7036a702e770266701e,
+        0x570165700e6700686ffea6ff6d6fef26fe776fdfc6fd836fd0a6fc926fc1b6fb,
+        0xa46fb2e6fab96fa456f9d16f95e6f8ec6f87a6f8096f7996f7296f6ba6f64c6f,
+        0x5de6f5716f5046f4986f42d6f3c26f3586f2ee6f2856f21d6f1b56f14e6f0e76,
+        0xf0816f01b6efb66ef516eeed6ee8a6ee276edc46ed626ed016eca06ec3f6ebdf,
+        0x6eb806eb216eac26ea646ea066e9a96e94c6e8f06e8946e8396e7de6e7836e72,
+        0x96e6d06e6766e61d6e5c56e56d6e5166e4be6e4686e4116e3bb6e3666e3116e2,
+        0xbc6e2676e2136e1c06e16c6e1196e0c76e0756e0236dfd16df806df306dedf6d,
+        0xe8f6de3f6ddf06dda16dd526dd046dcb66dc686dc1b6dbce6db816db356dae86,
+        0xda9d6da516da066d9bb6d9716d9266d8dd6d8936d84a6d8016d7b86d76f6d727,
+        0x6d6df6d6986d6506d6096d5c26d57c6d5366d4f06d4aa6d4656d4206d3db6d39,
+        0x66d3526d30e6d2ca6d2866d2436d2006d1bd6d17b6d1386d0f66d0b46d0736d0,
+        0x316cff06cfb06cf6f6cf2e6ceee6ceae6ce6f6ce2f6cdf06cdb16cd726cd346c,
+        0xcf56ccb76cc796cc3c6cbfe6cbc16cb846cb476cb0b6cace6ca926ca566ca1a6,
+        0xc9df6c9a46c9686c92e6c8f36c8b86c87e6c8446c80a6c7d06c7976c75d6c724,
+        0x6c6eb6c6b26c67a6c6416c6096c5d16c5996c5626c52a6c4f36c4bc6c4856c44,
+        0xe6c4186c3e16c3ab6c3756c33f6c30a6c2d46c29f6c26a6c2356c2006c1cb6c1,
+        0x976c1626c12e6c0fa6c0c76c0936c05f6c02c6bff96bfc66bf936bf606bf2e6b,
+        0xefc6bec96be976be656be346be026bdd16bd9f6bd6e6bd3d6bd0c6bcdc6bcab6,
+        0xbc7b6bc4b6bc1b6bbeb6bbbb6bb8b6bb5c6bb2c6bafd6bace6ba9f6ba706ba42,
+        0x6ba136b9e56b9b76b9896b95b6b92d6b8ff6b8d26b8a46b8776b84a6b81d6b7f,
+        0x06b7c36b7966b76a6b73e6b7116b6e56b6b96b68e6b6626b6366b60b6b5e06b5,
+        0xb46b5896b55e6b5346b5096b4de6b4b46b4896b45f6b4356b40b6b3e16b3b86b,
+        0x38e6b3656b33b6b3126b2e96b2c06b2976b26e6b2466b21d6b1f56b1cc6b1a46,
+        0xb17c6b1546b12c6b1046b0dd6b0b56b08e6b0666b03f6b0186aff16afca6afa4,
+        0x6af7d6af566af306af0a6aee36aebd6ae976ae716ae4c6ae266ae006addb6adb,
+        0x66ad906ad6b6ad466ad216acfc6acd76acb36ac8e6ac6a6ac456ac216abfd6ab,
+        0xd96abb56ab916ab6d6ab4a6ab266ab036aadf6aabc6aa996aa766aa536aa306a,
+        0xa0d6a9eb6a9c86a9a56a9836a9616a93f6a91c6a8fa6a8d86a8b76a8956a8736,
+        0xa8526a8306a80f6a7ed6a7cc6a7ab6a78a6a7696a7486a7286a7076a6e66a6c6,
+        0x6a6a56a6856a6656a6456a6256a6056a5e56a5c56a5a56a5866a5666a5476a52,
+        0x76a5086a4e96a4ca6a4ab6a48c6a46d6a44e6a4306a4116a3f36a3d46a3b66a3,
+        0x976a3796a35b6a33d6a31f6a3016a2e46a2c66a2a86a28b6a26d6a2506a2336a,
+        0x2156a1f86a1db6a1be6a1a16a1846a1686a14b6a12e6a1126a0f66a0d96a0bd6,
+        0xa0a16a0856a0696a04d6a0316a01569ff969fdd69fc269fa669f8b69f7069f54,
+        0x69f3969f1e69f0369ee869ecd69eb269e9769e7d69e6269e4869e2d69e1369df,
+        0x869dde69dc469daa69d9069d7669d5c69d4269d2869d0f69cf569cdc69cc269c,
+        0xa969c8f69c7669c5d69c4469c2b69c1269bf969be069bc769baf69b9669b7e69,
+        0xb6569b4d69b3469b1c69b0469aec69ad469abc69aa469a8c69a7469a5c69a456,
+        0x9a2d69a16699fe699e7699cf699b8699a16998a699736995c699456992e69917,
+        0x69900698ea698d3698bd698a6698906987a698636984d69837698216980b697f,
+        0x5697df697c9697b46979e69788697736975d69748697326971d69708696f3696,
+        0xde696c9696b46969f6968a69675696606964c69637696226960e695fa695e569,
+        0x5d1695bd695a969594695806956c6955869545695316951d69509694f6694e26,
+        0x94cf694bb694a869495694816946e6945b6944869435694226940f693fc693ea,
+        0x693d7693c4693b26939f6938d6937a693686935669344693316931f6930d692f,
+        0xb692e9692d8692c6692b4692a2692916927f6926e6925c6924b6923969228692,
+        0x1769206691f5691e4691d3691c2691b1691a06918f6917f6916e6915d6914d69,
+        0x13d6912c6911c6910c690fb690eb690db690cb690bb690ab6909b6908b6907c6,
+        0x906c6905c6904d6903d6902e6901e6900f6900068ff068fe168fd268fc368fb4,
+        0x68fa568f9668f8768f7868f6a68f5b68f4c68f3e68f2f68f2168f1368f0468ef,
+        0x668ee868eda68ecb68ebd68eaf68ea168e9468e8668e7868e6a68e5d68e4f68e,
+        0x4168e3468e2768e1968e0c68dff68df168de468dd768dca68dbd68db068da368,
+        0xd9668d8a68d7d68d7068d6468d5768d4b68d3e68d3268d2668d1968d0d68d016,
+        0x8cf568ce968cdd68cd168cc568cb968cae68ca268c9668c8b68c7f68c7468c68,
+        0x68c5d68c5268c4668c3b68c3068c2568c1a68c0f68c0468bf968bee68be468bd,
+        0x968bce68bc468bb968baf68ba468b9a68b9068b8568b7b68b7168b6768b5d68b,
+        0x5368b4968b3f68b3668b2c68b2268b1968b0f68b0568afc68af368ae968ae068,
+        0xad768ace68ac468abb68ab268aa968aa068a9868a8f68a8668a7d68a7568a6c6,
+        0x8a6468a5b68a5368a4b68a4268a3a68a3268a2a68a2268a1a68a1268a0a68a02,
+        0x689fa689f3689eb689e3689dc689d4689cd689c6689be689b7689b0689a9689a,
+        0x26899b689946898d689866897f68978689726896b689646895e6895768951689,
+        0x4b689446893e68938689326892c68926689206891a689146890f689096890368,
+        0x8fe688f8688f3688ed688e8688e3688dd688d8688d3688ce688c9688c4688bf6,
+        0x88bb688b6688b1688ac688a8688a36889f6889a68896688926888e6888a68885,
+        0x688816887d6887968876688726886e6886a6886768863688606885c688596885,
+        0x6688526884f6884c688496884668843688406883d6883b688386883568833688,
+        0x306882e6882b68829688276882568822688206881e6881c6881b688196881768,
+        0x8156881468812688116880f6880e6880d6880b6880a688096880868807688066,
+        0x8805688046880468803688026880268801688016880168800688006880068800
+    ] : List ℕ).foldl (fun a b => (a <<< 256)+b) 0
+
+private def grid := tile 130 195
+
+private def matrix : ℕ → ℕ → ℕ
+    | 0, 0 => eval% (column (codes grid (probes heights) 0 0) - 1)
+    | 1, 0 => eval% (column (codes grid (probes heights) 1 0) - 1)
+    | 1, 1 => eval% (column (codes grid (probes heights) 1 1) - 1)
+    | 2, 0 => eval% (column (codes grid (probes heights) 2 0) - 1)
+    | 2, 1 => eval% (column (codes grid (probes heights) 2 1) - 1)
+    | 2, 2 => eval% (column (codes grid (probes heights) 2 2) - 1)
+    | 3, 0 => eval% (column (codes grid (probes heights) 3 0) - 1)
+    | 3, 1 => eval% (column (codes grid (probes heights) 3 1) - 1)
+    | 3, 2 => eval% (column (codes grid (probes heights) 3 2) - 1)
+    | 3, 3 => eval% (column (codes grid (probes heights) 3 3) - 1)
+    | 4, 0 => eval% (column (codes grid (probes heights) 4 0) - 1)
+    | 4, 1 => eval% (column (codes grid (probes heights) 4 1) - 1)
+    | 4, 2 => eval% (column (codes grid (probes heights) 4 2) - 1)
+    | 4, 3 => eval% (column (codes grid (probes heights) 4 3) - 1)
+    | 4, 4 => eval% (column (codes grid (probes heights) 4 4) - 1)
+    | 5, 0 => eval% (column (codes grid (probes heights) 5 0) - 1)
+    | 5, 1 => eval% (column (codes grid (probes heights) 5 1) - 1)
+    | 5, 2 => eval% (column (codes grid (probes heights) 5 2) - 1)
+    | 5, 3 => eval% (column (codes grid (probes heights) 5 3) - 1)
+    | 5, 4 => eval% (column (codes grid (probes heights) 5 4) - 1)
+    | 5, 5 => eval% (column (codes grid (probes heights) 5 5) - 1)
+    | _, _ => 0
+
+private def raw := totalPlane (fun i => variance grid i (probes middles i)) 10 0
+
+private def speedTable : Plane := ⟨
+    ⟨eval% raw.c.a,eval% raw.c.b,eval% raw.c.c,eval% raw.c.d⟩,
+    ⟨eval% raw.x.a,eval% raw.x.b,eval% raw.x.c,eval% raw.x.d⟩,
+    ⟨eval% raw.y.a,eval% raw.y.b,eval% raw.y.c,eval% raw.y.d⟩⟩
+
+def ledger : Ledger := ⟨matrix,speedTable⟩
+
+private theorem heights_ok :
+        checkHeight grid (reachTick 130 195) matrix (probes heights) = true := by
+    rw [← Stream.tested_eq]
+    decide +kernel
+
+private theorem speed_ok : checkVariance grid speedTable (probes middles) = true := by
+    rw [← Stream.varianceTest_eq]
+    decide +kernel
+
+theorem valid : ledger.Valid 130 195 :=
+    ⟨by decide +kernel,⟨_,heights_ok⟩,⟨_,speed_ok⟩⟩
+
+theorem paid031 : Done (Earns Charts.extra .split₁ .third true)
+        .split₁ .third true 130 195 :=
+    scanned valid (by decide +kernel)
+
+theorem paid041 : Done (Earns Charts.extra .split₁ .fourth true)
+        .split₁ .fourth true 130 195 :=
+    scanned valid (by decide +kernel)
+
+theorem paid141 : Done (Earns Charts.extra .split₂ .fourth true)
+        .split₂ .fourth true 130 195 :=
+    scanned valid (by decide +kernel)
+
+theorem paid231 : Done (Earns Charts.extra .double₁ .third true)
+        .double₁ .third true 130 195 :=
+    scanned valid (by decide +kernel)
+
+theorem paid241 : Done (Earns Charts.extra .double₁ .fourth true)
+        .double₁ .fourth true 130 195 :=
+    scanned valid (by decide +kernel)
+
+private theorem range331_0 : Slice (Earns Charts.extra .double₂ .third true)
+        .double₂ .third true 130 195 132608 133567 :=
+    scanned valid (by decide +kernel)
+
+private theorem range331_1 : Slice (Earns Charts.extra .double₂ .third true)
+        .double₂ .third true 130 195 133568 133631 :=
+    scanned valid (by decide +kernel)
+
+theorem paid331 : Done (Earns Charts.extra .double₂ .third true)
+        .double₂ .third true 130 195 :=
+    (Slice.join 133567
+        range331_0
+        range331_1)
+
+theorem paid341 : Done (Earns Charts.extra .double₂ .fourth true)
+        .double₂ .fourth true 130 195 :=
+    scanned valid (by decide +kernel)
+
+private theorem range430_0 : Slice (Earns Charts.extra .late₁ .third false)
+        .late₁ .third false 130 195 132608 133567 :=
+    scanned valid (by decide +kernel)
+
+private theorem range430_1 : Slice (Earns Charts.extra .late₁ .third false)
+        .late₁ .third false 130 195 133568 133631 :=
+    scanned valid (by decide +kernel)
+
+theorem paid430 : Done (Earns Charts.extra .late₁ .third false)
+        .late₁ .third false 130 195 :=
+    (Slice.join 133567
+        range430_0
+        range430_1)
+
+end Witsenhausen.Anchor.Discharge.ShapeCert.Income.GP130P195

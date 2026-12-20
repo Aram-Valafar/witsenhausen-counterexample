@@ -1,0 +1,18 @@
+import Discharge.ShapeCert.Charts.Crossing
+
+namespace Witsenhausen.Anchor.Discharge.ShapeCert.Charts.Crossing
+
+open Transform.Fixed.Recurrence
+
+set_option maxHeartbeats 80000000
+set_option maxRecDepth 32768
+
+theorem T061 : Span 7808 7936 := by
+    apply certify 7808 7 (rateData% "T061.bin")
+    apply together <;>
+    apply together <;>
+    apply together <;>
+    apply together <;>
+    decide +kernel
+
+end Witsenhausen.Anchor.Discharge.ShapeCert.Charts.Crossing

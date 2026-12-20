@@ -1,0 +1,18 @@
+import Discharge.ShapeCert.Charts.Crossing
+
+namespace Witsenhausen.Anchor.Discharge.ShapeCert.Charts.Crossing
+
+open Transform.Fixed.Recurrence
+
+set_option maxHeartbeats 80000000
+set_option maxRecDepth 32768
+
+theorem T015 : Span 1920 2048 := by
+    apply certify 1920 7 (rateData% "T015.bin")
+    apply together <;>
+    apply together <;>
+    apply together <;>
+    apply together <;>
+    decide +kernel
+
+end Witsenhausen.Anchor.Discharge.ShapeCert.Charts.Crossing

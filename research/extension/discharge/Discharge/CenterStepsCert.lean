@@ -1,0 +1,814 @@
+import Discharge.CenterStepsCert.Sound
+import Discharge.CenterStepsCert.D122
+import Discharge.CenterStepsCert.D123
+import Discharge.CenterStepsCert.D124
+import Discharge.CenterStepsCert.D125
+import Discharge.CenterStepsCert.D126
+import Discharge.CenterStepsCert.D127
+import Discharge.CenterStepsCert.D128
+import Discharge.CenterStepsCert.D129
+import Discharge.CenterStepsCert.D130
+import Discharge.CenterStepsCert.D131
+import Discharge.CenterStepsCert.D132
+import Discharge.CenterStepsCert.D133
+import Discharge.CenterStepsCert.D134
+import Discharge.CenterStepsCert.D135
+import Discharge.CenterStepsCert.D136
+import Discharge.CenterStepsCert.D137
+import Discharge.CenterStepsCert.D138
+import Discharge.CenterStepsCert.D139
+import Discharge.CenterStepsCert.D140
+import Discharge.CenterStepsCert.D141
+import Discharge.CenterStepsCert.D142
+import Discharge.CenterStepsCert.D143
+import Discharge.CenterStepsCert.D144
+import Discharge.CenterStepsCert.D145
+import Discharge.CenterStepsCert.D146
+import Discharge.CenterStepsCert.D147
+import Discharge.CenterStepsCert.D148
+import Discharge.CenterStepsCert.D149
+import Discharge.CenterStepsCert.D150
+import Discharge.CenterStepsCert.D151
+import Discharge.CenterStepsCert.D152
+import Discharge.CenterStepsCert.D153
+import Discharge.CenterStepsCert.D154
+import Discharge.CenterStepsCert.D155
+import Discharge.CenterStepsCert.D156
+import Discharge.CenterStepsCert.D157
+import Discharge.CenterStepsCert.D158
+import Discharge.CenterStepsCert.D159
+import Discharge.CenterStepsCert.D160
+import Discharge.CenterStepsCert.D161
+import Discharge.CenterStepsCert.D162
+import Discharge.CenterStepsCert.D163
+import Discharge.CenterStepsCert.D164
+import Discharge.CenterStepsCert.D165
+import Discharge.CenterStepsCert.D166
+import Discharge.CenterStepsCert.D167
+import Discharge.CenterStepsCert.D168
+import Discharge.CenterStepsCert.D169
+import Discharge.CenterStepsCert.D170
+import Discharge.CenterStepsCert.D171
+import Discharge.CenterStepsCert.D172
+import Discharge.CenterStepsCert.D173
+import Discharge.CenterStepsCert.D174
+import Discharge.CenterStepsCert.D175
+import Discharge.CenterStepsCert.D176
+import Discharge.CenterStepsCert.D177
+import Discharge.CenterStepsCert.D178
+import Discharge.CenterStepsCert.D179
+import Discharge.CenterStepsCert.D180
+import Discharge.CenterStepsCert.D181
+import Discharge.CenterStepsCert.D182
+import Discharge.CenterStepsCert.D183
+import Discharge.CenterStepsCert.D184
+import Discharge.CenterStepsCert.D185
+import Discharge.CenterStepsCert.D186
+import Discharge.CenterStepsCert.D187
+import Discharge.CenterStepsCert.D188
+import Discharge.CenterStepsCert.D189
+import Discharge.CenterStepsCert.D190
+import Discharge.CenterStepsCert.D191
+import Discharge.CenterStepsCert.D192
+import Discharge.CenterStepsCert.D193
+import Discharge.CenterStepsCert.D194
+import Discharge.CenterStepsCert.D195
+import Discharge.CenterStepsCert.D196
+import Discharge.CenterStepsCert.D197
+import Discharge.CenterStepsCert.D198
+import Discharge.CenterStepsCert.D199
+import Discharge.CenterStepsCert.D200
+import Discharge.CenterStepsCert.D201
+import Discharge.CenterStepsCert.D202
+import Discharge.CenterStepsCert.D203
+import Discharge.CenterStepsCert.D204
+import Discharge.CenterStepsCert.D205
+import Discharge.CenterStepsCert.D206
+import Discharge.CenterStepsCert.D207
+import Discharge.CenterStepsCert.D208
+import Discharge.CenterStepsCert.D209
+import Discharge.CenterStepsCert.D210
+import Discharge.CenterStepsCert.D211
+import Discharge.CenterStepsCert.D212
+import Discharge.CenterStepsCert.D213
+import Discharge.CenterStepsCert.D214
+import Discharge.CenterStepsCert.D215
+import Discharge.CenterStepsCert.D216
+import Discharge.CenterStepsCert.D217
+import Discharge.CenterStepsCert.D218
+import Discharge.CenterStepsCert.D219
+import Discharge.CenterStepsCert.D220
+import Discharge.CenterStepsCert.D221
+import Discharge.CenterStepsCert.D222
+import Discharge.CenterStepsCert.D223
+import Discharge.CenterStepsCert.D224
+import Discharge.CenterStepsCert.D225
+import Discharge.CenterStepsCert.D226
+import Discharge.CenterStepsCert.D227
+import Discharge.CenterStepsCert.D228
+import Discharge.CenterStepsCert.D229
+import Discharge.CenterStepsCert.D230
+import Discharge.CenterStepsCert.D231
+import Discharge.CenterStepsCert.D232
+import Discharge.CenterStepsCert.D233
+import Discharge.CenterStepsCert.D234
+import Discharge.CenterStepsCert.D235
+import Discharge.CenterStepsCert.D236
+import Discharge.CenterStepsCert.D237
+import Discharge.CenterStepsCert.D238
+import Discharge.CenterStepsCert.D239
+import Discharge.CenterStepsCert.D240
+import Discharge.CenterStepsCert.D241
+import Discharge.CenterStepsCert.D242
+import Discharge.CenterStepsCert.D243
+import Discharge.CenterStepsCert.D244
+import Discharge.CenterStepsCert.D245
+import Discharge.CenterStepsCert.D246
+import Discharge.CenterStepsCert.D247
+import Discharge.CenterStepsCert.D248
+import Discharge.CenterStepsCert.D249
+import Discharge.CenterStepsCert.D250
+import Discharge.CenterStepsCert.D251
+import Discharge.CenterStepsCert.D252
+import Discharge.CenterStepsCert.D253
+import Discharge.CenterStepsCert.D254
+import Discharge.CenterStepsCert.D255
+import Discharge.CenterStepsCert.D256
+import Discharge.CenterStepsCert.D257
+import Discharge.CenterStepsCert.D258
+import Discharge.CenterStepsCert.D259
+import Discharge.CenterStepsCert.D260
+import Discharge.CenterStepsCert.D261
+import Discharge.CenterStepsCert.D262
+import Discharge.CenterStepsCert.D263
+import Discharge.CenterStepsCert.D264
+import Discharge.CenterStepsCert.D265
+import Discharge.CenterStepsCert.D266
+import Discharge.CenterStepsCert.D267
+import Discharge.CenterStepsCert.D268
+import Discharge.CenterStepsCert.D269
+import Discharge.CenterStepsCert.D270
+import Discharge.CenterStepsCert.D271
+import Discharge.CenterStepsCert.D272
+import Discharge.CenterStepsCert.D273
+import Discharge.CenterStepsCert.D274
+import Discharge.CenterStepsCert.D275
+import Discharge.CenterStepsCert.D276
+import Discharge.CenterStepsCert.D277
+import Discharge.CenterStepsCert.D278
+import Discharge.CenterStepsCert.D279
+import Discharge.CenterStepsCert.D280
+import Discharge.CenterStepsCert.D281
+import Discharge.CenterStepsCert.D282
+import Discharge.CenterStepsCert.D283
+import Discharge.CenterStepsCert.D284
+import Discharge.CenterStepsCert.D285
+import Discharge.CenterStepsCert.D286
+import Discharge.CenterStepsCert.D287
+import Discharge.CenterStepsCert.D288
+import Discharge.CenterStepsCert.D289
+import Discharge.CenterStepsCert.D290
+import Discharge.CenterStepsCert.D291
+import Discharge.CenterStepsCert.D292
+import Discharge.CenterStepsCert.D293
+import Discharge.CenterStepsCert.D294
+import Discharge.CenterStepsCert.D295
+import Discharge.CenterStepsCert.D296
+import Discharge.CenterStepsCert.D297
+import Discharge.CenterStepsCert.D298
+import Discharge.CenterStepsCert.D299
+import Discharge.CenterStepsCert.D300
+import Discharge.CenterStepsCert.D301
+import Discharge.CenterStepsCert.D302
+import Discharge.CenterStepsCert.D303
+import Discharge.CenterStepsCert.D304
+import Discharge.CenterStepsCert.D305
+import Discharge.CenterStepsCert.D306
+import Discharge.CenterStepsCert.D307
+import Discharge.CenterStepsCert.D308
+import Discharge.CenterStepsCert.D309
+import Discharge.CenterStepsCert.D310
+import Discharge.CenterStepsCert.D311
+import Discharge.CenterStepsCert.D312
+import Discharge.CenterStepsCert.D313
+import Discharge.CenterStepsCert.D314
+import Discharge.CenterStepsCert.D315
+import Discharge.CenterStepsCert.D316
+import Discharge.CenterStepsCert.D317
+import Discharge.CenterStepsCert.D318
+import Discharge.CenterStepsCert.D319
+import Discharge.CenterStepsCert.D320
+import Discharge.CenterStepsCert.D321
+import Discharge.CenterStepsCert.D322
+import Discharge.CenterStepsCert.D323
+import Discharge.CenterStepsCert.D324
+import Discharge.CenterStepsCert.D325
+import Discharge.CenterStepsCert.D326
+import Discharge.CenterStepsCert.D327
+import Discharge.CenterStepsCert.D328
+import Discharge.CenterStepsCert.D329
+import Discharge.CenterStepsCert.D330
+import Discharge.CenterStepsCert.D331
+import Discharge.CenterStepsCert.D332
+import Discharge.CenterStepsCert.D333
+import Discharge.CenterStepsCert.D334
+import Discharge.CenterStepsCert.D335
+import Discharge.CenterStepsCert.D336
+import Discharge.CenterStepsCert.D337
+import Discharge.CenterStepsCert.D338
+import Discharge.CenterStepsCert.D339
+import Discharge.CenterStepsCert.D340
+import Discharge.CenterStepsCert.D341
+import Discharge.CenterStepsCert.D342
+import Discharge.CenterStepsCert.D343
+import Discharge.CenterStepsCert.D344
+import Discharge.CenterStepsCert.D345
+import Discharge.CenterStepsCert.D346
+import Discharge.CenterStepsCert.D347
+import Discharge.CenterStepsCert.D348
+import Discharge.CenterStepsCert.D349
+import Discharge.CenterStepsCert.D350
+import Discharge.CenterStepsCert.D351
+import Discharge.CenterStepsCert.D352
+import Discharge.CenterStepsCert.D353
+import Discharge.CenterStepsCert.D354
+import Discharge.CenterStepsCert.D355
+import Discharge.CenterStepsCert.D356
+import Discharge.CenterStepsCert.D357
+import Discharge.CenterStepsCert.D358
+import Discharge.CenterStepsCert.D359
+import Discharge.CenterStepsCert.D360
+import Discharge.CenterStepsCert.D361
+import Discharge.CenterStepsCert.D362
+import Discharge.CenterStepsCert.D363
+import Discharge.CenterStepsCert.D364
+import Discharge.CenterStepsCert.D365
+import Discharge.CenterStepsCert.D366
+import Discharge.CenterStepsCert.D367
+import Discharge.CenterStepsCert.D368
+import Discharge.CenterStepsCert.Rows0
+import Discharge.CenterStepsCert.Rows5
+import Discharge.CenterStepsCert.Rows10
+import Discharge.CenterStepsCert.Rows15
+import Discharge.CenterStepsCert.Rows20
+import Discharge.CenterStepsCert.Rows25
+import Discharge.CenterStepsCert.Rows30
+import Discharge.CenterStepsCert.Rows35
+import Discharge.CenterStepsCert.Rows40
+import Discharge.CenterStepsCert.Rows45
+import Discharge.CenterStepsCert.Rows50
+import Discharge.CenterStepsCert.Rows55
+import Discharge.CenterStepsCert.Sums0
+import Discharge.CenterStepsCert.Sums1
+import Discharge.CenterStepsCert.Sums2
+import Discharge.CenterStepsCert.Sums3
+import Discharge.CenterStepsCert.Sums4
+import Discharge.CenterStepsCert.Sums5
+
+namespace Witsenhausen.Anchor.Discharge.CenterStepsCert
+
+open CGrid CenterTable
+
+set_option maxHeartbeats 2000000
+
+private theorem rows : RangeOK rowAt 0 58 :=
+    join 30
+        (join 15
+            (join 5
+                (rows0)
+                (join 10
+                    (rows5)
+                    (rows10)))
+            (join 20
+                (rows15)
+                (join 25
+                    (rows20)
+                    (rows25))))
+        (join 45
+            (join 35
+                (rows30)
+                (join 40
+                    (rows35)
+                    (rows40)))
+            (join 50
+                (rows45)
+                (join 55
+                    (rows50)
+                    (rows55))))
+
+private theorem sums : ∀ kind < 6, RangeOK (sumAt kind) 0 737 := by
+    intro kind h
+    interval_cases kind
+    · exact sums0
+    · exact sums1
+    · exact sums2
+    · exact sums3
+    · exact sums4
+    · exact sums5
+
+private theorem gaps : GapRange 122 369 :=
+    merge 245
+        (merge 183
+            (merge 152
+                (merge 137
+                    (merge 129
+                        (merge 125
+                            (merge 123
+                                (singletonGap gap122)
+                                (merge 124
+                                    (singletonGap gap123)
+                                    (singletonGap gap124)))
+                            (merge 127
+                                (merge 126
+                                    (singletonGap gap125)
+                                    (singletonGap gap126))
+                                (merge 128
+                                    (singletonGap gap127)
+                                    (singletonGap gap128))))
+                        (merge 133
+                            (merge 131
+                                (merge 130
+                                    (singletonGap gap129)
+                                    (singletonGap gap130))
+                                (merge 132
+                                    (singletonGap gap131)
+                                    (singletonGap gap132)))
+                            (merge 135
+                                (merge 134
+                                    (singletonGap gap133)
+                                    (singletonGap gap134))
+                                (merge 136
+                                    (singletonGap gap135)
+                                    (singletonGap gap136)))))
+                    (merge 144
+                        (merge 140
+                            (merge 138
+                                (singletonGap gap137)
+                                (merge 139
+                                    (singletonGap gap138)
+                                    (singletonGap gap139)))
+                            (merge 142
+                                (merge 141
+                                    (singletonGap gap140)
+                                    (singletonGap gap141))
+                                (merge 143
+                                    (singletonGap gap142)
+                                    (singletonGap gap143))))
+                        (merge 148
+                            (merge 146
+                                (merge 145
+                                    (singletonGap gap144)
+                                    (singletonGap gap145))
+                                (merge 147
+                                    (singletonGap gap146)
+                                    (singletonGap gap147)))
+                            (merge 150
+                                (merge 149
+                                    (singletonGap gap148)
+                                    (singletonGap gap149))
+                                (merge 151
+                                    (singletonGap gap150)
+                                    (singletonGap gap151))))))
+                (merge 167
+                    (merge 159
+                        (merge 155
+                            (merge 153
+                                (singletonGap gap152)
+                                (merge 154
+                                    (singletonGap gap153)
+                                    (singletonGap gap154)))
+                            (merge 157
+                                (merge 156
+                                    (singletonGap gap155)
+                                    (singletonGap gap156))
+                                (merge 158
+                                    (singletonGap gap157)
+                                    (singletonGap gap158))))
+                        (merge 163
+                            (merge 161
+                                (merge 160
+                                    (singletonGap gap159)
+                                    (singletonGap gap160))
+                                (merge 162
+                                    (singletonGap gap161)
+                                    (singletonGap gap162)))
+                            (merge 165
+                                (merge 164
+                                    (singletonGap gap163)
+                                    (singletonGap gap164))
+                                (merge 166
+                                    (singletonGap gap165)
+                                    (singletonGap gap166)))))
+                    (merge 175
+                        (merge 171
+                            (merge 169
+                                (merge 168
+                                    (singletonGap gap167)
+                                    (singletonGap gap168))
+                                (merge 170
+                                    (singletonGap gap169)
+                                    (singletonGap gap170)))
+                            (merge 173
+                                (merge 172
+                                    (singletonGap gap171)
+                                    (singletonGap gap172))
+                                (merge 174
+                                    (singletonGap gap173)
+                                    (singletonGap gap174))))
+                        (merge 179
+                            (merge 177
+                                (merge 176
+                                    (singletonGap gap175)
+                                    (singletonGap gap176))
+                                (merge 178
+                                    (singletonGap gap177)
+                                    (singletonGap gap178)))
+                            (merge 181
+                                (merge 180
+                                    (singletonGap gap179)
+                                    (singletonGap gap180))
+                                (merge 182
+                                    (singletonGap gap181)
+                                    (singletonGap gap182)))))))
+            (merge 214
+                (merge 198
+                    (merge 190
+                        (merge 186
+                            (merge 184
+                                (singletonGap gap183)
+                                (merge 185
+                                    (singletonGap gap184)
+                                    (singletonGap gap185)))
+                            (merge 188
+                                (merge 187
+                                    (singletonGap gap186)
+                                    (singletonGap gap187))
+                                (merge 189
+                                    (singletonGap gap188)
+                                    (singletonGap gap189))))
+                        (merge 194
+                            (merge 192
+                                (merge 191
+                                    (singletonGap gap190)
+                                    (singletonGap gap191))
+                                (merge 193
+                                    (singletonGap gap192)
+                                    (singletonGap gap193)))
+                            (merge 196
+                                (merge 195
+                                    (singletonGap gap194)
+                                    (singletonGap gap195))
+                                (merge 197
+                                    (singletonGap gap196)
+                                    (singletonGap gap197)))))
+                    (merge 206
+                        (merge 202
+                            (merge 200
+                                (merge 199
+                                    (singletonGap gap198)
+                                    (singletonGap gap199))
+                                (merge 201
+                                    (singletonGap gap200)
+                                    (singletonGap gap201)))
+                            (merge 204
+                                (merge 203
+                                    (singletonGap gap202)
+                                    (singletonGap gap203))
+                                (merge 205
+                                    (singletonGap gap204)
+                                    (singletonGap gap205))))
+                        (merge 210
+                            (merge 208
+                                (merge 207
+                                    (singletonGap gap206)
+                                    (singletonGap gap207))
+                                (merge 209
+                                    (singletonGap gap208)
+                                    (singletonGap gap209)))
+                            (merge 212
+                                (merge 211
+                                    (singletonGap gap210)
+                                    (singletonGap gap211))
+                                (merge 213
+                                    (singletonGap gap212)
+                                    (singletonGap gap213))))))
+                (merge 229
+                    (merge 221
+                        (merge 217
+                            (merge 215
+                                (singletonGap gap214)
+                                (merge 216
+                                    (singletonGap gap215)
+                                    (singletonGap gap216)))
+                            (merge 219
+                                (merge 218
+                                    (singletonGap gap217)
+                                    (singletonGap gap218))
+                                (merge 220
+                                    (singletonGap gap219)
+                                    (singletonGap gap220))))
+                        (merge 225
+                            (merge 223
+                                (merge 222
+                                    (singletonGap gap221)
+                                    (singletonGap gap222))
+                                (merge 224
+                                    (singletonGap gap223)
+                                    (singletonGap gap224)))
+                            (merge 227
+                                (merge 226
+                                    (singletonGap gap225)
+                                    (singletonGap gap226))
+                                (merge 228
+                                    (singletonGap gap227)
+                                    (singletonGap gap228)))))
+                    (merge 237
+                        (merge 233
+                            (merge 231
+                                (merge 230
+                                    (singletonGap gap229)
+                                    (singletonGap gap230))
+                                (merge 232
+                                    (singletonGap gap231)
+                                    (singletonGap gap232)))
+                            (merge 235
+                                (merge 234
+                                    (singletonGap gap233)
+                                    (singletonGap gap234))
+                                (merge 236
+                                    (singletonGap gap235)
+                                    (singletonGap gap236))))
+                        (merge 241
+                            (merge 239
+                                (merge 238
+                                    (singletonGap gap237)
+                                    (singletonGap gap238))
+                                (merge 240
+                                    (singletonGap gap239)
+                                    (singletonGap gap240)))
+                            (merge 243
+                                (merge 242
+                                    (singletonGap gap241)
+                                    (singletonGap gap242))
+                                (merge 244
+                                    (singletonGap gap243)
+                                    (singletonGap gap244))))))))
+        (merge 307
+            (merge 276
+                (merge 260
+                    (merge 252
+                        (merge 248
+                            (merge 246
+                                (singletonGap gap245)
+                                (merge 247
+                                    (singletonGap gap246)
+                                    (singletonGap gap247)))
+                            (merge 250
+                                (merge 249
+                                    (singletonGap gap248)
+                                    (singletonGap gap249))
+                                (merge 251
+                                    (singletonGap gap250)
+                                    (singletonGap gap251))))
+                        (merge 256
+                            (merge 254
+                                (merge 253
+                                    (singletonGap gap252)
+                                    (singletonGap gap253))
+                                (merge 255
+                                    (singletonGap gap254)
+                                    (singletonGap gap255)))
+                            (merge 258
+                                (merge 257
+                                    (singletonGap gap256)
+                                    (singletonGap gap257))
+                                (merge 259
+                                    (singletonGap gap258)
+                                    (singletonGap gap259)))))
+                    (merge 268
+                        (merge 264
+                            (merge 262
+                                (merge 261
+                                    (singletonGap gap260)
+                                    (singletonGap gap261))
+                                (merge 263
+                                    (singletonGap gap262)
+                                    (singletonGap gap263)))
+                            (merge 266
+                                (merge 265
+                                    (singletonGap gap264)
+                                    (singletonGap gap265))
+                                (merge 267
+                                    (singletonGap gap266)
+                                    (singletonGap gap267))))
+                        (merge 272
+                            (merge 270
+                                (merge 269
+                                    (singletonGap gap268)
+                                    (singletonGap gap269))
+                                (merge 271
+                                    (singletonGap gap270)
+                                    (singletonGap gap271)))
+                            (merge 274
+                                (merge 273
+                                    (singletonGap gap272)
+                                    (singletonGap gap273))
+                                (merge 275
+                                    (singletonGap gap274)
+                                    (singletonGap gap275))))))
+                (merge 291
+                    (merge 283
+                        (merge 279
+                            (merge 277
+                                (singletonGap gap276)
+                                (merge 278
+                                    (singletonGap gap277)
+                                    (singletonGap gap278)))
+                            (merge 281
+                                (merge 280
+                                    (singletonGap gap279)
+                                    (singletonGap gap280))
+                                (merge 282
+                                    (singletonGap gap281)
+                                    (singletonGap gap282))))
+                        (merge 287
+                            (merge 285
+                                (merge 284
+                                    (singletonGap gap283)
+                                    (singletonGap gap284))
+                                (merge 286
+                                    (singletonGap gap285)
+                                    (singletonGap gap286)))
+                            (merge 289
+                                (merge 288
+                                    (singletonGap gap287)
+                                    (singletonGap gap288))
+                                (merge 290
+                                    (singletonGap gap289)
+                                    (singletonGap gap290)))))
+                    (merge 299
+                        (merge 295
+                            (merge 293
+                                (merge 292
+                                    (singletonGap gap291)
+                                    (singletonGap gap292))
+                                (merge 294
+                                    (singletonGap gap293)
+                                    (singletonGap gap294)))
+                            (merge 297
+                                (merge 296
+                                    (singletonGap gap295)
+                                    (singletonGap gap296))
+                                (merge 298
+                                    (singletonGap gap297)
+                                    (singletonGap gap298))))
+                        (merge 303
+                            (merge 301
+                                (merge 300
+                                    (singletonGap gap299)
+                                    (singletonGap gap300))
+                                (merge 302
+                                    (singletonGap gap301)
+                                    (singletonGap gap302)))
+                            (merge 305
+                                (merge 304
+                                    (singletonGap gap303)
+                                    (singletonGap gap304))
+                                (merge 306
+                                    (singletonGap gap305)
+                                    (singletonGap gap306)))))))
+            (merge 338
+                (merge 322
+                    (merge 314
+                        (merge 310
+                            (merge 308
+                                (singletonGap gap307)
+                                (merge 309
+                                    (singletonGap gap308)
+                                    (singletonGap gap309)))
+                            (merge 312
+                                (merge 311
+                                    (singletonGap gap310)
+                                    (singletonGap gap311))
+                                (merge 313
+                                    (singletonGap gap312)
+                                    (singletonGap gap313))))
+                        (merge 318
+                            (merge 316
+                                (merge 315
+                                    (singletonGap gap314)
+                                    (singletonGap gap315))
+                                (merge 317
+                                    (singletonGap gap316)
+                                    (singletonGap gap317)))
+                            (merge 320
+                                (merge 319
+                                    (singletonGap gap318)
+                                    (singletonGap gap319))
+                                (merge 321
+                                    (singletonGap gap320)
+                                    (singletonGap gap321)))))
+                    (merge 330
+                        (merge 326
+                            (merge 324
+                                (merge 323
+                                    (singletonGap gap322)
+                                    (singletonGap gap323))
+                                (merge 325
+                                    (singletonGap gap324)
+                                    (singletonGap gap325)))
+                            (merge 328
+                                (merge 327
+                                    (singletonGap gap326)
+                                    (singletonGap gap327))
+                                (merge 329
+                                    (singletonGap gap328)
+                                    (singletonGap gap329))))
+                        (merge 334
+                            (merge 332
+                                (merge 331
+                                    (singletonGap gap330)
+                                    (singletonGap gap331))
+                                (merge 333
+                                    (singletonGap gap332)
+                                    (singletonGap gap333)))
+                            (merge 336
+                                (merge 335
+                                    (singletonGap gap334)
+                                    (singletonGap gap335))
+                                (merge 337
+                                    (singletonGap gap336)
+                                    (singletonGap gap337))))))
+                (merge 353
+                    (merge 345
+                        (merge 341
+                            (merge 339
+                                (singletonGap gap338)
+                                (merge 340
+                                    (singletonGap gap339)
+                                    (singletonGap gap340)))
+                            (merge 343
+                                (merge 342
+                                    (singletonGap gap341)
+                                    (singletonGap gap342))
+                                (merge 344
+                                    (singletonGap gap343)
+                                    (singletonGap gap344))))
+                        (merge 349
+                            (merge 347
+                                (merge 346
+                                    (singletonGap gap345)
+                                    (singletonGap gap346))
+                                (merge 348
+                                    (singletonGap gap347)
+                                    (singletonGap gap348)))
+                            (merge 351
+                                (merge 350
+                                    (singletonGap gap349)
+                                    (singletonGap gap350))
+                                (merge 352
+                                    (singletonGap gap351)
+                                    (singletonGap gap352)))))
+                    (merge 361
+                        (merge 357
+                            (merge 355
+                                (merge 354
+                                    (singletonGap gap353)
+                                    (singletonGap gap354))
+                                (merge 356
+                                    (singletonGap gap355)
+                                    (singletonGap gap356)))
+                            (merge 359
+                                (merge 358
+                                    (singletonGap gap357)
+                                    (singletonGap gap358))
+                                (merge 360
+                                    (singletonGap gap359)
+                                    (singletonGap gap360))))
+                        (merge 365
+                            (merge 363
+                                (merge 362
+                                    (singletonGap gap361)
+                                    (singletonGap gap362))
+                                (merge 364
+                                    (singletonGap gap363)
+                                    (singletonGap gap364)))
+                            (merge 367
+                                (merge 366
+                                    (singletonGap gap365)
+                                    (singletonGap gap366))
+                                (merge 368
+                                    (singletonGap gap367)
+                                    (singletonGap gap368))))))))
+
+private theorem inputs : Inputs := inputs_of_ranges rows sums
+
+theorem stepL : ∀ i j : Cell, i.follows j → ∀ q, ∃ p, ∀ x y,
+        D.L j q y ≤ D.L i p x + D.link i j x y + D.Q i j p q x y - D.p j q * D.h j y :=
+    stepL_of inputs gaps
+
+theorem stepR : ∀ i j : Cell, i.follows j → ∀ p, ∃ q, ∀ y x,
+        D.R i p x ≤ D.R j q y + D.link i j x y + D.Q i j p q x y - D.p i p * D.h i x :=
+    stepR_of inputs gaps
+
+end Witsenhausen.Anchor.Discharge.CenterStepsCert

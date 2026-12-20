@@ -1,0 +1,24 @@
+import Discharge.ShapeCert.Income.StreamScan
+import Discharge.ShapeCert.Income.Coverage
+import Discharge.ShapeCert.Charts.Atlas
+import Discharge.ShapeCert.Income.GN033P019
+
+namespace Witsenhausen.Anchor.Discharge.ShapeCert.Income.GN033P019S03
+
+set_option maxHeartbeats 400000000
+set_option maxRecDepth 32000
+set_option exponentiation.threshold 1024
+
+theorem range400_4 : Slice (Earns Charts.extra .late₁ .central false)
+        .late₁ .central false (-33) 19 (-34088) (-34001) :=
+    scanned GN033P019.valid (by
+        rw [← Stream.scanFast_eq]
+        decide +kernel)
+
+theorem range400_5 : Slice (Earns Charts.extra .late₁ .central false)
+        .late₁ .central false (-33) 19 (-34000) (-33281) :=
+    scanned GN033P019.valid (by
+        rw [← Stream.scanFast_eq]
+        decide +kernel)
+
+end Witsenhausen.Anchor.Discharge.ShapeCert.Income.GN033P019S03

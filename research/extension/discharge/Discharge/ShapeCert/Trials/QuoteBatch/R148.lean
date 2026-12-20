@@ -1,0 +1,409 @@
+import Discharge.ShapeCert.Trials.RowData
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4154_4
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4282_3
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4282_4
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4410_3
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4538_3
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4538_14
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4666_2
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4666_3
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4666_7
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4666_12
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4666_13
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4666_14
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4667_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4670_11
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4671_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4730_6
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4730_7
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4730_11
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4730_12
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4730_13
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4734_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4734_11
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4735_8
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4735_9
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4735_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4737_9
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4737_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4738_7
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4738_8
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4738_9
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4738_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4738_11
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4739_9
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4739_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4741_8
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4741_9
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4742_8
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4742_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4742_11
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4743_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4745_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4746_6
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4746_7
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4746_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4746_11
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4746_12
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4747_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4749_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4750_7
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4750_8
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4751_9
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4751_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4753_8
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4753_9
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4753_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4754_6
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4754_7
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4754_8
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4754_9
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4754_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4754_11
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4754_12
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4755_9
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4755_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4756_7
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4756_8
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4756_9
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4756_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4757_8
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4757_9
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4757_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4758_6
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4758_7
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4758_8
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4758_9
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4758_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4758_11
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4759_8
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4759_9
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4759_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4761_8
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4761_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4762_5
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4762_6
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4762_7
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4762_8
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4762_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4762_11
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4762_12
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4762_13
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4763_9
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4763_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4765_8
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4765_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4766_7
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4766_8
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4767_9
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4769_8
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4770_7
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4770_8
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4770_9
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4771_9
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4773_8
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4773_9
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4774_7
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4774_8
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4774_9
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4775_8
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4775_9
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4777_8
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4794_5
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4794_6
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4794_7
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4794_8
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4794_9
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4794_10
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4794_11
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4794_12
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4794_13
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4794_14
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4794_15
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4922_3
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4922_4
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4922_14
+import Discharge.ShapeCert.Trials.QuoteBatch.Q4922_15
+import Discharge.ShapeCert.Trials.QuoteBatch.Q5050_3
+import Discharge.ShapeCert.Trials.QuoteBatch.Q5050_4
+import Discharge.ShapeCert.Trials.QuoteBatch.Q5050_14
+import Discharge.ShapeCert.Trials.QuoteBatch.Q5242_5
+import Discharge.ShapeCert.Trials.QuoteBatch.Q5246_8
+
+namespace Witsenhausen.Anchor.Discharge.ShapeCert.Transform.Fixed.Debit.R148
+
+open Recurrence Batch
+
+set_option maxRecDepth 32768
+set_option maxHeartbeats 8000000
+
+private noncomputable def catalog (i : ℕ) : Batch.Entry :=
+    (cond (Nat.ble i 64)
+        (cond (Nat.ble i 31)
+            (cond (Nat.ble i 15)
+                (cond (Nat.ble i 7)
+                    (cond (Nat.ble i 3)
+                        (cond (Nat.ble i 1)
+                            (cond (Nat.ble i 0)
+                                (entry Q4154_4.valid)
+                                (entry Q4282_3.valid))
+                            (cond (Nat.ble i 2)
+                                (entry Q4282_4.valid)
+                                (entry Q4410_3.valid)))
+                        (cond (Nat.ble i 5)
+                            (cond (Nat.ble i 4)
+                                (entry Q4538_3.valid)
+                                (entry Q4538_14.valid))
+                            (cond (Nat.ble i 6)
+                                (entry Q4666_2.valid)
+                                (entry Q4666_3.valid))))
+                    (cond (Nat.ble i 11)
+                        (cond (Nat.ble i 9)
+                            (cond (Nat.ble i 8)
+                                (entry Q4666_7.valid)
+                                (entry Q4666_12.valid))
+                            (cond (Nat.ble i 10)
+                                (entry Q4666_13.valid)
+                                (entry Q4666_14.valid)))
+                        (cond (Nat.ble i 13)
+                            (cond (Nat.ble i 12)
+                                (entry Q4667_10.valid)
+                                (entry Q4670_11.valid))
+                            (cond (Nat.ble i 14)
+                                (entry Q4671_10.valid)
+                                (entry Q4730_6.valid)))))
+                (cond (Nat.ble i 23)
+                    (cond (Nat.ble i 19)
+                        (cond (Nat.ble i 17)
+                            (cond (Nat.ble i 16)
+                                (entry Q4730_7.valid)
+                                (entry Q4730_11.valid))
+                            (cond (Nat.ble i 18)
+                                (entry Q4730_12.valid)
+                                (entry Q4730_13.valid)))
+                        (cond (Nat.ble i 21)
+                            (cond (Nat.ble i 20)
+                                (entry Q4734_10.valid)
+                                (entry Q4734_11.valid))
+                            (cond (Nat.ble i 22)
+                                (entry Q4735_8.valid)
+                                (entry Q4735_9.valid))))
+                    (cond (Nat.ble i 27)
+                        (cond (Nat.ble i 25)
+                            (cond (Nat.ble i 24)
+                                (entry Q4735_10.valid)
+                                (entry Q4737_9.valid))
+                            (cond (Nat.ble i 26)
+                                (entry Q4737_10.valid)
+                                (entry Q4738_7.valid)))
+                        (cond (Nat.ble i 29)
+                            (cond (Nat.ble i 28)
+                                (entry Q4738_8.valid)
+                                (entry Q4738_9.valid))
+                            (cond (Nat.ble i 30)
+                                (entry Q4738_10.valid)
+                                (entry Q4738_11.valid))))))
+            (cond (Nat.ble i 47)
+                (cond (Nat.ble i 39)
+                    (cond (Nat.ble i 35)
+                        (cond (Nat.ble i 33)
+                            (cond (Nat.ble i 32)
+                                (entry Q4739_9.valid)
+                                (entry Q4739_10.valid))
+                            (cond (Nat.ble i 34)
+                                (entry Q4741_8.valid)
+                                (entry Q4741_9.valid)))
+                        (cond (Nat.ble i 37)
+                            (cond (Nat.ble i 36)
+                                (entry Q4742_8.valid)
+                                (entry Q4742_10.valid))
+                            (cond (Nat.ble i 38)
+                                (entry Q4742_11.valid)
+                                (entry Q4743_10.valid))))
+                    (cond (Nat.ble i 43)
+                        (cond (Nat.ble i 41)
+                            (cond (Nat.ble i 40)
+                                (entry Q4745_10.valid)
+                                (entry Q4746_6.valid))
+                            (cond (Nat.ble i 42)
+                                (entry Q4746_7.valid)
+                                (entry Q4746_10.valid)))
+                        (cond (Nat.ble i 45)
+                            (cond (Nat.ble i 44)
+                                (entry Q4746_11.valid)
+                                (entry Q4746_12.valid))
+                            (cond (Nat.ble i 46)
+                                (entry Q4747_10.valid)
+                                (entry Q4749_10.valid)))))
+                (cond (Nat.ble i 55)
+                    (cond (Nat.ble i 51)
+                        (cond (Nat.ble i 49)
+                            (cond (Nat.ble i 48)
+                                (entry Q4750_7.valid)
+                                (entry Q4750_8.valid))
+                            (cond (Nat.ble i 50)
+                                (entry Q4751_9.valid)
+                                (entry Q4751_10.valid)))
+                        (cond (Nat.ble i 53)
+                            (cond (Nat.ble i 52)
+                                (entry Q4753_8.valid)
+                                (entry Q4753_9.valid))
+                            (cond (Nat.ble i 54)
+                                (entry Q4753_10.valid)
+                                (entry Q4754_6.valid))))
+                    (cond (Nat.ble i 59)
+                        (cond (Nat.ble i 57)
+                            (cond (Nat.ble i 56)
+                                (entry Q4754_7.valid)
+                                (entry Q4754_8.valid))
+                            (cond (Nat.ble i 58)
+                                (entry Q4754_9.valid)
+                                (entry Q4754_10.valid)))
+                        (cond (Nat.ble i 61)
+                            (cond (Nat.ble i 60)
+                                (entry Q4754_11.valid)
+                                (entry Q4754_12.valid))
+                            (cond (Nat.ble i 62)
+                                (entry Q4755_9.valid)
+                                (cond (Nat.ble i 63)
+                                    (entry Q4755_10.valid)
+                                    (entry Q4756_7.valid))))))))
+        (cond (Nat.ble i 96)
+            (cond (Nat.ble i 80)
+                (cond (Nat.ble i 72)
+                    (cond (Nat.ble i 68)
+                        (cond (Nat.ble i 66)
+                            (cond (Nat.ble i 65)
+                                (entry Q4756_8.valid)
+                                (entry Q4756_9.valid))
+                            (cond (Nat.ble i 67)
+                                (entry Q4756_10.valid)
+                                (entry Q4757_8.valid)))
+                        (cond (Nat.ble i 70)
+                            (cond (Nat.ble i 69)
+                                (entry Q4757_9.valid)
+                                (entry Q4757_10.valid))
+                            (cond (Nat.ble i 71)
+                                (entry Q4758_6.valid)
+                                (entry Q4758_7.valid))))
+                    (cond (Nat.ble i 76)
+                        (cond (Nat.ble i 74)
+                            (cond (Nat.ble i 73)
+                                (entry Q4758_8.valid)
+                                (entry Q4758_9.valid))
+                            (cond (Nat.ble i 75)
+                                (entry Q4758_10.valid)
+                                (entry Q4758_11.valid)))
+                        (cond (Nat.ble i 78)
+                            (cond (Nat.ble i 77)
+                                (entry Q4759_8.valid)
+                                (entry Q4759_9.valid))
+                            (cond (Nat.ble i 79)
+                                (entry Q4759_10.valid)
+                                (entry Q4761_8.valid)))))
+                (cond (Nat.ble i 88)
+                    (cond (Nat.ble i 84)
+                        (cond (Nat.ble i 82)
+                            (cond (Nat.ble i 81)
+                                (entry Q4761_10.valid)
+                                (entry Q4762_5.valid))
+                            (cond (Nat.ble i 83)
+                                (entry Q4762_6.valid)
+                                (entry Q4762_7.valid)))
+                        (cond (Nat.ble i 86)
+                            (cond (Nat.ble i 85)
+                                (entry Q4762_8.valid)
+                                (entry Q4762_10.valid))
+                            (cond (Nat.ble i 87)
+                                (entry Q4762_11.valid)
+                                (entry Q4762_12.valid))))
+                    (cond (Nat.ble i 92)
+                        (cond (Nat.ble i 90)
+                            (cond (Nat.ble i 89)
+                                (entry Q4762_13.valid)
+                                (entry Q4763_9.valid))
+                            (cond (Nat.ble i 91)
+                                (entry Q4763_10.valid)
+                                (entry Q4765_8.valid)))
+                        (cond (Nat.ble i 94)
+                            (cond (Nat.ble i 93)
+                                (entry Q4765_10.valid)
+                                (entry Q4766_7.valid))
+                            (cond (Nat.ble i 95)
+                                (entry Q4766_8.valid)
+                                (entry Q4767_9.valid))))))
+            (cond (Nat.ble i 112)
+                (cond (Nat.ble i 104)
+                    (cond (Nat.ble i 100)
+                        (cond (Nat.ble i 98)
+                            (cond (Nat.ble i 97)
+                                (entry Q4769_8.valid)
+                                (entry Q4770_7.valid))
+                            (cond (Nat.ble i 99)
+                                (entry Q4770_8.valid)
+                                (entry Q4770_9.valid)))
+                        (cond (Nat.ble i 102)
+                            (cond (Nat.ble i 101)
+                                (entry Q4771_9.valid)
+                                (entry Q4773_8.valid))
+                            (cond (Nat.ble i 103)
+                                (entry Q4773_9.valid)
+                                (entry Q4774_7.valid))))
+                    (cond (Nat.ble i 108)
+                        (cond (Nat.ble i 106)
+                            (cond (Nat.ble i 105)
+                                (entry Q4774_8.valid)
+                                (entry Q4774_9.valid))
+                            (cond (Nat.ble i 107)
+                                (entry Q4775_8.valid)
+                                (entry Q4775_9.valid)))
+                        (cond (Nat.ble i 110)
+                            (cond (Nat.ble i 109)
+                                (entry Q4777_8.valid)
+                                (entry Q4794_5.valid))
+                            (cond (Nat.ble i 111)
+                                (entry Q4794_6.valid)
+                                (entry Q4794_7.valid)))))
+                (cond (Nat.ble i 120)
+                    (cond (Nat.ble i 116)
+                        (cond (Nat.ble i 114)
+                            (cond (Nat.ble i 113)
+                                (entry Q4794_8.valid)
+                                (entry Q4794_9.valid))
+                            (cond (Nat.ble i 115)
+                                (entry Q4794_10.valid)
+                                (entry Q4794_11.valid)))
+                        (cond (Nat.ble i 118)
+                            (cond (Nat.ble i 117)
+                                (entry Q4794_12.valid)
+                                (entry Q4794_13.valid))
+                            (cond (Nat.ble i 119)
+                                (entry Q4794_14.valid)
+                                (entry Q4794_15.valid))))
+                    (cond (Nat.ble i 124)
+                        (cond (Nat.ble i 122)
+                            (cond (Nat.ble i 121)
+                                (entry Q4922_3.valid)
+                                (entry Q4922_4.valid))
+                            (cond (Nat.ble i 123)
+                                (entry Q4922_14.valid)
+                                (entry Q4922_15.valid)))
+                        (cond (Nat.ble i 126)
+                            (cond (Nat.ble i 125)
+                                (entry Q5050_3.valid)
+                                (entry Q5050_4.valid))
+                            (cond (Nat.ble i 127)
+                                (entry Q5050_14.valid)
+                                (cond (Nat.ble i 128)
+                                    (entry Q5242_5.valid)
+                                    (entry Q5246_8.valid)))))))))
+
+theorem valid : RowData.Span 9472 9536 := by
+    apply RowData.certify (l := 9472) catalog
+    apply together <;>
+    apply together <;>
+    apply together <;>
+    apply together <;>
+    decide +kernel
+
+end Witsenhausen.Anchor.Discharge.ShapeCert.Transform.Fixed.Debit.R148

@@ -1,0 +1,2784 @@
+import Discharge.ShapeCert.Income.GP003P043
+import Discharge.ShapeCert.Income.GP003P044
+import Discharge.ShapeCert.Income.GP003P045
+import Discharge.ShapeCert.Income.GP003P046
+import Discharge.ShapeCert.Income.GP003P047
+import Discharge.ShapeCert.Income.GP003P048
+import Discharge.ShapeCert.Income.GP003P049
+import Discharge.ShapeCert.Income.GP003P050
+import Discharge.ShapeCert.Income.GP003P051
+import Discharge.ShapeCert.Income.GP003P052
+import Discharge.ShapeCert.Income.GP003P053
+import Discharge.ShapeCert.Income.GP003P054
+import Discharge.ShapeCert.Income.GP003P055
+import Discharge.ShapeCert.Income.GP003P056Done
+import Discharge.ShapeCert.Income.GP003P057
+import Discharge.ShapeCert.Income.GP003P058
+import Discharge.ShapeCert.Income.GP003P059
+import Discharge.ShapeCert.Income.GP003P060
+import Discharge.ShapeCert.Income.GP003P061
+import Discharge.ShapeCert.Income.GP003P062
+import Discharge.ShapeCert.Income.GP003P063
+import Discharge.ShapeCert.Income.GP003P064
+import Discharge.ShapeCert.Income.GP003P065
+import Discharge.ShapeCert.Income.GP004P044
+import Discharge.ShapeCert.Income.GP004P045
+import Discharge.ShapeCert.Income.GP004P046
+import Discharge.ShapeCert.Income.GP004P047
+import Discharge.ShapeCert.Income.GP004P048
+import Discharge.ShapeCert.Income.GP004P049
+import Discharge.ShapeCert.Income.GP004P050
+import Discharge.ShapeCert.Income.GP004P051
+import Discharge.ShapeCert.Income.GP004P052
+import Discharge.ShapeCert.Income.GP004P053
+import Discharge.ShapeCert.Income.GP004P054
+import Discharge.ShapeCert.Income.GP004P055
+import Discharge.ShapeCert.Income.GP004P056
+import Discharge.ShapeCert.Income.GP004P057Done
+import Discharge.ShapeCert.Income.GP004P058
+import Discharge.ShapeCert.Income.GP004P059
+import Discharge.ShapeCert.Income.GP004P060
+import Discharge.ShapeCert.Income.GP004P061
+import Discharge.ShapeCert.Income.GP004P062
+import Discharge.ShapeCert.Income.GP004P063
+import Discharge.ShapeCert.Income.GP004P064
+import Discharge.ShapeCert.Income.GP004P065
+import Discharge.ShapeCert.Income.GP004P066
+import Discharge.ShapeCert.Income.GP005P045
+import Discharge.ShapeCert.Income.GP005P046
+import Discharge.ShapeCert.Income.GP005P047
+import Discharge.ShapeCert.Income.GP005P048
+import Discharge.ShapeCert.Income.GP005P049
+import Discharge.ShapeCert.Income.GP005P050
+import Discharge.ShapeCert.Income.GP005P051
+import Discharge.ShapeCert.Income.GP005P052
+import Discharge.ShapeCert.Income.GP005P053
+import Discharge.ShapeCert.Income.GP005P054
+import Discharge.ShapeCert.Income.GP005P055
+import Discharge.ShapeCert.Income.GP005P056
+import Discharge.ShapeCert.Income.GP005P057
+import Discharge.ShapeCert.Income.GP005P058Done
+import Discharge.ShapeCert.Income.GP005P059
+import Discharge.ShapeCert.Income.GP005P060
+import Discharge.ShapeCert.Income.GP005P061
+import Discharge.ShapeCert.Income.GP005P062
+import Discharge.ShapeCert.Income.GP005P063
+import Discharge.ShapeCert.Income.GP005P064
+import Discharge.ShapeCert.Income.GP005P065
+import Discharge.ShapeCert.Income.GP005P066
+import Discharge.ShapeCert.Income.GP005P067
+import Discharge.ShapeCert.Income.GP006P046
+import Discharge.ShapeCert.Income.GP006P047
+import Discharge.ShapeCert.Income.GP006P048
+import Discharge.ShapeCert.Income.GP006P049
+import Discharge.ShapeCert.Income.GP006P050
+import Discharge.ShapeCert.Income.GP006P051
+import Discharge.ShapeCert.Income.GP006P052
+import Discharge.ShapeCert.Income.GP006P053
+import Discharge.ShapeCert.Income.GP006P054
+import Discharge.ShapeCert.Income.GP006P055
+import Discharge.ShapeCert.Income.GP006P056
+import Discharge.ShapeCert.Income.GP006P057
+import Discharge.ShapeCert.Income.GP006P058
+import Discharge.ShapeCert.Income.GP006P059Done
+import Discharge.ShapeCert.Income.GP006P060
+import Discharge.ShapeCert.Income.GP006P061
+import Discharge.ShapeCert.Income.GP006P062
+import Discharge.ShapeCert.Income.GP006P063
+import Discharge.ShapeCert.Income.GP006P064
+import Discharge.ShapeCert.Income.GP006P065
+import Discharge.ShapeCert.Income.GP006P066
+import Discharge.ShapeCert.Income.GP006P067
+import Discharge.ShapeCert.Income.GP006P068
+import Discharge.ShapeCert.Income.GP007P047
+import Discharge.ShapeCert.Income.GP007P048
+import Discharge.ShapeCert.Income.GP007P049
+import Discharge.ShapeCert.Income.GP007P050
+import Discharge.ShapeCert.Income.GP007P051
+import Discharge.ShapeCert.Income.GP007P052
+import Discharge.ShapeCert.Income.GP007P053
+import Discharge.ShapeCert.Income.GP007P054
+import Discharge.ShapeCert.Income.GP007P055
+import Discharge.ShapeCert.Income.GP007P056
+import Discharge.ShapeCert.Income.GP007P057
+import Discharge.ShapeCert.Income.GP007P058
+import Discharge.ShapeCert.Income.GP007P059
+import Discharge.ShapeCert.Income.GP007P060Done
+import Discharge.ShapeCert.Income.GP007P061
+import Discharge.ShapeCert.Income.GP007P062
+import Discharge.ShapeCert.Income.GP007P063
+import Discharge.ShapeCert.Income.GP007P064
+import Discharge.ShapeCert.Income.GP007P065
+import Discharge.ShapeCert.Income.GP007P066
+import Discharge.ShapeCert.Income.GP007P067
+import Discharge.ShapeCert.Income.GP007P068
+import Discharge.ShapeCert.Income.GP007P069
+import Discharge.ShapeCert.Income.GP008P048
+import Discharge.ShapeCert.Income.GP008P049
+import Discharge.ShapeCert.Income.GP008P050
+import Discharge.ShapeCert.Income.GP008P051
+import Discharge.ShapeCert.Income.GP008P052
+import Discharge.ShapeCert.Income.GP008P053
+import Discharge.ShapeCert.Income.GP008P054
+import Discharge.ShapeCert.Income.GP008P055
+import Discharge.ShapeCert.Income.GP008P056
+import Discharge.ShapeCert.Income.GP008P057
+import Discharge.ShapeCert.Income.GP008P058
+import Discharge.ShapeCert.Income.GP008P059
+import Discharge.ShapeCert.Income.GP008P060
+import Discharge.ShapeCert.Income.GP008P061Done
+import Discharge.ShapeCert.Income.GP008P062
+import Discharge.ShapeCert.Income.GP008P063
+import Discharge.ShapeCert.Income.GP008P064
+import Discharge.ShapeCert.Income.GP008P065
+import Discharge.ShapeCert.Income.GP008P066
+import Discharge.ShapeCert.Income.GP008P067
+import Discharge.ShapeCert.Income.GP008P068
+import Discharge.ShapeCert.Income.GP008P069
+import Discharge.ShapeCert.Income.GP008P070
+import Discharge.ShapeCert.Income.GP009P049
+import Discharge.ShapeCert.Income.GP009P050
+import Discharge.ShapeCert.Income.GP009P051
+import Discharge.ShapeCert.Income.GP009P052
+import Discharge.ShapeCert.Income.GP009P053
+import Discharge.ShapeCert.Income.GP009P054
+import Discharge.ShapeCert.Income.GP009P055
+import Discharge.ShapeCert.Income.GP009P056
+import Discharge.ShapeCert.Income.GP009P057
+import Discharge.ShapeCert.Income.GP009P058
+import Discharge.ShapeCert.Income.GP009P059
+import Discharge.ShapeCert.Income.GP009P060
+import Discharge.ShapeCert.Income.GP009P061
+import Discharge.ShapeCert.Income.GP009P062Done
+import Discharge.ShapeCert.Income.GP009P063
+import Discharge.ShapeCert.Income.GP009P064
+import Discharge.ShapeCert.Income.GP009P065
+import Discharge.ShapeCert.Income.GP009P066
+import Discharge.ShapeCert.Income.GP009P067
+import Discharge.ShapeCert.Income.GP009P068
+import Discharge.ShapeCert.Income.GP009P069
+import Discharge.ShapeCert.Income.GP009P070
+import Discharge.ShapeCert.Income.GP009P071
+import Discharge.ShapeCert.Income.GP010P050
+import Discharge.ShapeCert.Income.GP010P051
+import Discharge.ShapeCert.Income.GP010P052
+import Discharge.ShapeCert.Income.GP010P053
+import Discharge.ShapeCert.Income.GP010P054
+import Discharge.ShapeCert.Income.GP010P055
+import Discharge.ShapeCert.Income.GP010P056
+import Discharge.ShapeCert.Income.GP010P057
+import Discharge.ShapeCert.Income.GP010P058
+import Discharge.ShapeCert.Income.GP010P059
+import Discharge.ShapeCert.Income.GP010P060
+import Discharge.ShapeCert.Income.GP010P061
+import Discharge.ShapeCert.Income.GP010P062
+import Discharge.ShapeCert.Income.GP010P063Done
+import Discharge.ShapeCert.Income.GP010P064
+import Discharge.ShapeCert.Income.GP010P065
+import Discharge.ShapeCert.Income.GP010P066
+import Discharge.ShapeCert.Income.GP010P067
+import Discharge.ShapeCert.Income.GP010P068
+import Discharge.ShapeCert.Income.GP010P069
+import Discharge.ShapeCert.Income.GP010P070
+import Discharge.ShapeCert.Income.GP010P071
+import Discharge.ShapeCert.Income.GP010P072
+import Discharge.ShapeCert.Income.GP011P051
+import Discharge.ShapeCert.Income.GP011P052
+import Discharge.ShapeCert.Income.GP011P053
+import Discharge.ShapeCert.Income.GP011P054
+import Discharge.ShapeCert.Income.GP011P055
+import Discharge.ShapeCert.Income.GP011P056
+import Discharge.ShapeCert.Income.GP011P057
+import Discharge.ShapeCert.Income.GP011P058
+import Discharge.ShapeCert.Income.GP011P059
+import Discharge.ShapeCert.Income.GP011P060
+import Discharge.ShapeCert.Income.GP011P061
+import Discharge.ShapeCert.Income.GP011P062
+import Discharge.ShapeCert.Income.GP011P063
+import Discharge.ShapeCert.Income.GP011P064Done
+import Discharge.ShapeCert.Income.GP011P065
+import Discharge.ShapeCert.Income.GP011P066
+import Discharge.ShapeCert.Income.GP011P067
+import Discharge.ShapeCert.Income.GP011P068
+import Discharge.ShapeCert.Income.GP011P069
+import Discharge.ShapeCert.Income.GP011P070
+import Discharge.ShapeCert.Income.GP011P071
+import Discharge.ShapeCert.Income.GP011P072
+import Discharge.ShapeCert.Income.GP011P073
+import Discharge.ShapeCert.Income.GP012P052
+import Discharge.ShapeCert.Income.GP012P053
+import Discharge.ShapeCert.Income.GP012P054
+import Discharge.ShapeCert.Income.GP012P055
+import Discharge.ShapeCert.Income.GP012P056
+import Discharge.ShapeCert.Income.GP012P057
+import Discharge.ShapeCert.Income.GP012P058
+import Discharge.ShapeCert.Income.GP012P059
+import Discharge.ShapeCert.Income.GP012P060
+import Discharge.ShapeCert.Income.GP012P061
+import Discharge.ShapeCert.Income.GP012P062
+import Discharge.ShapeCert.Income.GP012P063
+import Discharge.ShapeCert.Income.GP012P064
+import Discharge.ShapeCert.Income.GP012P065Done
+import Discharge.ShapeCert.Income.GP012P066
+import Discharge.ShapeCert.Income.GP012P067
+import Discharge.ShapeCert.Income.GP012P068
+import Discharge.ShapeCert.Income.GP012P069
+import Discharge.ShapeCert.Income.GP012P070
+import Discharge.ShapeCert.Income.GP012P071
+import Discharge.ShapeCert.Income.GP012P072
+import Discharge.ShapeCert.Income.GP012P073
+import Discharge.ShapeCert.Income.GP012P074
+import Discharge.ShapeCert.Income.GP013P053
+import Discharge.ShapeCert.Income.GP013P054
+import Discharge.ShapeCert.Income.GP013P055
+import Discharge.ShapeCert.Income.GP013P056
+import Discharge.ShapeCert.Income.GP013P057
+import Discharge.ShapeCert.Income.GP013P058
+import Discharge.ShapeCert.Income.GP013P059
+import Discharge.ShapeCert.Income.GP013P060
+import Discharge.ShapeCert.Income.GP013P061
+import Discharge.ShapeCert.Income.GP013P062
+import Discharge.ShapeCert.Income.GP013P063
+import Discharge.ShapeCert.Income.GP013P064
+import Discharge.ShapeCert.Income.GP013P065
+import Discharge.ShapeCert.Income.GP013P066Done
+import Discharge.ShapeCert.Income.GP013P067Done
+import Discharge.ShapeCert.Income.GP013P068
+import Discharge.ShapeCert.Income.GP013P069
+import Discharge.ShapeCert.Income.GP013P070
+import Discharge.ShapeCert.Income.GP013P071
+import Discharge.ShapeCert.Income.GP013P072
+import Discharge.ShapeCert.Income.GP013P073
+import Discharge.ShapeCert.Income.GP013P074
+import Discharge.ShapeCert.Income.GP013P075
+import Discharge.ShapeCert.Income.GP014P054
+import Discharge.ShapeCert.Income.GP014P055
+import Discharge.ShapeCert.Income.GP014P056
+import Discharge.ShapeCert.Income.GP014P057
+import Discharge.ShapeCert.Income.GP014P058
+import Discharge.ShapeCert.Income.GP014P059
+import Discharge.ShapeCert.Income.GP014P060
+import Discharge.ShapeCert.Income.GP014P061
+import Discharge.ShapeCert.Income.GP014P062
+import Discharge.ShapeCert.Income.GP014P063
+import Discharge.ShapeCert.Income.GP014P064
+import Discharge.ShapeCert.Income.GP014P065
+import Discharge.ShapeCert.Income.GP014P066
+import Discharge.ShapeCert.Income.GP014P067Done
+import Discharge.ShapeCert.Income.GP014P068Done
+import Discharge.ShapeCert.Income.GP014P069
+import Discharge.ShapeCert.Income.GP014P070
+import Discharge.ShapeCert.Income.GP014P071
+import Discharge.ShapeCert.Income.GP014P072
+import Discharge.ShapeCert.Income.GP014P073
+import Discharge.ShapeCert.Income.GP014P074
+import Discharge.ShapeCert.Income.GP014P075
+import Discharge.ShapeCert.Income.GP014P076
+import Discharge.ShapeCert.Income.GP015P055
+import Discharge.ShapeCert.Income.GP015P056
+import Discharge.ShapeCert.Income.GP015P057
+import Discharge.ShapeCert.Income.GP015P058
+import Discharge.ShapeCert.Income.GP015P059
+import Discharge.ShapeCert.Income.GP015P060
+import Discharge.ShapeCert.Income.GP015P061
+import Discharge.ShapeCert.Income.GP015P062
+import Discharge.ShapeCert.Income.GP015P063
+import Discharge.ShapeCert.Income.GP015P064
+import Discharge.ShapeCert.Income.GP015P065
+import Discharge.ShapeCert.Income.GP015P066
+import Discharge.ShapeCert.Income.GP015P067
+import Discharge.ShapeCert.Income.GP015P068Done
+import Discharge.ShapeCert.Income.GP015P069Done
+import Discharge.ShapeCert.Income.GP015P070
+import Discharge.ShapeCert.Income.GP015P071
+import Discharge.ShapeCert.Income.GP015P072
+import Discharge.ShapeCert.Income.GP015P073
+import Discharge.ShapeCert.Income.GP015P074
+import Discharge.ShapeCert.Income.GP015P075
+import Discharge.ShapeCert.Income.GP015P076
+import Discharge.ShapeCert.Income.GP015P077
+import Discharge.ShapeCert.Income.GP016P056
+import Discharge.ShapeCert.Income.GP016P057
+import Discharge.ShapeCert.Income.GP016P058
+import Discharge.ShapeCert.Income.GP016P059
+import Discharge.ShapeCert.Income.GP016P060
+import Discharge.ShapeCert.Income.GP016P061
+import Discharge.ShapeCert.Income.GP016P062
+import Discharge.ShapeCert.Income.GP016P063
+import Discharge.ShapeCert.Income.GP016P064
+import Discharge.ShapeCert.Income.GP016P065
+import Discharge.ShapeCert.Income.GP016P066
+import Discharge.ShapeCert.Income.GP016P067
+import Discharge.ShapeCert.Income.GP016P068
+import Discharge.ShapeCert.Income.GP016P069Done
+import Discharge.ShapeCert.Income.GP016P070Done
+import Discharge.ShapeCert.Income.GP016P071
+import Discharge.ShapeCert.Income.GP016P072
+import Discharge.ShapeCert.Income.GP016P073
+import Discharge.ShapeCert.Income.GP016P074
+import Discharge.ShapeCert.Income.GP016P075
+import Discharge.ShapeCert.Income.GP016P076
+import Discharge.ShapeCert.Income.GP016P077
+import Discharge.ShapeCert.Income.GP016P078
+import Discharge.ShapeCert.Income.GP017P057
+import Discharge.ShapeCert.Income.GP017P058
+import Discharge.ShapeCert.Income.GP017P059
+import Discharge.ShapeCert.Income.GP017P060
+import Discharge.ShapeCert.Income.GP017P061
+import Discharge.ShapeCert.Income.GP017P062
+import Discharge.ShapeCert.Income.GP017P063
+import Discharge.ShapeCert.Income.GP017P064
+import Discharge.ShapeCert.Income.GP017P065
+import Discharge.ShapeCert.Income.GP017P066
+import Discharge.ShapeCert.Income.GP017P067
+import Discharge.ShapeCert.Income.GP017P068
+import Discharge.ShapeCert.Income.GP017P069
+import Discharge.ShapeCert.Income.GP017P070Done
+import Discharge.ShapeCert.Income.GP017P071Done
+import Discharge.ShapeCert.Income.GP017P072
+import Discharge.ShapeCert.Income.GP017P073
+import Discharge.ShapeCert.Income.GP017P074
+import Discharge.ShapeCert.Income.GP017P075
+import Discharge.ShapeCert.Income.GP017P076
+import Discharge.ShapeCert.Income.GP017P077
+import Discharge.ShapeCert.Income.GP017P078
+import Discharge.ShapeCert.Income.GP017P079
+import Discharge.ShapeCert.Income.GP018P058
+import Discharge.ShapeCert.Income.GP018P059
+import Discharge.ShapeCert.Income.GP018P060
+import Discharge.ShapeCert.Income.GP018P061
+import Discharge.ShapeCert.Income.GP018P062
+import Discharge.ShapeCert.Income.GP018P063
+import Discharge.ShapeCert.Income.GP018P064
+import Discharge.ShapeCert.Income.GP018P065
+import Discharge.ShapeCert.Income.GP018P066
+import Discharge.ShapeCert.Income.GP018P067
+import Discharge.ShapeCert.Income.GP018P068
+import Discharge.ShapeCert.Income.GP018P069
+import Discharge.ShapeCert.Income.GP018P070
+import Discharge.ShapeCert.Income.GP018P071Done
+import Discharge.ShapeCert.Income.GP018P072Done
+import Discharge.ShapeCert.Income.GP018P073
+import Discharge.ShapeCert.Income.GP018P074
+import Discharge.ShapeCert.Income.GP018P075
+import Discharge.ShapeCert.Income.GP018P076
+import Discharge.ShapeCert.Income.GP018P077
+import Discharge.ShapeCert.Income.GP018P078
+import Discharge.ShapeCert.Income.GP018P079
+import Discharge.ShapeCert.Income.GP018P080
+import Discharge.ShapeCert.Income.GP019P059
+import Discharge.ShapeCert.Income.GP019P060
+import Discharge.ShapeCert.Income.GP019P061
+import Discharge.ShapeCert.Income.GP019P062
+import Discharge.ShapeCert.Income.GP019P063
+import Discharge.ShapeCert.Income.GP019P064
+import Discharge.ShapeCert.Income.GP019P065
+import Discharge.ShapeCert.Income.GP019P066
+import Discharge.ShapeCert.Income.GP019P067
+import Discharge.ShapeCert.Income.GP019P068
+import Discharge.ShapeCert.Income.GP019P069
+import Discharge.ShapeCert.Income.GP019P070
+import Discharge.ShapeCert.Income.GP019P071
+import Discharge.ShapeCert.Income.GP019P072Done
+import Discharge.ShapeCert.Income.GP019P073Done
+import Discharge.ShapeCert.Income.GP019P074
+import Discharge.ShapeCert.Income.GP019P075
+import Discharge.ShapeCert.Income.GP019P076
+import Discharge.ShapeCert.Income.GP019P077
+import Discharge.ShapeCert.Income.GP019P078
+import Discharge.ShapeCert.Income.GP019P079
+import Discharge.ShapeCert.Income.GP019P080
+import Discharge.ShapeCert.Income.GP019P081
+import Discharge.ShapeCert.Income.GP020P060
+import Discharge.ShapeCert.Income.GP020P061
+import Discharge.ShapeCert.Income.GP020P062
+import Discharge.ShapeCert.Income.GP020P063
+import Discharge.ShapeCert.Income.GP020P064
+import Discharge.ShapeCert.Income.GP020P065
+import Discharge.ShapeCert.Income.GP020P066
+import Discharge.ShapeCert.Income.GP020P067
+import Discharge.ShapeCert.Income.GP020P068
+import Discharge.ShapeCert.Income.GP020P069
+import Discharge.ShapeCert.Income.GP020P070
+import Discharge.ShapeCert.Income.GP020P071
+import Discharge.ShapeCert.Income.GP020P072
+import Discharge.ShapeCert.Income.GP020P073Done
+import Discharge.ShapeCert.Income.GP020P074Done
+import Discharge.ShapeCert.Income.GP020P075
+import Discharge.ShapeCert.Income.GP020P076
+import Discharge.ShapeCert.Income.GP020P077
+import Discharge.ShapeCert.Income.GP020P078
+import Discharge.ShapeCert.Income.GP020P079
+import Discharge.ShapeCert.Income.GP020P080
+import Discharge.ShapeCert.Income.GP020P081
+import Discharge.ShapeCert.Income.GP020P082
+import Discharge.ShapeCert.Income.GP021P061
+import Discharge.ShapeCert.Income.GP021P062
+import Discharge.ShapeCert.Income.GP021P063
+import Discharge.ShapeCert.Income.GP021P064
+import Discharge.ShapeCert.Income.GP021P065
+import Discharge.ShapeCert.Income.GP021P066
+import Discharge.ShapeCert.Income.GP021P067
+import Discharge.ShapeCert.Income.GP021P068
+import Discharge.ShapeCert.Income.GP021P069
+import Discharge.ShapeCert.Income.GP021P070
+import Discharge.ShapeCert.Income.GP021P071
+import Discharge.ShapeCert.Income.GP021P072
+import Discharge.ShapeCert.Income.GP021P073
+import Discharge.ShapeCert.Income.GP021P074Done
+import Discharge.ShapeCert.Income.GP021P075Done
+import Discharge.ShapeCert.Income.GP021P076
+import Discharge.ShapeCert.Income.GP021P077
+import Discharge.ShapeCert.Income.GP021P078
+import Discharge.ShapeCert.Income.GP021P079
+import Discharge.ShapeCert.Income.GP021P080
+import Discharge.ShapeCert.Income.GP021P081
+import Discharge.ShapeCert.Income.GP021P082
+import Discharge.ShapeCert.Income.GP021P083
+import Discharge.ShapeCert.Income.GP022P062
+import Discharge.ShapeCert.Income.GP022P063
+import Discharge.ShapeCert.Income.GP022P064
+import Discharge.ShapeCert.Income.GP022P065
+import Discharge.ShapeCert.Income.GP022P066
+import Discharge.ShapeCert.Income.GP022P067
+import Discharge.ShapeCert.Income.GP022P068
+import Discharge.ShapeCert.Income.GP022P069
+import Discharge.ShapeCert.Income.GP022P070
+import Discharge.ShapeCert.Income.GP022P071
+import Discharge.ShapeCert.Income.GP022P072
+import Discharge.ShapeCert.Income.GP022P073
+import Discharge.ShapeCert.Income.GP022P074
+import Discharge.ShapeCert.Income.GP022P075Done
+import Discharge.ShapeCert.Income.GP022P076Done
+import Discharge.ShapeCert.Income.GP022P077
+import Discharge.ShapeCert.Income.GP022P078
+import Discharge.ShapeCert.Income.GP022P079
+import Discharge.ShapeCert.Income.GP022P080
+import Discharge.ShapeCert.Income.GP022P081
+import Discharge.ShapeCert.Income.GP022P082
+import Discharge.ShapeCert.Income.GP022P083
+import Discharge.ShapeCert.Income.GP022P084
+import Discharge.ShapeCert.Income.GP023P063
+import Discharge.ShapeCert.Income.GP023P064
+import Discharge.ShapeCert.Income.GP023P065
+import Discharge.ShapeCert.Income.GP023P066
+import Discharge.ShapeCert.Income.GP023P067
+import Discharge.ShapeCert.Income.GP023P068
+import Discharge.ShapeCert.Income.GP023P069
+import Discharge.ShapeCert.Income.GP023P070
+import Discharge.ShapeCert.Income.GP023P071
+import Discharge.ShapeCert.Income.GP023P072
+import Discharge.ShapeCert.Income.GP023P073
+import Discharge.ShapeCert.Income.GP023P074
+import Discharge.ShapeCert.Income.GP023P075
+import Discharge.ShapeCert.Income.GP023P076Done
+import Discharge.ShapeCert.Income.GP023P077Done
+import Discharge.ShapeCert.Income.GP023P078
+import Discharge.ShapeCert.Income.GP023P079
+import Discharge.ShapeCert.Income.GP023P080
+import Discharge.ShapeCert.Income.GP023P081
+import Discharge.ShapeCert.Income.GP023P082
+import Discharge.ShapeCert.Income.GP023P083
+import Discharge.ShapeCert.Income.GP023P084
+import Discharge.ShapeCert.Income.GP023P085
+import Discharge.ShapeCert.Income.GP024P064
+import Discharge.ShapeCert.Income.GP024P065
+import Discharge.ShapeCert.Income.GP024P066
+import Discharge.ShapeCert.Income.GP024P067
+import Discharge.ShapeCert.Income.GP024P068
+import Discharge.ShapeCert.Income.GP024P069
+import Discharge.ShapeCert.Income.GP024P070
+import Discharge.ShapeCert.Income.GP024P071
+import Discharge.ShapeCert.Income.GP024P072
+import Discharge.ShapeCert.Income.GP024P073
+import Discharge.ShapeCert.Income.GP024P074
+import Discharge.ShapeCert.Income.GP024P075
+import Discharge.ShapeCert.Income.GP024P076
+import Discharge.ShapeCert.Income.GP024P077Done
+import Discharge.ShapeCert.Income.GP024P078Done
+import Discharge.ShapeCert.Income.GP024P079
+import Discharge.ShapeCert.Income.GP024P080
+import Discharge.ShapeCert.Income.GP024P081
+import Discharge.ShapeCert.Income.GP024P082
+import Discharge.ShapeCert.Income.GP024P083
+import Discharge.ShapeCert.Income.GP024P084
+import Discharge.ShapeCert.Income.GP024P085
+import Discharge.ShapeCert.Income.GP024P086
+import Discharge.ShapeCert.Income.GP025P065
+import Discharge.ShapeCert.Income.GP025P066
+import Discharge.ShapeCert.Income.GP025P067
+import Discharge.ShapeCert.Income.GP025P068
+import Discharge.ShapeCert.Income.GP025P069
+import Discharge.ShapeCert.Income.GP025P070
+import Discharge.ShapeCert.Income.GP025P071
+import Discharge.ShapeCert.Income.GP025P072
+import Discharge.ShapeCert.Income.GP025P073
+import Discharge.ShapeCert.Income.GP025P074
+import Discharge.ShapeCert.Income.GP025P075
+import Discharge.ShapeCert.Income.GP025P076
+import Discharge.ShapeCert.Income.GP025P077
+import Discharge.ShapeCert.Income.GP025P078Done
+import Discharge.ShapeCert.Income.GP025P079Done
+import Discharge.ShapeCert.Income.GP025P080
+import Discharge.ShapeCert.Income.GP025P081
+import Discharge.ShapeCert.Income.GP025P082
+import Discharge.ShapeCert.Income.GP025P083
+import Discharge.ShapeCert.Income.GP025P084
+import Discharge.ShapeCert.Income.GP025P085
+import Discharge.ShapeCert.Income.GP025P086
+import Discharge.ShapeCert.Income.GP025P087
+import Discharge.ShapeCert.Income.GP026P066
+import Discharge.ShapeCert.Income.GP026P067
+import Discharge.ShapeCert.Income.GP026P068
+import Discharge.ShapeCert.Income.GP026P069
+import Discharge.ShapeCert.Income.GP026P070
+import Discharge.ShapeCert.Income.GP026P071
+import Discharge.ShapeCert.Income.GP026P072
+import Discharge.ShapeCert.Income.GP026P073
+import Discharge.ShapeCert.Income.GP026P074
+import Discharge.ShapeCert.Income.GP026P075
+import Discharge.ShapeCert.Income.GP026P076
+import Discharge.ShapeCert.Income.GP026P077
+import Discharge.ShapeCert.Income.GP026P078
+import Discharge.ShapeCert.Income.GP026P079Done
+import Discharge.ShapeCert.Income.GP026P080Done
+import Discharge.ShapeCert.Income.GP026P081
+import Discharge.ShapeCert.Income.GP026P082
+import Discharge.ShapeCert.Income.GP026P083
+import Discharge.ShapeCert.Income.GP026P084
+import Discharge.ShapeCert.Income.GP026P085
+import Discharge.ShapeCert.Income.GP026P086
+import Discharge.ShapeCert.Income.GP026P087
+import Discharge.ShapeCert.Income.GP026P088
+import Discharge.ShapeCert.Income.GP027P067
+import Discharge.ShapeCert.Income.GP027P068
+import Discharge.ShapeCert.Income.GP027P069
+import Discharge.ShapeCert.Income.GP027P070
+import Discharge.ShapeCert.Income.GP027P071
+import Discharge.ShapeCert.Income.GP027P072
+import Discharge.ShapeCert.Income.GP027P073
+import Discharge.ShapeCert.Income.GP027P074
+import Discharge.ShapeCert.Income.GP027P075
+import Discharge.ShapeCert.Income.GP027P076
+import Discharge.ShapeCert.Income.GP027P077
+import Discharge.ShapeCert.Income.GP027P078
+import Discharge.ShapeCert.Income.GP027P079
+import Discharge.ShapeCert.Income.GP027P080Done
+import Discharge.ShapeCert.Income.GP027P081Done
+import Discharge.ShapeCert.Income.GP027P082
+import Discharge.ShapeCert.Income.GP027P083
+import Discharge.ShapeCert.Income.GP027P084
+import Discharge.ShapeCert.Income.GP027P085
+import Discharge.ShapeCert.Income.GP027P086
+import Discharge.ShapeCert.Income.GP027P087
+import Discharge.ShapeCert.Income.GP027P088
+import Discharge.ShapeCert.Income.GP027P089
+import Discharge.ShapeCert.Income.GP028P068
+import Discharge.ShapeCert.Income.GP028P069
+import Discharge.ShapeCert.Income.GP028P070
+import Discharge.ShapeCert.Income.GP028P071
+import Discharge.ShapeCert.Income.GP028P072
+import Discharge.ShapeCert.Income.GP028P073
+import Discharge.ShapeCert.Income.GP028P074
+import Discharge.ShapeCert.Income.GP028P075
+import Discharge.ShapeCert.Income.GP028P076
+import Discharge.ShapeCert.Income.GP028P077
+import Discharge.ShapeCert.Income.GP028P078
+import Discharge.ShapeCert.Income.GP028P079
+import Discharge.ShapeCert.Income.GP028P080
+import Discharge.ShapeCert.Income.GP028P081Done
+import Discharge.ShapeCert.Income.GP028P082Done
+import Discharge.ShapeCert.Income.GP028P083
+import Discharge.ShapeCert.Income.GP028P084
+import Discharge.ShapeCert.Income.GP028P085
+import Discharge.ShapeCert.Income.GP028P086
+import Discharge.ShapeCert.Income.GP028P087
+import Discharge.ShapeCert.Income.GP028P088
+import Discharge.ShapeCert.Income.GP028P089
+import Discharge.ShapeCert.Income.GP028P090
+import Discharge.ShapeCert.Income.GP029P069
+import Discharge.ShapeCert.Income.GP029P070
+import Discharge.ShapeCert.Income.GP029P071
+import Discharge.ShapeCert.Income.GP029P072
+import Discharge.ShapeCert.Income.GP029P073
+import Discharge.ShapeCert.Income.GP029P074
+import Discharge.ShapeCert.Income.GP029P075
+import Discharge.ShapeCert.Income.GP029P076
+import Discharge.ShapeCert.Income.GP029P077
+import Discharge.ShapeCert.Income.GP029P078
+import Discharge.ShapeCert.Income.GP029P079
+import Discharge.ShapeCert.Income.GP029P080
+import Discharge.ShapeCert.Income.GP029P081
+import Discharge.ShapeCert.Income.GP029P082Done
+import Discharge.ShapeCert.Income.GP029P083Done
+import Discharge.ShapeCert.Income.GP029P084
+import Discharge.ShapeCert.Income.GP029P085
+import Discharge.ShapeCert.Income.GP029P086
+import Discharge.ShapeCert.Income.GP029P087
+import Discharge.ShapeCert.Income.GP029P088
+import Discharge.ShapeCert.Income.GP029P089
+import Discharge.ShapeCert.Income.GP029P090
+import Discharge.ShapeCert.Income.GP029P091
+import Discharge.ShapeCert.Income.GP030P070
+import Discharge.ShapeCert.Income.GP030P071
+import Discharge.ShapeCert.Income.GP030P072
+import Discharge.ShapeCert.Income.GP030P073
+import Discharge.ShapeCert.Income.GP030P074
+import Discharge.ShapeCert.Income.GP030P075
+import Discharge.ShapeCert.Income.GP030P076
+import Discharge.ShapeCert.Income.GP030P077
+import Discharge.ShapeCert.Income.GP030P078
+import Discharge.ShapeCert.Income.GP030P079
+import Discharge.ShapeCert.Income.GP030P080
+import Discharge.ShapeCert.Income.GP030P081
+import Discharge.ShapeCert.Income.GP030P082
+import Discharge.ShapeCert.Income.GP030P083Done
+import Discharge.ShapeCert.Income.GP030P084Done
+import Discharge.ShapeCert.Income.GP030P085
+import Discharge.ShapeCert.Income.GP030P086
+import Discharge.ShapeCert.Income.GP030P087
+import Discharge.ShapeCert.Income.GP030P088
+import Discharge.ShapeCert.Income.GP030P089
+import Discharge.ShapeCert.Income.GP030P090
+import Discharge.ShapeCert.Income.GP030P091
+import Discharge.ShapeCert.Income.GP030P092
+import Discharge.ShapeCert.Income.GP031P071
+import Discharge.ShapeCert.Income.GP031P072
+import Discharge.ShapeCert.Income.GP031P073
+import Discharge.ShapeCert.Income.GP031P074
+import Discharge.ShapeCert.Income.GP031P075
+import Discharge.ShapeCert.Income.GP031P076
+import Discharge.ShapeCert.Income.GP031P077
+import Discharge.ShapeCert.Income.GP031P078
+import Discharge.ShapeCert.Income.GP031P079
+import Discharge.ShapeCert.Income.GP031P080
+import Discharge.ShapeCert.Income.GP031P081
+import Discharge.ShapeCert.Income.GP031P082
+import Discharge.ShapeCert.Income.GP031P083
+import Discharge.ShapeCert.Income.GP031P084Done
+import Discharge.ShapeCert.Income.GP031P085Done
+import Discharge.ShapeCert.Income.GP031P086
+import Discharge.ShapeCert.Income.GP031P087
+import Discharge.ShapeCert.Income.GP031P088
+import Discharge.ShapeCert.Income.GP031P089
+import Discharge.ShapeCert.Income.GP031P090
+import Discharge.ShapeCert.Income.GP031P091
+import Discharge.ShapeCert.Income.GP031P092
+import Discharge.ShapeCert.Income.GP031P093
+import Discharge.ShapeCert.Income.GP032P072
+import Discharge.ShapeCert.Income.GP032P073
+import Discharge.ShapeCert.Income.GP032P074
+import Discharge.ShapeCert.Income.GP032P075
+import Discharge.ShapeCert.Income.GP032P076
+import Discharge.ShapeCert.Income.GP032P077
+import Discharge.ShapeCert.Income.GP032P078
+import Discharge.ShapeCert.Income.GP032P079
+import Discharge.ShapeCert.Income.GP032P080
+import Discharge.ShapeCert.Income.GP032P081
+import Discharge.ShapeCert.Income.GP032P082
+import Discharge.ShapeCert.Income.GP032P083
+import Discharge.ShapeCert.Income.GP032P084
+import Discharge.ShapeCert.Income.GP032P085Done
+import Discharge.ShapeCert.Income.GP032P086Done
+import Discharge.ShapeCert.Income.GP032P087
+import Discharge.ShapeCert.Income.GP032P088
+import Discharge.ShapeCert.Income.GP032P089
+import Discharge.ShapeCert.Income.GP032P090
+import Discharge.ShapeCert.Income.GP032P091
+import Discharge.ShapeCert.Income.GP032P092
+import Discharge.ShapeCert.Income.GP032P093
+import Discharge.ShapeCert.Income.GP032P094
+import Discharge.ShapeCert.Income.GP033P073
+import Discharge.ShapeCert.Income.GP033P074
+import Discharge.ShapeCert.Income.GP033P075
+import Discharge.ShapeCert.Income.GP033P076
+import Discharge.ShapeCert.Income.GP033P077
+import Discharge.ShapeCert.Income.GP033P078
+import Discharge.ShapeCert.Income.GP033P079
+import Discharge.ShapeCert.Income.GP033P080
+import Discharge.ShapeCert.Income.GP033P081
+import Discharge.ShapeCert.Income.GP033P082
+import Discharge.ShapeCert.Income.GP033P083
+import Discharge.ShapeCert.Income.GP033P084
+import Discharge.ShapeCert.Income.GP033P085
+import Discharge.ShapeCert.Income.GP033P086Done
+import Discharge.ShapeCert.Income.GP033P087Done
+import Discharge.ShapeCert.Income.GP033P088
+import Discharge.ShapeCert.Income.GP033P089
+import Discharge.ShapeCert.Income.GP033P090
+import Discharge.ShapeCert.Income.GP033P091
+import Discharge.ShapeCert.Income.GP033P092
+import Discharge.ShapeCert.Income.GP033P093
+import Discharge.ShapeCert.Income.GP033P094
+import Discharge.ShapeCert.Income.GP033P095
+import Discharge.ShapeCert.Income.GP034P074
+import Discharge.ShapeCert.Income.GP034P075
+import Discharge.ShapeCert.Income.GP034P076
+import Discharge.ShapeCert.Income.GP034P077
+import Discharge.ShapeCert.Income.GP034P078
+import Discharge.ShapeCert.Income.GP034P079
+import Discharge.ShapeCert.Income.GP034P080
+import Discharge.ShapeCert.Income.GP034P081
+import Discharge.ShapeCert.Income.GP034P082
+import Discharge.ShapeCert.Income.GP034P083
+import Discharge.ShapeCert.Income.GP034P084
+import Discharge.ShapeCert.Income.GP034P085
+import Discharge.ShapeCert.Income.GP034P086
+import Discharge.ShapeCert.Income.GP034P087Done
+import Discharge.ShapeCert.Income.GP034P088Done
+import Discharge.ShapeCert.Income.GP034P089
+import Discharge.ShapeCert.Income.GP034P090
+import Discharge.ShapeCert.Income.GP034P091
+import Discharge.ShapeCert.Income.GP034P092
+import Discharge.ShapeCert.Income.GP034P093
+import Discharge.ShapeCert.Income.GP034P094
+import Discharge.ShapeCert.Income.GP034P095
+import Discharge.ShapeCert.Income.GP034P096
+import Discharge.ShapeCert.Income.GP035P075
+import Discharge.ShapeCert.Income.GP035P076
+import Discharge.ShapeCert.Income.GP035P077
+import Discharge.ShapeCert.Income.GP035P078
+import Discharge.ShapeCert.Income.GP035P079
+import Discharge.ShapeCert.Income.GP035P080
+import Discharge.ShapeCert.Income.GP035P081
+import Discharge.ShapeCert.Income.GP035P082
+import Discharge.ShapeCert.Income.GP035P083
+import Discharge.ShapeCert.Income.GP035P084
+import Discharge.ShapeCert.Income.GP035P085
+import Discharge.ShapeCert.Income.GP035P086
+import Discharge.ShapeCert.Income.GP035P087
+import Discharge.ShapeCert.Income.GP035P088Done
+import Discharge.ShapeCert.Income.GP035P089Done
+import Discharge.ShapeCert.Income.GP035P090
+import Discharge.ShapeCert.Income.GP035P091
+import Discharge.ShapeCert.Income.GP035P092
+import Discharge.ShapeCert.Income.GP035P093
+import Discharge.ShapeCert.Income.GP035P094
+import Discharge.ShapeCert.Income.GP035P095
+import Discharge.ShapeCert.Income.GP035P096
+import Discharge.ShapeCert.Income.GP035P097
+import Discharge.ShapeCert.Income.GP036P076
+import Discharge.ShapeCert.Income.GP036P077
+import Discharge.ShapeCert.Income.GP036P078
+import Discharge.ShapeCert.Income.GP036P079
+import Discharge.ShapeCert.Income.GP036P080
+import Discharge.ShapeCert.Income.GP036P081
+import Discharge.ShapeCert.Income.GP036P082
+import Discharge.ShapeCert.Income.GP036P083
+import Discharge.ShapeCert.Income.GP036P084
+import Discharge.ShapeCert.Income.GP036P085
+import Discharge.ShapeCert.Income.GP036P086
+import Discharge.ShapeCert.Income.GP036P087
+import Discharge.ShapeCert.Income.GP036P088
+import Discharge.ShapeCert.Income.GP036P089Done
+import Discharge.ShapeCert.Income.GP036P090Done
+import Discharge.ShapeCert.Income.GP036P091
+import Discharge.ShapeCert.Income.GP036P092
+import Discharge.ShapeCert.Income.GP036P093
+import Discharge.ShapeCert.Income.GP036P094
+import Discharge.ShapeCert.Income.GP036P095
+import Discharge.ShapeCert.Income.GP036P096
+import Discharge.ShapeCert.Income.GP036P097
+import Discharge.ShapeCert.Income.GP036P098
+import Discharge.ShapeCert.Income.GP037P077
+import Discharge.ShapeCert.Income.GP037P078
+import Discharge.ShapeCert.Income.GP037P079
+import Discharge.ShapeCert.Income.GP037P080
+import Discharge.ShapeCert.Income.GP037P081
+import Discharge.ShapeCert.Income.GP037P082
+import Discharge.ShapeCert.Income.GP037P083
+import Discharge.ShapeCert.Income.GP037P084
+import Discharge.ShapeCert.Income.GP037P085
+import Discharge.ShapeCert.Income.GP037P086
+import Discharge.ShapeCert.Income.GP037P087
+import Discharge.ShapeCert.Income.GP037P088
+import Discharge.ShapeCert.Income.GP037P089
+import Discharge.ShapeCert.Income.GP037P090Done
+import Discharge.ShapeCert.Income.GP037P091Done
+import Discharge.ShapeCert.Income.GP037P092
+import Discharge.ShapeCert.Income.GP037P093
+import Discharge.ShapeCert.Income.GP037P094
+import Discharge.ShapeCert.Income.GP037P095
+import Discharge.ShapeCert.Income.GP037P096
+import Discharge.ShapeCert.Income.GP037P097
+import Discharge.ShapeCert.Income.GP037P098
+import Discharge.ShapeCert.Income.GP037P099
+import Discharge.ShapeCert.Income.GP038P078
+import Discharge.ShapeCert.Income.GP038P079
+import Discharge.ShapeCert.Income.GP038P080
+import Discharge.ShapeCert.Income.GP038P081
+import Discharge.ShapeCert.Income.GP038P082
+import Discharge.ShapeCert.Income.GP038P083
+import Discharge.ShapeCert.Income.GP038P084
+import Discharge.ShapeCert.Income.GP038P085
+import Discharge.ShapeCert.Income.GP038P086
+import Discharge.ShapeCert.Income.GP038P087
+import Discharge.ShapeCert.Income.GP038P088
+import Discharge.ShapeCert.Income.GP038P089
+import Discharge.ShapeCert.Income.GP038P090
+import Discharge.ShapeCert.Income.GP038P091Done
+import Discharge.ShapeCert.Income.GP038P092Done
+import Discharge.ShapeCert.Income.GP038P093
+import Discharge.ShapeCert.Income.GP038P094
+import Discharge.ShapeCert.Income.GP038P095
+import Discharge.ShapeCert.Income.GP038P096
+import Discharge.ShapeCert.Income.GP038P097
+import Discharge.ShapeCert.Income.GP038P098
+import Discharge.ShapeCert.Income.GP038P099
+import Discharge.ShapeCert.Income.GP038P100
+import Discharge.ShapeCert.Income.GP039P079
+import Discharge.ShapeCert.Income.GP039P080
+import Discharge.ShapeCert.Income.GP039P081
+import Discharge.ShapeCert.Income.GP039P082
+import Discharge.ShapeCert.Income.GP039P083
+import Discharge.ShapeCert.Income.GP039P084
+import Discharge.ShapeCert.Income.GP039P085
+import Discharge.ShapeCert.Income.GP039P086
+import Discharge.ShapeCert.Income.GP039P087
+import Discharge.ShapeCert.Income.GP039P088
+import Discharge.ShapeCert.Income.GP039P089
+import Discharge.ShapeCert.Income.GP039P090
+import Discharge.ShapeCert.Income.GP039P091
+import Discharge.ShapeCert.Income.GP039P092Done
+import Discharge.ShapeCert.Income.GP039P093Done
+import Discharge.ShapeCert.Income.GP039P094
+import Discharge.ShapeCert.Income.GP039P095
+import Discharge.ShapeCert.Income.GP039P096
+import Discharge.ShapeCert.Income.GP039P097
+import Discharge.ShapeCert.Income.GP039P098
+import Discharge.ShapeCert.Income.GP039P099
+import Discharge.ShapeCert.Income.GP039P100
+import Discharge.ShapeCert.Income.GP039P101
+import Discharge.ShapeCert.Income.GP040P080
+import Discharge.ShapeCert.Income.GP040P081
+import Discharge.ShapeCert.Income.GP040P082
+import Discharge.ShapeCert.Income.GP040P083
+import Discharge.ShapeCert.Income.GP040P084
+import Discharge.ShapeCert.Income.GP040P085
+import Discharge.ShapeCert.Income.GP040P086
+import Discharge.ShapeCert.Income.GP040P087
+import Discharge.ShapeCert.Income.GP040P088
+import Discharge.ShapeCert.Income.GP040P089
+import Discharge.ShapeCert.Income.GP040P090
+import Discharge.ShapeCert.Income.GP040P091
+import Discharge.ShapeCert.Income.GP040P092
+import Discharge.ShapeCert.Income.GP040P093Done
+import Discharge.ShapeCert.Income.GP040P094Done
+import Discharge.ShapeCert.Income.GP040P095
+import Discharge.ShapeCert.Income.GP040P096
+import Discharge.ShapeCert.Income.GP040P097
+import Discharge.ShapeCert.Income.GP040P098
+import Discharge.ShapeCert.Income.GP040P099
+import Discharge.ShapeCert.Income.GP040P100
+import Discharge.ShapeCert.Income.GP040P101
+import Discharge.ShapeCert.Income.GP040P102
+
+namespace Witsenhausen.Anchor.Discharge.ShapeCert.Income.F210
+
+set_option maxHeartbeats 400000000
+set_option maxRecDepth 32000
+set_option exponentiation.threshold 1024
+
+private theorem strip210P3 : RowDone Charts.extra .double₁ .first false 3 :=
+    checkedRow 3 43 65 (by decide +kernel)
+        (Segment.join 54
+        (Segment.join 48
+        (Segment.join 45
+        (Segment.join 44
+        (Segment.join 43
+        (Segment.one GP003P043.paid210)
+        (Segment.one GP003P044.paid210))
+        (Segment.one GP003P045.paid210))
+        (Segment.join 47
+        (Segment.join 46
+        (Segment.one GP003P046.paid210)
+        (Segment.one GP003P047.paid210))
+        (Segment.one GP003P048.paid210)))
+        (Segment.join 51
+        (Segment.join 50
+        (Segment.join 49
+        (Segment.one GP003P049.paid210)
+        (Segment.one GP003P050.paid210))
+        (Segment.one GP003P051.paid210))
+        (Segment.join 53
+        (Segment.join 52
+        (Segment.one GP003P052.paid210)
+        (Segment.one GP003P053.paid210))
+        (Segment.one GP003P054.paid210))))
+        (Segment.join 60
+        (Segment.join 57
+        (Segment.join 56
+        (Segment.join 55
+        (Segment.one GP003P055.paid210)
+        (Segment.one GP003P056Done.paid210))
+        (Segment.one GP003P057.paid210))
+        (Segment.join 59
+        (Segment.join 58
+        (Segment.one GP003P058.paid210)
+        (Segment.one GP003P059.paid210))
+        (Segment.one GP003P060.paid210)))
+        (Segment.join 63
+        (Segment.join 62
+        (Segment.join 61
+        (Segment.one GP003P061.paid210)
+        (Segment.one GP003P062.paid210))
+        (Segment.one GP003P063.paid210))
+        (Segment.join 64
+        (Segment.one GP003P064.paid210)
+        (Segment.one GP003P065.paid210)))))
+
+private theorem strip210P4 : RowDone Charts.extra .double₁ .first false 4 :=
+    checkedRow 4 44 66 (by decide +kernel)
+        (Segment.join 55
+        (Segment.join 49
+        (Segment.join 46
+        (Segment.join 45
+        (Segment.join 44
+        (Segment.one GP004P044.paid210)
+        (Segment.one GP004P045.paid210))
+        (Segment.one GP004P046.paid210))
+        (Segment.join 48
+        (Segment.join 47
+        (Segment.one GP004P047.paid210)
+        (Segment.one GP004P048.paid210))
+        (Segment.one GP004P049.paid210)))
+        (Segment.join 52
+        (Segment.join 51
+        (Segment.join 50
+        (Segment.one GP004P050.paid210)
+        (Segment.one GP004P051.paid210))
+        (Segment.one GP004P052.paid210))
+        (Segment.join 54
+        (Segment.join 53
+        (Segment.one GP004P053.paid210)
+        (Segment.one GP004P054.paid210))
+        (Segment.one GP004P055.paid210))))
+        (Segment.join 61
+        (Segment.join 58
+        (Segment.join 57
+        (Segment.join 56
+        (Segment.one GP004P056.paid210)
+        (Segment.one GP004P057Done.paid210))
+        (Segment.one GP004P058.paid210))
+        (Segment.join 60
+        (Segment.join 59
+        (Segment.one GP004P059.paid210)
+        (Segment.one GP004P060.paid210))
+        (Segment.one GP004P061.paid210)))
+        (Segment.join 64
+        (Segment.join 63
+        (Segment.join 62
+        (Segment.one GP004P062.paid210)
+        (Segment.one GP004P063.paid210))
+        (Segment.one GP004P064.paid210))
+        (Segment.join 65
+        (Segment.one GP004P065.paid210)
+        (Segment.one GP004P066.paid210)))))
+
+private theorem strip210P5 : RowDone Charts.extra .double₁ .first false 5 :=
+    checkedRow 5 45 67 (by decide +kernel)
+        (Segment.join 56
+        (Segment.join 50
+        (Segment.join 47
+        (Segment.join 46
+        (Segment.join 45
+        (Segment.one GP005P045.paid210)
+        (Segment.one GP005P046.paid210))
+        (Segment.one GP005P047.paid210))
+        (Segment.join 49
+        (Segment.join 48
+        (Segment.one GP005P048.paid210)
+        (Segment.one GP005P049.paid210))
+        (Segment.one GP005P050.paid210)))
+        (Segment.join 53
+        (Segment.join 52
+        (Segment.join 51
+        (Segment.one GP005P051.paid210)
+        (Segment.one GP005P052.paid210))
+        (Segment.one GP005P053.paid210))
+        (Segment.join 55
+        (Segment.join 54
+        (Segment.one GP005P054.paid210)
+        (Segment.one GP005P055.paid210))
+        (Segment.one GP005P056.paid210))))
+        (Segment.join 62
+        (Segment.join 59
+        (Segment.join 58
+        (Segment.join 57
+        (Segment.one GP005P057.paid210)
+        (Segment.one GP005P058Done.paid210))
+        (Segment.one GP005P059.paid210))
+        (Segment.join 61
+        (Segment.join 60
+        (Segment.one GP005P060.paid210)
+        (Segment.one GP005P061.paid210))
+        (Segment.one GP005P062.paid210)))
+        (Segment.join 65
+        (Segment.join 64
+        (Segment.join 63
+        (Segment.one GP005P063.paid210)
+        (Segment.one GP005P064.paid210))
+        (Segment.one GP005P065.paid210))
+        (Segment.join 66
+        (Segment.one GP005P066.paid210)
+        (Segment.one GP005P067.paid210)))))
+
+private theorem strip210P6 : RowDone Charts.extra .double₁ .first false 6 :=
+    checkedRow 6 46 68 (by decide +kernel)
+        (Segment.join 57
+        (Segment.join 51
+        (Segment.join 48
+        (Segment.join 47
+        (Segment.join 46
+        (Segment.one GP006P046.paid210)
+        (Segment.one GP006P047.paid210))
+        (Segment.one GP006P048.paid210))
+        (Segment.join 50
+        (Segment.join 49
+        (Segment.one GP006P049.paid210)
+        (Segment.one GP006P050.paid210))
+        (Segment.one GP006P051.paid210)))
+        (Segment.join 54
+        (Segment.join 53
+        (Segment.join 52
+        (Segment.one GP006P052.paid210)
+        (Segment.one GP006P053.paid210))
+        (Segment.one GP006P054.paid210))
+        (Segment.join 56
+        (Segment.join 55
+        (Segment.one GP006P055.paid210)
+        (Segment.one GP006P056.paid210))
+        (Segment.one GP006P057.paid210))))
+        (Segment.join 63
+        (Segment.join 60
+        (Segment.join 59
+        (Segment.join 58
+        (Segment.one GP006P058.paid210)
+        (Segment.one GP006P059Done.paid210))
+        (Segment.one GP006P060.paid210))
+        (Segment.join 62
+        (Segment.join 61
+        (Segment.one GP006P061.paid210)
+        (Segment.one GP006P062.paid210))
+        (Segment.one GP006P063.paid210)))
+        (Segment.join 66
+        (Segment.join 65
+        (Segment.join 64
+        (Segment.one GP006P064.paid210)
+        (Segment.one GP006P065.paid210))
+        (Segment.one GP006P066.paid210))
+        (Segment.join 67
+        (Segment.one GP006P067.paid210)
+        (Segment.one GP006P068.paid210)))))
+
+private theorem strip210P7 : RowDone Charts.extra .double₁ .first false 7 :=
+    checkedRow 7 47 69 (by decide +kernel)
+        (Segment.join 58
+        (Segment.join 52
+        (Segment.join 49
+        (Segment.join 48
+        (Segment.join 47
+        (Segment.one GP007P047.paid210)
+        (Segment.one GP007P048.paid210))
+        (Segment.one GP007P049.paid210))
+        (Segment.join 51
+        (Segment.join 50
+        (Segment.one GP007P050.paid210)
+        (Segment.one GP007P051.paid210))
+        (Segment.one GP007P052.paid210)))
+        (Segment.join 55
+        (Segment.join 54
+        (Segment.join 53
+        (Segment.one GP007P053.paid210)
+        (Segment.one GP007P054.paid210))
+        (Segment.one GP007P055.paid210))
+        (Segment.join 57
+        (Segment.join 56
+        (Segment.one GP007P056.paid210)
+        (Segment.one GP007P057.paid210))
+        (Segment.one GP007P058.paid210))))
+        (Segment.join 64
+        (Segment.join 61
+        (Segment.join 60
+        (Segment.join 59
+        (Segment.one GP007P059.paid210)
+        (Segment.one GP007P060Done.paid210))
+        (Segment.one GP007P061.paid210))
+        (Segment.join 63
+        (Segment.join 62
+        (Segment.one GP007P062.paid210)
+        (Segment.one GP007P063.paid210))
+        (Segment.one GP007P064.paid210)))
+        (Segment.join 67
+        (Segment.join 66
+        (Segment.join 65
+        (Segment.one GP007P065.paid210)
+        (Segment.one GP007P066.paid210))
+        (Segment.one GP007P067.paid210))
+        (Segment.join 68
+        (Segment.one GP007P068.paid210)
+        (Segment.one GP007P069.paid210)))))
+
+private theorem strip210P8 : RowDone Charts.extra .double₁ .first false 8 :=
+    checkedRow 8 48 70 (by decide +kernel)
+        (Segment.join 59
+        (Segment.join 53
+        (Segment.join 50
+        (Segment.join 49
+        (Segment.join 48
+        (Segment.one GP008P048.paid210)
+        (Segment.one GP008P049.paid210))
+        (Segment.one GP008P050.paid210))
+        (Segment.join 52
+        (Segment.join 51
+        (Segment.one GP008P051.paid210)
+        (Segment.one GP008P052.paid210))
+        (Segment.one GP008P053.paid210)))
+        (Segment.join 56
+        (Segment.join 55
+        (Segment.join 54
+        (Segment.one GP008P054.paid210)
+        (Segment.one GP008P055.paid210))
+        (Segment.one GP008P056.paid210))
+        (Segment.join 58
+        (Segment.join 57
+        (Segment.one GP008P057.paid210)
+        (Segment.one GP008P058.paid210))
+        (Segment.one GP008P059.paid210))))
+        (Segment.join 65
+        (Segment.join 62
+        (Segment.join 61
+        (Segment.join 60
+        (Segment.one GP008P060.paid210)
+        (Segment.one GP008P061Done.paid210))
+        (Segment.one GP008P062.paid210))
+        (Segment.join 64
+        (Segment.join 63
+        (Segment.one GP008P063.paid210)
+        (Segment.one GP008P064.paid210))
+        (Segment.one GP008P065.paid210)))
+        (Segment.join 68
+        (Segment.join 67
+        (Segment.join 66
+        (Segment.one GP008P066.paid210)
+        (Segment.one GP008P067.paid210))
+        (Segment.one GP008P068.paid210))
+        (Segment.join 69
+        (Segment.one GP008P069.paid210)
+        (Segment.one GP008P070.paid210)))))
+
+private theorem strip210P9 : RowDone Charts.extra .double₁ .first false 9 :=
+    checkedRow 9 49 71 (by decide +kernel)
+        (Segment.join 60
+        (Segment.join 54
+        (Segment.join 51
+        (Segment.join 50
+        (Segment.join 49
+        (Segment.one GP009P049.paid210)
+        (Segment.one GP009P050.paid210))
+        (Segment.one GP009P051.paid210))
+        (Segment.join 53
+        (Segment.join 52
+        (Segment.one GP009P052.paid210)
+        (Segment.one GP009P053.paid210))
+        (Segment.one GP009P054.paid210)))
+        (Segment.join 57
+        (Segment.join 56
+        (Segment.join 55
+        (Segment.one GP009P055.paid210)
+        (Segment.one GP009P056.paid210))
+        (Segment.one GP009P057.paid210))
+        (Segment.join 59
+        (Segment.join 58
+        (Segment.one GP009P058.paid210)
+        (Segment.one GP009P059.paid210))
+        (Segment.one GP009P060.paid210))))
+        (Segment.join 66
+        (Segment.join 63
+        (Segment.join 62
+        (Segment.join 61
+        (Segment.one GP009P061.paid210)
+        (Segment.one GP009P062Done.paid210))
+        (Segment.one GP009P063.paid210))
+        (Segment.join 65
+        (Segment.join 64
+        (Segment.one GP009P064.paid210)
+        (Segment.one GP009P065.paid210))
+        (Segment.one GP009P066.paid210)))
+        (Segment.join 69
+        (Segment.join 68
+        (Segment.join 67
+        (Segment.one GP009P067.paid210)
+        (Segment.one GP009P068.paid210))
+        (Segment.one GP009P069.paid210))
+        (Segment.join 70
+        (Segment.one GP009P070.paid210)
+        (Segment.one GP009P071.paid210)))))
+
+private theorem strip210P10 : RowDone Charts.extra .double₁ .first false 10 :=
+    checkedRow 10 50 72 (by decide +kernel)
+        (Segment.join 61
+        (Segment.join 55
+        (Segment.join 52
+        (Segment.join 51
+        (Segment.join 50
+        (Segment.one GP010P050.paid210)
+        (Segment.one GP010P051.paid210))
+        (Segment.one GP010P052.paid210))
+        (Segment.join 54
+        (Segment.join 53
+        (Segment.one GP010P053.paid210)
+        (Segment.one GP010P054.paid210))
+        (Segment.one GP010P055.paid210)))
+        (Segment.join 58
+        (Segment.join 57
+        (Segment.join 56
+        (Segment.one GP010P056.paid210)
+        (Segment.one GP010P057.paid210))
+        (Segment.one GP010P058.paid210))
+        (Segment.join 60
+        (Segment.join 59
+        (Segment.one GP010P059.paid210)
+        (Segment.one GP010P060.paid210))
+        (Segment.one GP010P061.paid210))))
+        (Segment.join 67
+        (Segment.join 64
+        (Segment.join 63
+        (Segment.join 62
+        (Segment.one GP010P062.paid210)
+        (Segment.one GP010P063Done.paid210))
+        (Segment.one GP010P064.paid210))
+        (Segment.join 66
+        (Segment.join 65
+        (Segment.one GP010P065.paid210)
+        (Segment.one GP010P066.paid210))
+        (Segment.one GP010P067.paid210)))
+        (Segment.join 70
+        (Segment.join 69
+        (Segment.join 68
+        (Segment.one GP010P068.paid210)
+        (Segment.one GP010P069.paid210))
+        (Segment.one GP010P070.paid210))
+        (Segment.join 71
+        (Segment.one GP010P071.paid210)
+        (Segment.one GP010P072.paid210)))))
+
+private theorem strip210P11 : RowDone Charts.extra .double₁ .first false 11 :=
+    checkedRow 11 51 73 (by decide +kernel)
+        (Segment.join 62
+        (Segment.join 56
+        (Segment.join 53
+        (Segment.join 52
+        (Segment.join 51
+        (Segment.one GP011P051.paid210)
+        (Segment.one GP011P052.paid210))
+        (Segment.one GP011P053.paid210))
+        (Segment.join 55
+        (Segment.join 54
+        (Segment.one GP011P054.paid210)
+        (Segment.one GP011P055.paid210))
+        (Segment.one GP011P056.paid210)))
+        (Segment.join 59
+        (Segment.join 58
+        (Segment.join 57
+        (Segment.one GP011P057.paid210)
+        (Segment.one GP011P058.paid210))
+        (Segment.one GP011P059.paid210))
+        (Segment.join 61
+        (Segment.join 60
+        (Segment.one GP011P060.paid210)
+        (Segment.one GP011P061.paid210))
+        (Segment.one GP011P062.paid210))))
+        (Segment.join 68
+        (Segment.join 65
+        (Segment.join 64
+        (Segment.join 63
+        (Segment.one GP011P063.paid210)
+        (Segment.one GP011P064Done.paid210))
+        (Segment.one GP011P065.paid210))
+        (Segment.join 67
+        (Segment.join 66
+        (Segment.one GP011P066.paid210)
+        (Segment.one GP011P067.paid210))
+        (Segment.one GP011P068.paid210)))
+        (Segment.join 71
+        (Segment.join 70
+        (Segment.join 69
+        (Segment.one GP011P069.paid210)
+        (Segment.one GP011P070.paid210))
+        (Segment.one GP011P071.paid210))
+        (Segment.join 72
+        (Segment.one GP011P072.paid210)
+        (Segment.one GP011P073.paid210)))))
+
+private theorem strip210P12 : RowDone Charts.extra .double₁ .first false 12 :=
+    checkedRow 12 52 74 (by decide +kernel)
+        (Segment.join 63
+        (Segment.join 57
+        (Segment.join 54
+        (Segment.join 53
+        (Segment.join 52
+        (Segment.one GP012P052.paid210)
+        (Segment.one GP012P053.paid210))
+        (Segment.one GP012P054.paid210))
+        (Segment.join 56
+        (Segment.join 55
+        (Segment.one GP012P055.paid210)
+        (Segment.one GP012P056.paid210))
+        (Segment.one GP012P057.paid210)))
+        (Segment.join 60
+        (Segment.join 59
+        (Segment.join 58
+        (Segment.one GP012P058.paid210)
+        (Segment.one GP012P059.paid210))
+        (Segment.one GP012P060.paid210))
+        (Segment.join 62
+        (Segment.join 61
+        (Segment.one GP012P061.paid210)
+        (Segment.one GP012P062.paid210))
+        (Segment.one GP012P063.paid210))))
+        (Segment.join 69
+        (Segment.join 66
+        (Segment.join 65
+        (Segment.join 64
+        (Segment.one GP012P064.paid210)
+        (Segment.one GP012P065Done.paid210))
+        (Segment.one GP012P066.paid210))
+        (Segment.join 68
+        (Segment.join 67
+        (Segment.one GP012P067.paid210)
+        (Segment.one GP012P068.paid210))
+        (Segment.one GP012P069.paid210)))
+        (Segment.join 72
+        (Segment.join 71
+        (Segment.join 70
+        (Segment.one GP012P070.paid210)
+        (Segment.one GP012P071.paid210))
+        (Segment.one GP012P072.paid210))
+        (Segment.join 73
+        (Segment.one GP012P073.paid210)
+        (Segment.one GP012P074.paid210)))))
+
+private theorem strip210P13 : RowDone Charts.extra .double₁ .first false 13 :=
+    checkedRow 13 53 75 (by decide +kernel)
+        (Segment.join 64
+        (Segment.join 58
+        (Segment.join 55
+        (Segment.join 54
+        (Segment.join 53
+        (Segment.one GP013P053.paid210)
+        (Segment.one GP013P054.paid210))
+        (Segment.one GP013P055.paid210))
+        (Segment.join 57
+        (Segment.join 56
+        (Segment.one GP013P056.paid210)
+        (Segment.one GP013P057.paid210))
+        (Segment.one GP013P058.paid210)))
+        (Segment.join 61
+        (Segment.join 60
+        (Segment.join 59
+        (Segment.one GP013P059.paid210)
+        (Segment.one GP013P060.paid210))
+        (Segment.one GP013P061.paid210))
+        (Segment.join 63
+        (Segment.join 62
+        (Segment.one GP013P062.paid210)
+        (Segment.one GP013P063.paid210))
+        (Segment.one GP013P064.paid210))))
+        (Segment.join 70
+        (Segment.join 67
+        (Segment.join 66
+        (Segment.join 65
+        (Segment.one GP013P065.paid210)
+        (Segment.one GP013P066Done.paid210))
+        (Segment.one GP013P067Done.paid210))
+        (Segment.join 69
+        (Segment.join 68
+        (Segment.one GP013P068.paid210)
+        (Segment.one GP013P069.paid210))
+        (Segment.one GP013P070.paid210)))
+        (Segment.join 73
+        (Segment.join 72
+        (Segment.join 71
+        (Segment.one GP013P071.paid210)
+        (Segment.one GP013P072.paid210))
+        (Segment.one GP013P073.paid210))
+        (Segment.join 74
+        (Segment.one GP013P074.paid210)
+        (Segment.one GP013P075.paid210)))))
+
+private theorem strip210P14 : RowDone Charts.extra .double₁ .first false 14 :=
+    checkedRow 14 54 76 (by decide +kernel)
+        (Segment.join 65
+        (Segment.join 59
+        (Segment.join 56
+        (Segment.join 55
+        (Segment.join 54
+        (Segment.one GP014P054.paid210)
+        (Segment.one GP014P055.paid210))
+        (Segment.one GP014P056.paid210))
+        (Segment.join 58
+        (Segment.join 57
+        (Segment.one GP014P057.paid210)
+        (Segment.one GP014P058.paid210))
+        (Segment.one GP014P059.paid210)))
+        (Segment.join 62
+        (Segment.join 61
+        (Segment.join 60
+        (Segment.one GP014P060.paid210)
+        (Segment.one GP014P061.paid210))
+        (Segment.one GP014P062.paid210))
+        (Segment.join 64
+        (Segment.join 63
+        (Segment.one GP014P063.paid210)
+        (Segment.one GP014P064.paid210))
+        (Segment.one GP014P065.paid210))))
+        (Segment.join 71
+        (Segment.join 68
+        (Segment.join 67
+        (Segment.join 66
+        (Segment.one GP014P066.paid210)
+        (Segment.one GP014P067Done.paid210))
+        (Segment.one GP014P068Done.paid210))
+        (Segment.join 70
+        (Segment.join 69
+        (Segment.one GP014P069.paid210)
+        (Segment.one GP014P070.paid210))
+        (Segment.one GP014P071.paid210)))
+        (Segment.join 74
+        (Segment.join 73
+        (Segment.join 72
+        (Segment.one GP014P072.paid210)
+        (Segment.one GP014P073.paid210))
+        (Segment.one GP014P074.paid210))
+        (Segment.join 75
+        (Segment.one GP014P075.paid210)
+        (Segment.one GP014P076.paid210)))))
+
+private theorem strip210P15 : RowDone Charts.extra .double₁ .first false 15 :=
+    checkedRow 15 55 77 (by decide +kernel)
+        (Segment.join 66
+        (Segment.join 60
+        (Segment.join 57
+        (Segment.join 56
+        (Segment.join 55
+        (Segment.one GP015P055.paid210)
+        (Segment.one GP015P056.paid210))
+        (Segment.one GP015P057.paid210))
+        (Segment.join 59
+        (Segment.join 58
+        (Segment.one GP015P058.paid210)
+        (Segment.one GP015P059.paid210))
+        (Segment.one GP015P060.paid210)))
+        (Segment.join 63
+        (Segment.join 62
+        (Segment.join 61
+        (Segment.one GP015P061.paid210)
+        (Segment.one GP015P062.paid210))
+        (Segment.one GP015P063.paid210))
+        (Segment.join 65
+        (Segment.join 64
+        (Segment.one GP015P064.paid210)
+        (Segment.one GP015P065.paid210))
+        (Segment.one GP015P066.paid210))))
+        (Segment.join 72
+        (Segment.join 69
+        (Segment.join 68
+        (Segment.join 67
+        (Segment.one GP015P067.paid210)
+        (Segment.one GP015P068Done.paid210))
+        (Segment.one GP015P069Done.paid210))
+        (Segment.join 71
+        (Segment.join 70
+        (Segment.one GP015P070.paid210)
+        (Segment.one GP015P071.paid210))
+        (Segment.one GP015P072.paid210)))
+        (Segment.join 75
+        (Segment.join 74
+        (Segment.join 73
+        (Segment.one GP015P073.paid210)
+        (Segment.one GP015P074.paid210))
+        (Segment.one GP015P075.paid210))
+        (Segment.join 76
+        (Segment.one GP015P076.paid210)
+        (Segment.one GP015P077.paid210)))))
+
+private theorem strip210P16 : RowDone Charts.extra .double₁ .first false 16 :=
+    checkedRow 16 56 78 (by decide +kernel)
+        (Segment.join 67
+        (Segment.join 61
+        (Segment.join 58
+        (Segment.join 57
+        (Segment.join 56
+        (Segment.one GP016P056.paid210)
+        (Segment.one GP016P057.paid210))
+        (Segment.one GP016P058.paid210))
+        (Segment.join 60
+        (Segment.join 59
+        (Segment.one GP016P059.paid210)
+        (Segment.one GP016P060.paid210))
+        (Segment.one GP016P061.paid210)))
+        (Segment.join 64
+        (Segment.join 63
+        (Segment.join 62
+        (Segment.one GP016P062.paid210)
+        (Segment.one GP016P063.paid210))
+        (Segment.one GP016P064.paid210))
+        (Segment.join 66
+        (Segment.join 65
+        (Segment.one GP016P065.paid210)
+        (Segment.one GP016P066.paid210))
+        (Segment.one GP016P067.paid210))))
+        (Segment.join 73
+        (Segment.join 70
+        (Segment.join 69
+        (Segment.join 68
+        (Segment.one GP016P068.paid210)
+        (Segment.one GP016P069Done.paid210))
+        (Segment.one GP016P070Done.paid210))
+        (Segment.join 72
+        (Segment.join 71
+        (Segment.one GP016P071.paid210)
+        (Segment.one GP016P072.paid210))
+        (Segment.one GP016P073.paid210)))
+        (Segment.join 76
+        (Segment.join 75
+        (Segment.join 74
+        (Segment.one GP016P074.paid210)
+        (Segment.one GP016P075.paid210))
+        (Segment.one GP016P076.paid210))
+        (Segment.join 77
+        (Segment.one GP016P077.paid210)
+        (Segment.one GP016P078.paid210)))))
+
+private theorem strip210P17 : RowDone Charts.extra .double₁ .first false 17 :=
+    checkedRow 17 57 79 (by decide +kernel)
+        (Segment.join 68
+        (Segment.join 62
+        (Segment.join 59
+        (Segment.join 58
+        (Segment.join 57
+        (Segment.one GP017P057.paid210)
+        (Segment.one GP017P058.paid210))
+        (Segment.one GP017P059.paid210))
+        (Segment.join 61
+        (Segment.join 60
+        (Segment.one GP017P060.paid210)
+        (Segment.one GP017P061.paid210))
+        (Segment.one GP017P062.paid210)))
+        (Segment.join 65
+        (Segment.join 64
+        (Segment.join 63
+        (Segment.one GP017P063.paid210)
+        (Segment.one GP017P064.paid210))
+        (Segment.one GP017P065.paid210))
+        (Segment.join 67
+        (Segment.join 66
+        (Segment.one GP017P066.paid210)
+        (Segment.one GP017P067.paid210))
+        (Segment.one GP017P068.paid210))))
+        (Segment.join 74
+        (Segment.join 71
+        (Segment.join 70
+        (Segment.join 69
+        (Segment.one GP017P069.paid210)
+        (Segment.one GP017P070Done.paid210))
+        (Segment.one GP017P071Done.paid210))
+        (Segment.join 73
+        (Segment.join 72
+        (Segment.one GP017P072.paid210)
+        (Segment.one GP017P073.paid210))
+        (Segment.one GP017P074.paid210)))
+        (Segment.join 77
+        (Segment.join 76
+        (Segment.join 75
+        (Segment.one GP017P075.paid210)
+        (Segment.one GP017P076.paid210))
+        (Segment.one GP017P077.paid210))
+        (Segment.join 78
+        (Segment.one GP017P078.paid210)
+        (Segment.one GP017P079.paid210)))))
+
+private theorem strip210P18 : RowDone Charts.extra .double₁ .first false 18 :=
+    checkedRow 18 58 80 (by decide +kernel)
+        (Segment.join 69
+        (Segment.join 63
+        (Segment.join 60
+        (Segment.join 59
+        (Segment.join 58
+        (Segment.one GP018P058.paid210)
+        (Segment.one GP018P059.paid210))
+        (Segment.one GP018P060.paid210))
+        (Segment.join 62
+        (Segment.join 61
+        (Segment.one GP018P061.paid210)
+        (Segment.one GP018P062.paid210))
+        (Segment.one GP018P063.paid210)))
+        (Segment.join 66
+        (Segment.join 65
+        (Segment.join 64
+        (Segment.one GP018P064.paid210)
+        (Segment.one GP018P065.paid210))
+        (Segment.one GP018P066.paid210))
+        (Segment.join 68
+        (Segment.join 67
+        (Segment.one GP018P067.paid210)
+        (Segment.one GP018P068.paid210))
+        (Segment.one GP018P069.paid210))))
+        (Segment.join 75
+        (Segment.join 72
+        (Segment.join 71
+        (Segment.join 70
+        (Segment.one GP018P070.paid210)
+        (Segment.one GP018P071Done.paid210))
+        (Segment.one GP018P072Done.paid210))
+        (Segment.join 74
+        (Segment.join 73
+        (Segment.one GP018P073.paid210)
+        (Segment.one GP018P074.paid210))
+        (Segment.one GP018P075.paid210)))
+        (Segment.join 78
+        (Segment.join 77
+        (Segment.join 76
+        (Segment.one GP018P076.paid210)
+        (Segment.one GP018P077.paid210))
+        (Segment.one GP018P078.paid210))
+        (Segment.join 79
+        (Segment.one GP018P079.paid210)
+        (Segment.one GP018P080.paid210)))))
+
+private theorem strip210P19 : RowDone Charts.extra .double₁ .first false 19 :=
+    checkedRow 19 59 81 (by decide +kernel)
+        (Segment.join 70
+        (Segment.join 64
+        (Segment.join 61
+        (Segment.join 60
+        (Segment.join 59
+        (Segment.one GP019P059.paid210)
+        (Segment.one GP019P060.paid210))
+        (Segment.one GP019P061.paid210))
+        (Segment.join 63
+        (Segment.join 62
+        (Segment.one GP019P062.paid210)
+        (Segment.one GP019P063.paid210))
+        (Segment.one GP019P064.paid210)))
+        (Segment.join 67
+        (Segment.join 66
+        (Segment.join 65
+        (Segment.one GP019P065.paid210)
+        (Segment.one GP019P066.paid210))
+        (Segment.one GP019P067.paid210))
+        (Segment.join 69
+        (Segment.join 68
+        (Segment.one GP019P068.paid210)
+        (Segment.one GP019P069.paid210))
+        (Segment.one GP019P070.paid210))))
+        (Segment.join 76
+        (Segment.join 73
+        (Segment.join 72
+        (Segment.join 71
+        (Segment.one GP019P071.paid210)
+        (Segment.one GP019P072Done.paid210))
+        (Segment.one GP019P073Done.paid210))
+        (Segment.join 75
+        (Segment.join 74
+        (Segment.one GP019P074.paid210)
+        (Segment.one GP019P075.paid210))
+        (Segment.one GP019P076.paid210)))
+        (Segment.join 79
+        (Segment.join 78
+        (Segment.join 77
+        (Segment.one GP019P077.paid210)
+        (Segment.one GP019P078.paid210))
+        (Segment.one GP019P079.paid210))
+        (Segment.join 80
+        (Segment.one GP019P080.paid210)
+        (Segment.one GP019P081.paid210)))))
+
+private theorem strip210P20 : RowDone Charts.extra .double₁ .first false 20 :=
+    checkedRow 20 60 82 (by decide +kernel)
+        (Segment.join 71
+        (Segment.join 65
+        (Segment.join 62
+        (Segment.join 61
+        (Segment.join 60
+        (Segment.one GP020P060.paid210)
+        (Segment.one GP020P061.paid210))
+        (Segment.one GP020P062.paid210))
+        (Segment.join 64
+        (Segment.join 63
+        (Segment.one GP020P063.paid210)
+        (Segment.one GP020P064.paid210))
+        (Segment.one GP020P065.paid210)))
+        (Segment.join 68
+        (Segment.join 67
+        (Segment.join 66
+        (Segment.one GP020P066.paid210)
+        (Segment.one GP020P067.paid210))
+        (Segment.one GP020P068.paid210))
+        (Segment.join 70
+        (Segment.join 69
+        (Segment.one GP020P069.paid210)
+        (Segment.one GP020P070.paid210))
+        (Segment.one GP020P071.paid210))))
+        (Segment.join 77
+        (Segment.join 74
+        (Segment.join 73
+        (Segment.join 72
+        (Segment.one GP020P072.paid210)
+        (Segment.one GP020P073Done.paid210))
+        (Segment.one GP020P074Done.paid210))
+        (Segment.join 76
+        (Segment.join 75
+        (Segment.one GP020P075.paid210)
+        (Segment.one GP020P076.paid210))
+        (Segment.one GP020P077.paid210)))
+        (Segment.join 80
+        (Segment.join 79
+        (Segment.join 78
+        (Segment.one GP020P078.paid210)
+        (Segment.one GP020P079.paid210))
+        (Segment.one GP020P080.paid210))
+        (Segment.join 81
+        (Segment.one GP020P081.paid210)
+        (Segment.one GP020P082.paid210)))))
+
+private theorem strip210P21 : RowDone Charts.extra .double₁ .first false 21 :=
+    checkedRow 21 61 83 (by decide +kernel)
+        (Segment.join 72
+        (Segment.join 66
+        (Segment.join 63
+        (Segment.join 62
+        (Segment.join 61
+        (Segment.one GP021P061.paid210)
+        (Segment.one GP021P062.paid210))
+        (Segment.one GP021P063.paid210))
+        (Segment.join 65
+        (Segment.join 64
+        (Segment.one GP021P064.paid210)
+        (Segment.one GP021P065.paid210))
+        (Segment.one GP021P066.paid210)))
+        (Segment.join 69
+        (Segment.join 68
+        (Segment.join 67
+        (Segment.one GP021P067.paid210)
+        (Segment.one GP021P068.paid210))
+        (Segment.one GP021P069.paid210))
+        (Segment.join 71
+        (Segment.join 70
+        (Segment.one GP021P070.paid210)
+        (Segment.one GP021P071.paid210))
+        (Segment.one GP021P072.paid210))))
+        (Segment.join 78
+        (Segment.join 75
+        (Segment.join 74
+        (Segment.join 73
+        (Segment.one GP021P073.paid210)
+        (Segment.one GP021P074Done.paid210))
+        (Segment.one GP021P075Done.paid210))
+        (Segment.join 77
+        (Segment.join 76
+        (Segment.one GP021P076.paid210)
+        (Segment.one GP021P077.paid210))
+        (Segment.one GP021P078.paid210)))
+        (Segment.join 81
+        (Segment.join 80
+        (Segment.join 79
+        (Segment.one GP021P079.paid210)
+        (Segment.one GP021P080.paid210))
+        (Segment.one GP021P081.paid210))
+        (Segment.join 82
+        (Segment.one GP021P082.paid210)
+        (Segment.one GP021P083.paid210)))))
+
+private theorem strip210P22 : RowDone Charts.extra .double₁ .first false 22 :=
+    checkedRow 22 62 84 (by decide +kernel)
+        (Segment.join 73
+        (Segment.join 67
+        (Segment.join 64
+        (Segment.join 63
+        (Segment.join 62
+        (Segment.one GP022P062.paid210)
+        (Segment.one GP022P063.paid210))
+        (Segment.one GP022P064.paid210))
+        (Segment.join 66
+        (Segment.join 65
+        (Segment.one GP022P065.paid210)
+        (Segment.one GP022P066.paid210))
+        (Segment.one GP022P067.paid210)))
+        (Segment.join 70
+        (Segment.join 69
+        (Segment.join 68
+        (Segment.one GP022P068.paid210)
+        (Segment.one GP022P069.paid210))
+        (Segment.one GP022P070.paid210))
+        (Segment.join 72
+        (Segment.join 71
+        (Segment.one GP022P071.paid210)
+        (Segment.one GP022P072.paid210))
+        (Segment.one GP022P073.paid210))))
+        (Segment.join 79
+        (Segment.join 76
+        (Segment.join 75
+        (Segment.join 74
+        (Segment.one GP022P074.paid210)
+        (Segment.one GP022P075Done.paid210))
+        (Segment.one GP022P076Done.paid210))
+        (Segment.join 78
+        (Segment.join 77
+        (Segment.one GP022P077.paid210)
+        (Segment.one GP022P078.paid210))
+        (Segment.one GP022P079.paid210)))
+        (Segment.join 82
+        (Segment.join 81
+        (Segment.join 80
+        (Segment.one GP022P080.paid210)
+        (Segment.one GP022P081.paid210))
+        (Segment.one GP022P082.paid210))
+        (Segment.join 83
+        (Segment.one GP022P083.paid210)
+        (Segment.one GP022P084.paid210)))))
+
+private theorem strip210P23 : RowDone Charts.extra .double₁ .first false 23 :=
+    checkedRow 23 63 85 (by decide +kernel)
+        (Segment.join 74
+        (Segment.join 68
+        (Segment.join 65
+        (Segment.join 64
+        (Segment.join 63
+        (Segment.one GP023P063.paid210)
+        (Segment.one GP023P064.paid210))
+        (Segment.one GP023P065.paid210))
+        (Segment.join 67
+        (Segment.join 66
+        (Segment.one GP023P066.paid210)
+        (Segment.one GP023P067.paid210))
+        (Segment.one GP023P068.paid210)))
+        (Segment.join 71
+        (Segment.join 70
+        (Segment.join 69
+        (Segment.one GP023P069.paid210)
+        (Segment.one GP023P070.paid210))
+        (Segment.one GP023P071.paid210))
+        (Segment.join 73
+        (Segment.join 72
+        (Segment.one GP023P072.paid210)
+        (Segment.one GP023P073.paid210))
+        (Segment.one GP023P074.paid210))))
+        (Segment.join 80
+        (Segment.join 77
+        (Segment.join 76
+        (Segment.join 75
+        (Segment.one GP023P075.paid210)
+        (Segment.one GP023P076Done.paid210))
+        (Segment.one GP023P077Done.paid210))
+        (Segment.join 79
+        (Segment.join 78
+        (Segment.one GP023P078.paid210)
+        (Segment.one GP023P079.paid210))
+        (Segment.one GP023P080.paid210)))
+        (Segment.join 83
+        (Segment.join 82
+        (Segment.join 81
+        (Segment.one GP023P081.paid210)
+        (Segment.one GP023P082.paid210))
+        (Segment.one GP023P083.paid210))
+        (Segment.join 84
+        (Segment.one GP023P084.paid210)
+        (Segment.one GP023P085.paid210)))))
+
+private theorem strip210P24 : RowDone Charts.extra .double₁ .first false 24 :=
+    checkedRow 24 64 86 (by decide +kernel)
+        (Segment.join 75
+        (Segment.join 69
+        (Segment.join 66
+        (Segment.join 65
+        (Segment.join 64
+        (Segment.one GP024P064.paid210)
+        (Segment.one GP024P065.paid210))
+        (Segment.one GP024P066.paid210))
+        (Segment.join 68
+        (Segment.join 67
+        (Segment.one GP024P067.paid210)
+        (Segment.one GP024P068.paid210))
+        (Segment.one GP024P069.paid210)))
+        (Segment.join 72
+        (Segment.join 71
+        (Segment.join 70
+        (Segment.one GP024P070.paid210)
+        (Segment.one GP024P071.paid210))
+        (Segment.one GP024P072.paid210))
+        (Segment.join 74
+        (Segment.join 73
+        (Segment.one GP024P073.paid210)
+        (Segment.one GP024P074.paid210))
+        (Segment.one GP024P075.paid210))))
+        (Segment.join 81
+        (Segment.join 78
+        (Segment.join 77
+        (Segment.join 76
+        (Segment.one GP024P076.paid210)
+        (Segment.one GP024P077Done.paid210))
+        (Segment.one GP024P078Done.paid210))
+        (Segment.join 80
+        (Segment.join 79
+        (Segment.one GP024P079.paid210)
+        (Segment.one GP024P080.paid210))
+        (Segment.one GP024P081.paid210)))
+        (Segment.join 84
+        (Segment.join 83
+        (Segment.join 82
+        (Segment.one GP024P082.paid210)
+        (Segment.one GP024P083.paid210))
+        (Segment.one GP024P084.paid210))
+        (Segment.join 85
+        (Segment.one GP024P085.paid210)
+        (Segment.one GP024P086.paid210)))))
+
+private theorem strip210P25 : RowDone Charts.extra .double₁ .first false 25 :=
+    checkedRow 25 65 87 (by decide +kernel)
+        (Segment.join 76
+        (Segment.join 70
+        (Segment.join 67
+        (Segment.join 66
+        (Segment.join 65
+        (Segment.one GP025P065.paid210)
+        (Segment.one GP025P066.paid210))
+        (Segment.one GP025P067.paid210))
+        (Segment.join 69
+        (Segment.join 68
+        (Segment.one GP025P068.paid210)
+        (Segment.one GP025P069.paid210))
+        (Segment.one GP025P070.paid210)))
+        (Segment.join 73
+        (Segment.join 72
+        (Segment.join 71
+        (Segment.one GP025P071.paid210)
+        (Segment.one GP025P072.paid210))
+        (Segment.one GP025P073.paid210))
+        (Segment.join 75
+        (Segment.join 74
+        (Segment.one GP025P074.paid210)
+        (Segment.one GP025P075.paid210))
+        (Segment.one GP025P076.paid210))))
+        (Segment.join 82
+        (Segment.join 79
+        (Segment.join 78
+        (Segment.join 77
+        (Segment.one GP025P077.paid210)
+        (Segment.one GP025P078Done.paid210))
+        (Segment.one GP025P079Done.paid210))
+        (Segment.join 81
+        (Segment.join 80
+        (Segment.one GP025P080.paid210)
+        (Segment.one GP025P081.paid210))
+        (Segment.one GP025P082.paid210)))
+        (Segment.join 85
+        (Segment.join 84
+        (Segment.join 83
+        (Segment.one GP025P083.paid210)
+        (Segment.one GP025P084.paid210))
+        (Segment.one GP025P085.paid210))
+        (Segment.join 86
+        (Segment.one GP025P086.paid210)
+        (Segment.one GP025P087.paid210)))))
+
+private theorem strip210P26 : RowDone Charts.extra .double₁ .first false 26 :=
+    checkedRow 26 66 88 (by decide +kernel)
+        (Segment.join 77
+        (Segment.join 71
+        (Segment.join 68
+        (Segment.join 67
+        (Segment.join 66
+        (Segment.one GP026P066.paid210)
+        (Segment.one GP026P067.paid210))
+        (Segment.one GP026P068.paid210))
+        (Segment.join 70
+        (Segment.join 69
+        (Segment.one GP026P069.paid210)
+        (Segment.one GP026P070.paid210))
+        (Segment.one GP026P071.paid210)))
+        (Segment.join 74
+        (Segment.join 73
+        (Segment.join 72
+        (Segment.one GP026P072.paid210)
+        (Segment.one GP026P073.paid210))
+        (Segment.one GP026P074.paid210))
+        (Segment.join 76
+        (Segment.join 75
+        (Segment.one GP026P075.paid210)
+        (Segment.one GP026P076.paid210))
+        (Segment.one GP026P077.paid210))))
+        (Segment.join 83
+        (Segment.join 80
+        (Segment.join 79
+        (Segment.join 78
+        (Segment.one GP026P078.paid210)
+        (Segment.one GP026P079Done.paid210))
+        (Segment.one GP026P080Done.paid210))
+        (Segment.join 82
+        (Segment.join 81
+        (Segment.one GP026P081.paid210)
+        (Segment.one GP026P082.paid210))
+        (Segment.one GP026P083.paid210)))
+        (Segment.join 86
+        (Segment.join 85
+        (Segment.join 84
+        (Segment.one GP026P084.paid210)
+        (Segment.one GP026P085.paid210))
+        (Segment.one GP026P086.paid210))
+        (Segment.join 87
+        (Segment.one GP026P087.paid210)
+        (Segment.one GP026P088.paid210)))))
+
+private theorem strip210P27 : RowDone Charts.extra .double₁ .first false 27 :=
+    checkedRow 27 67 89 (by decide +kernel)
+        (Segment.join 78
+        (Segment.join 72
+        (Segment.join 69
+        (Segment.join 68
+        (Segment.join 67
+        (Segment.one GP027P067.paid210)
+        (Segment.one GP027P068.paid210))
+        (Segment.one GP027P069.paid210))
+        (Segment.join 71
+        (Segment.join 70
+        (Segment.one GP027P070.paid210)
+        (Segment.one GP027P071.paid210))
+        (Segment.one GP027P072.paid210)))
+        (Segment.join 75
+        (Segment.join 74
+        (Segment.join 73
+        (Segment.one GP027P073.paid210)
+        (Segment.one GP027P074.paid210))
+        (Segment.one GP027P075.paid210))
+        (Segment.join 77
+        (Segment.join 76
+        (Segment.one GP027P076.paid210)
+        (Segment.one GP027P077.paid210))
+        (Segment.one GP027P078.paid210))))
+        (Segment.join 84
+        (Segment.join 81
+        (Segment.join 80
+        (Segment.join 79
+        (Segment.one GP027P079.paid210)
+        (Segment.one GP027P080Done.paid210))
+        (Segment.one GP027P081Done.paid210))
+        (Segment.join 83
+        (Segment.join 82
+        (Segment.one GP027P082.paid210)
+        (Segment.one GP027P083.paid210))
+        (Segment.one GP027P084.paid210)))
+        (Segment.join 87
+        (Segment.join 86
+        (Segment.join 85
+        (Segment.one GP027P085.paid210)
+        (Segment.one GP027P086.paid210))
+        (Segment.one GP027P087.paid210))
+        (Segment.join 88
+        (Segment.one GP027P088.paid210)
+        (Segment.one GP027P089.paid210)))))
+
+private theorem strip210P28 : RowDone Charts.extra .double₁ .first false 28 :=
+    checkedRow 28 68 90 (by decide +kernel)
+        (Segment.join 79
+        (Segment.join 73
+        (Segment.join 70
+        (Segment.join 69
+        (Segment.join 68
+        (Segment.one GP028P068.paid210)
+        (Segment.one GP028P069.paid210))
+        (Segment.one GP028P070.paid210))
+        (Segment.join 72
+        (Segment.join 71
+        (Segment.one GP028P071.paid210)
+        (Segment.one GP028P072.paid210))
+        (Segment.one GP028P073.paid210)))
+        (Segment.join 76
+        (Segment.join 75
+        (Segment.join 74
+        (Segment.one GP028P074.paid210)
+        (Segment.one GP028P075.paid210))
+        (Segment.one GP028P076.paid210))
+        (Segment.join 78
+        (Segment.join 77
+        (Segment.one GP028P077.paid210)
+        (Segment.one GP028P078.paid210))
+        (Segment.one GP028P079.paid210))))
+        (Segment.join 85
+        (Segment.join 82
+        (Segment.join 81
+        (Segment.join 80
+        (Segment.one GP028P080.paid210)
+        (Segment.one GP028P081Done.paid210))
+        (Segment.one GP028P082Done.paid210))
+        (Segment.join 84
+        (Segment.join 83
+        (Segment.one GP028P083.paid210)
+        (Segment.one GP028P084.paid210))
+        (Segment.one GP028P085.paid210)))
+        (Segment.join 88
+        (Segment.join 87
+        (Segment.join 86
+        (Segment.one GP028P086.paid210)
+        (Segment.one GP028P087.paid210))
+        (Segment.one GP028P088.paid210))
+        (Segment.join 89
+        (Segment.one GP028P089.paid210)
+        (Segment.one GP028P090.paid210)))))
+
+private theorem strip210P29 : RowDone Charts.extra .double₁ .first false 29 :=
+    checkedRow 29 69 91 (by decide +kernel)
+        (Segment.join 80
+        (Segment.join 74
+        (Segment.join 71
+        (Segment.join 70
+        (Segment.join 69
+        (Segment.one GP029P069.paid210)
+        (Segment.one GP029P070.paid210))
+        (Segment.one GP029P071.paid210))
+        (Segment.join 73
+        (Segment.join 72
+        (Segment.one GP029P072.paid210)
+        (Segment.one GP029P073.paid210))
+        (Segment.one GP029P074.paid210)))
+        (Segment.join 77
+        (Segment.join 76
+        (Segment.join 75
+        (Segment.one GP029P075.paid210)
+        (Segment.one GP029P076.paid210))
+        (Segment.one GP029P077.paid210))
+        (Segment.join 79
+        (Segment.join 78
+        (Segment.one GP029P078.paid210)
+        (Segment.one GP029P079.paid210))
+        (Segment.one GP029P080.paid210))))
+        (Segment.join 86
+        (Segment.join 83
+        (Segment.join 82
+        (Segment.join 81
+        (Segment.one GP029P081.paid210)
+        (Segment.one GP029P082Done.paid210))
+        (Segment.one GP029P083Done.paid210))
+        (Segment.join 85
+        (Segment.join 84
+        (Segment.one GP029P084.paid210)
+        (Segment.one GP029P085.paid210))
+        (Segment.one GP029P086.paid210)))
+        (Segment.join 89
+        (Segment.join 88
+        (Segment.join 87
+        (Segment.one GP029P087.paid210)
+        (Segment.one GP029P088.paid210))
+        (Segment.one GP029P089.paid210))
+        (Segment.join 90
+        (Segment.one GP029P090.paid210)
+        (Segment.one GP029P091.paid210)))))
+
+private theorem strip210P30 : RowDone Charts.extra .double₁ .first false 30 :=
+    checkedRow 30 70 92 (by decide +kernel)
+        (Segment.join 81
+        (Segment.join 75
+        (Segment.join 72
+        (Segment.join 71
+        (Segment.join 70
+        (Segment.one GP030P070.paid210)
+        (Segment.one GP030P071.paid210))
+        (Segment.one GP030P072.paid210))
+        (Segment.join 74
+        (Segment.join 73
+        (Segment.one GP030P073.paid210)
+        (Segment.one GP030P074.paid210))
+        (Segment.one GP030P075.paid210)))
+        (Segment.join 78
+        (Segment.join 77
+        (Segment.join 76
+        (Segment.one GP030P076.paid210)
+        (Segment.one GP030P077.paid210))
+        (Segment.one GP030P078.paid210))
+        (Segment.join 80
+        (Segment.join 79
+        (Segment.one GP030P079.paid210)
+        (Segment.one GP030P080.paid210))
+        (Segment.one GP030P081.paid210))))
+        (Segment.join 87
+        (Segment.join 84
+        (Segment.join 83
+        (Segment.join 82
+        (Segment.one GP030P082.paid210)
+        (Segment.one GP030P083Done.paid210))
+        (Segment.one GP030P084Done.paid210))
+        (Segment.join 86
+        (Segment.join 85
+        (Segment.one GP030P085.paid210)
+        (Segment.one GP030P086.paid210))
+        (Segment.one GP030P087.paid210)))
+        (Segment.join 90
+        (Segment.join 89
+        (Segment.join 88
+        (Segment.one GP030P088.paid210)
+        (Segment.one GP030P089.paid210))
+        (Segment.one GP030P090.paid210))
+        (Segment.join 91
+        (Segment.one GP030P091.paid210)
+        (Segment.one GP030P092.paid210)))))
+
+private theorem strip210P31 : RowDone Charts.extra .double₁ .first false 31 :=
+    checkedRow 31 71 93 (by decide +kernel)
+        (Segment.join 82
+        (Segment.join 76
+        (Segment.join 73
+        (Segment.join 72
+        (Segment.join 71
+        (Segment.one GP031P071.paid210)
+        (Segment.one GP031P072.paid210))
+        (Segment.one GP031P073.paid210))
+        (Segment.join 75
+        (Segment.join 74
+        (Segment.one GP031P074.paid210)
+        (Segment.one GP031P075.paid210))
+        (Segment.one GP031P076.paid210)))
+        (Segment.join 79
+        (Segment.join 78
+        (Segment.join 77
+        (Segment.one GP031P077.paid210)
+        (Segment.one GP031P078.paid210))
+        (Segment.one GP031P079.paid210))
+        (Segment.join 81
+        (Segment.join 80
+        (Segment.one GP031P080.paid210)
+        (Segment.one GP031P081.paid210))
+        (Segment.one GP031P082.paid210))))
+        (Segment.join 88
+        (Segment.join 85
+        (Segment.join 84
+        (Segment.join 83
+        (Segment.one GP031P083.paid210)
+        (Segment.one GP031P084Done.paid210))
+        (Segment.one GP031P085Done.paid210))
+        (Segment.join 87
+        (Segment.join 86
+        (Segment.one GP031P086.paid210)
+        (Segment.one GP031P087.paid210))
+        (Segment.one GP031P088.paid210)))
+        (Segment.join 91
+        (Segment.join 90
+        (Segment.join 89
+        (Segment.one GP031P089.paid210)
+        (Segment.one GP031P090.paid210))
+        (Segment.one GP031P091.paid210))
+        (Segment.join 92
+        (Segment.one GP031P092.paid210)
+        (Segment.one GP031P093.paid210)))))
+
+private theorem strip210P32 : RowDone Charts.extra .double₁ .first false 32 :=
+    checkedRow 32 72 94 (by decide +kernel)
+        (Segment.join 83
+        (Segment.join 77
+        (Segment.join 74
+        (Segment.join 73
+        (Segment.join 72
+        (Segment.one GP032P072.paid210)
+        (Segment.one GP032P073.paid210))
+        (Segment.one GP032P074.paid210))
+        (Segment.join 76
+        (Segment.join 75
+        (Segment.one GP032P075.paid210)
+        (Segment.one GP032P076.paid210))
+        (Segment.one GP032P077.paid210)))
+        (Segment.join 80
+        (Segment.join 79
+        (Segment.join 78
+        (Segment.one GP032P078.paid210)
+        (Segment.one GP032P079.paid210))
+        (Segment.one GP032P080.paid210))
+        (Segment.join 82
+        (Segment.join 81
+        (Segment.one GP032P081.paid210)
+        (Segment.one GP032P082.paid210))
+        (Segment.one GP032P083.paid210))))
+        (Segment.join 89
+        (Segment.join 86
+        (Segment.join 85
+        (Segment.join 84
+        (Segment.one GP032P084.paid210)
+        (Segment.one GP032P085Done.paid210))
+        (Segment.one GP032P086Done.paid210))
+        (Segment.join 88
+        (Segment.join 87
+        (Segment.one GP032P087.paid210)
+        (Segment.one GP032P088.paid210))
+        (Segment.one GP032P089.paid210)))
+        (Segment.join 92
+        (Segment.join 91
+        (Segment.join 90
+        (Segment.one GP032P090.paid210)
+        (Segment.one GP032P091.paid210))
+        (Segment.one GP032P092.paid210))
+        (Segment.join 93
+        (Segment.one GP032P093.paid210)
+        (Segment.one GP032P094.paid210)))))
+
+private theorem strip210P33 : RowDone Charts.extra .double₁ .first false 33 :=
+    checkedRow 33 73 95 (by decide +kernel)
+        (Segment.join 84
+        (Segment.join 78
+        (Segment.join 75
+        (Segment.join 74
+        (Segment.join 73
+        (Segment.one GP033P073.paid210)
+        (Segment.one GP033P074.paid210))
+        (Segment.one GP033P075.paid210))
+        (Segment.join 77
+        (Segment.join 76
+        (Segment.one GP033P076.paid210)
+        (Segment.one GP033P077.paid210))
+        (Segment.one GP033P078.paid210)))
+        (Segment.join 81
+        (Segment.join 80
+        (Segment.join 79
+        (Segment.one GP033P079.paid210)
+        (Segment.one GP033P080.paid210))
+        (Segment.one GP033P081.paid210))
+        (Segment.join 83
+        (Segment.join 82
+        (Segment.one GP033P082.paid210)
+        (Segment.one GP033P083.paid210))
+        (Segment.one GP033P084.paid210))))
+        (Segment.join 90
+        (Segment.join 87
+        (Segment.join 86
+        (Segment.join 85
+        (Segment.one GP033P085.paid210)
+        (Segment.one GP033P086Done.paid210))
+        (Segment.one GP033P087Done.paid210))
+        (Segment.join 89
+        (Segment.join 88
+        (Segment.one GP033P088.paid210)
+        (Segment.one GP033P089.paid210))
+        (Segment.one GP033P090.paid210)))
+        (Segment.join 93
+        (Segment.join 92
+        (Segment.join 91
+        (Segment.one GP033P091.paid210)
+        (Segment.one GP033P092.paid210))
+        (Segment.one GP033P093.paid210))
+        (Segment.join 94
+        (Segment.one GP033P094.paid210)
+        (Segment.one GP033P095.paid210)))))
+
+private theorem strip210P34 : RowDone Charts.extra .double₁ .first false 34 :=
+    checkedRow 34 74 96 (by decide +kernel)
+        (Segment.join 85
+        (Segment.join 79
+        (Segment.join 76
+        (Segment.join 75
+        (Segment.join 74
+        (Segment.one GP034P074.paid210)
+        (Segment.one GP034P075.paid210))
+        (Segment.one GP034P076.paid210))
+        (Segment.join 78
+        (Segment.join 77
+        (Segment.one GP034P077.paid210)
+        (Segment.one GP034P078.paid210))
+        (Segment.one GP034P079.paid210)))
+        (Segment.join 82
+        (Segment.join 81
+        (Segment.join 80
+        (Segment.one GP034P080.paid210)
+        (Segment.one GP034P081.paid210))
+        (Segment.one GP034P082.paid210))
+        (Segment.join 84
+        (Segment.join 83
+        (Segment.one GP034P083.paid210)
+        (Segment.one GP034P084.paid210))
+        (Segment.one GP034P085.paid210))))
+        (Segment.join 91
+        (Segment.join 88
+        (Segment.join 87
+        (Segment.join 86
+        (Segment.one GP034P086.paid210)
+        (Segment.one GP034P087Done.paid210))
+        (Segment.one GP034P088Done.paid210))
+        (Segment.join 90
+        (Segment.join 89
+        (Segment.one GP034P089.paid210)
+        (Segment.one GP034P090.paid210))
+        (Segment.one GP034P091.paid210)))
+        (Segment.join 94
+        (Segment.join 93
+        (Segment.join 92
+        (Segment.one GP034P092.paid210)
+        (Segment.one GP034P093.paid210))
+        (Segment.one GP034P094.paid210))
+        (Segment.join 95
+        (Segment.one GP034P095.paid210)
+        (Segment.one GP034P096.paid210)))))
+
+private theorem strip210P35 : RowDone Charts.extra .double₁ .first false 35 :=
+    checkedRow 35 75 97 (by decide +kernel)
+        (Segment.join 86
+        (Segment.join 80
+        (Segment.join 77
+        (Segment.join 76
+        (Segment.join 75
+        (Segment.one GP035P075.paid210)
+        (Segment.one GP035P076.paid210))
+        (Segment.one GP035P077.paid210))
+        (Segment.join 79
+        (Segment.join 78
+        (Segment.one GP035P078.paid210)
+        (Segment.one GP035P079.paid210))
+        (Segment.one GP035P080.paid210)))
+        (Segment.join 83
+        (Segment.join 82
+        (Segment.join 81
+        (Segment.one GP035P081.paid210)
+        (Segment.one GP035P082.paid210))
+        (Segment.one GP035P083.paid210))
+        (Segment.join 85
+        (Segment.join 84
+        (Segment.one GP035P084.paid210)
+        (Segment.one GP035P085.paid210))
+        (Segment.one GP035P086.paid210))))
+        (Segment.join 92
+        (Segment.join 89
+        (Segment.join 88
+        (Segment.join 87
+        (Segment.one GP035P087.paid210)
+        (Segment.one GP035P088Done.paid210))
+        (Segment.one GP035P089Done.paid210))
+        (Segment.join 91
+        (Segment.join 90
+        (Segment.one GP035P090.paid210)
+        (Segment.one GP035P091.paid210))
+        (Segment.one GP035P092.paid210)))
+        (Segment.join 95
+        (Segment.join 94
+        (Segment.join 93
+        (Segment.one GP035P093.paid210)
+        (Segment.one GP035P094.paid210))
+        (Segment.one GP035P095.paid210))
+        (Segment.join 96
+        (Segment.one GP035P096.paid210)
+        (Segment.one GP035P097.paid210)))))
+
+private theorem strip210P36 : RowDone Charts.extra .double₁ .first false 36 :=
+    checkedRow 36 76 98 (by decide +kernel)
+        (Segment.join 87
+        (Segment.join 81
+        (Segment.join 78
+        (Segment.join 77
+        (Segment.join 76
+        (Segment.one GP036P076.paid210)
+        (Segment.one GP036P077.paid210))
+        (Segment.one GP036P078.paid210))
+        (Segment.join 80
+        (Segment.join 79
+        (Segment.one GP036P079.paid210)
+        (Segment.one GP036P080.paid210))
+        (Segment.one GP036P081.paid210)))
+        (Segment.join 84
+        (Segment.join 83
+        (Segment.join 82
+        (Segment.one GP036P082.paid210)
+        (Segment.one GP036P083.paid210))
+        (Segment.one GP036P084.paid210))
+        (Segment.join 86
+        (Segment.join 85
+        (Segment.one GP036P085.paid210)
+        (Segment.one GP036P086.paid210))
+        (Segment.one GP036P087.paid210))))
+        (Segment.join 93
+        (Segment.join 90
+        (Segment.join 89
+        (Segment.join 88
+        (Segment.one GP036P088.paid210)
+        (Segment.one GP036P089Done.paid210))
+        (Segment.one GP036P090Done.paid210))
+        (Segment.join 92
+        (Segment.join 91
+        (Segment.one GP036P091.paid210)
+        (Segment.one GP036P092.paid210))
+        (Segment.one GP036P093.paid210)))
+        (Segment.join 96
+        (Segment.join 95
+        (Segment.join 94
+        (Segment.one GP036P094.paid210)
+        (Segment.one GP036P095.paid210))
+        (Segment.one GP036P096.paid210))
+        (Segment.join 97
+        (Segment.one GP036P097.paid210)
+        (Segment.one GP036P098.paid210)))))
+
+private theorem strip210P37 : RowDone Charts.extra .double₁ .first false 37 :=
+    checkedRow 37 77 99 (by decide +kernel)
+        (Segment.join 88
+        (Segment.join 82
+        (Segment.join 79
+        (Segment.join 78
+        (Segment.join 77
+        (Segment.one GP037P077.paid210)
+        (Segment.one GP037P078.paid210))
+        (Segment.one GP037P079.paid210))
+        (Segment.join 81
+        (Segment.join 80
+        (Segment.one GP037P080.paid210)
+        (Segment.one GP037P081.paid210))
+        (Segment.one GP037P082.paid210)))
+        (Segment.join 85
+        (Segment.join 84
+        (Segment.join 83
+        (Segment.one GP037P083.paid210)
+        (Segment.one GP037P084.paid210))
+        (Segment.one GP037P085.paid210))
+        (Segment.join 87
+        (Segment.join 86
+        (Segment.one GP037P086.paid210)
+        (Segment.one GP037P087.paid210))
+        (Segment.one GP037P088.paid210))))
+        (Segment.join 94
+        (Segment.join 91
+        (Segment.join 90
+        (Segment.join 89
+        (Segment.one GP037P089.paid210)
+        (Segment.one GP037P090Done.paid210))
+        (Segment.one GP037P091Done.paid210))
+        (Segment.join 93
+        (Segment.join 92
+        (Segment.one GP037P092.paid210)
+        (Segment.one GP037P093.paid210))
+        (Segment.one GP037P094.paid210)))
+        (Segment.join 97
+        (Segment.join 96
+        (Segment.join 95
+        (Segment.one GP037P095.paid210)
+        (Segment.one GP037P096.paid210))
+        (Segment.one GP037P097.paid210))
+        (Segment.join 98
+        (Segment.one GP037P098.paid210)
+        (Segment.one GP037P099.paid210)))))
+
+private theorem strip210P38 : RowDone Charts.extra .double₁ .first false 38 :=
+    checkedRow 38 78 100 (by decide +kernel)
+        (Segment.join 89
+        (Segment.join 83
+        (Segment.join 80
+        (Segment.join 79
+        (Segment.join 78
+        (Segment.one GP038P078.paid210)
+        (Segment.one GP038P079.paid210))
+        (Segment.one GP038P080.paid210))
+        (Segment.join 82
+        (Segment.join 81
+        (Segment.one GP038P081.paid210)
+        (Segment.one GP038P082.paid210))
+        (Segment.one GP038P083.paid210)))
+        (Segment.join 86
+        (Segment.join 85
+        (Segment.join 84
+        (Segment.one GP038P084.paid210)
+        (Segment.one GP038P085.paid210))
+        (Segment.one GP038P086.paid210))
+        (Segment.join 88
+        (Segment.join 87
+        (Segment.one GP038P087.paid210)
+        (Segment.one GP038P088.paid210))
+        (Segment.one GP038P089.paid210))))
+        (Segment.join 95
+        (Segment.join 92
+        (Segment.join 91
+        (Segment.join 90
+        (Segment.one GP038P090.paid210)
+        (Segment.one GP038P091Done.paid210))
+        (Segment.one GP038P092Done.paid210))
+        (Segment.join 94
+        (Segment.join 93
+        (Segment.one GP038P093.paid210)
+        (Segment.one GP038P094.paid210))
+        (Segment.one GP038P095.paid210)))
+        (Segment.join 98
+        (Segment.join 97
+        (Segment.join 96
+        (Segment.one GP038P096.paid210)
+        (Segment.one GP038P097.paid210))
+        (Segment.one GP038P098.paid210))
+        (Segment.join 99
+        (Segment.one GP038P099.paid210)
+        (Segment.one GP038P100.paid210)))))
+
+private theorem strip210P39 : RowDone Charts.extra .double₁ .first false 39 :=
+    checkedRow 39 79 101 (by decide +kernel)
+        (Segment.join 90
+        (Segment.join 84
+        (Segment.join 81
+        (Segment.join 80
+        (Segment.join 79
+        (Segment.one GP039P079.paid210)
+        (Segment.one GP039P080.paid210))
+        (Segment.one GP039P081.paid210))
+        (Segment.join 83
+        (Segment.join 82
+        (Segment.one GP039P082.paid210)
+        (Segment.one GP039P083.paid210))
+        (Segment.one GP039P084.paid210)))
+        (Segment.join 87
+        (Segment.join 86
+        (Segment.join 85
+        (Segment.one GP039P085.paid210)
+        (Segment.one GP039P086.paid210))
+        (Segment.one GP039P087.paid210))
+        (Segment.join 89
+        (Segment.join 88
+        (Segment.one GP039P088.paid210)
+        (Segment.one GP039P089.paid210))
+        (Segment.one GP039P090.paid210))))
+        (Segment.join 96
+        (Segment.join 93
+        (Segment.join 92
+        (Segment.join 91
+        (Segment.one GP039P091.paid210)
+        (Segment.one GP039P092Done.paid210))
+        (Segment.one GP039P093Done.paid210))
+        (Segment.join 95
+        (Segment.join 94
+        (Segment.one GP039P094.paid210)
+        (Segment.one GP039P095.paid210))
+        (Segment.one GP039P096.paid210)))
+        (Segment.join 99
+        (Segment.join 98
+        (Segment.join 97
+        (Segment.one GP039P097.paid210)
+        (Segment.one GP039P098.paid210))
+        (Segment.one GP039P099.paid210))
+        (Segment.join 100
+        (Segment.one GP039P100.paid210)
+        (Segment.one GP039P101.paid210)))))
+
+private theorem strip210P40 : RowDone Charts.extra .double₁ .first false 40 :=
+    checkedRow 40 80 102 (by decide +kernel)
+        (Segment.join 91
+        (Segment.join 85
+        (Segment.join 82
+        (Segment.join 81
+        (Segment.join 80
+        (Segment.one GP040P080.paid210)
+        (Segment.one GP040P081.paid210))
+        (Segment.one GP040P082.paid210))
+        (Segment.join 84
+        (Segment.join 83
+        (Segment.one GP040P083.paid210)
+        (Segment.one GP040P084.paid210))
+        (Segment.one GP040P085.paid210)))
+        (Segment.join 88
+        (Segment.join 87
+        (Segment.join 86
+        (Segment.one GP040P086.paid210)
+        (Segment.one GP040P087.paid210))
+        (Segment.one GP040P088.paid210))
+        (Segment.join 90
+        (Segment.join 89
+        (Segment.one GP040P089.paid210)
+        (Segment.one GP040P090.paid210))
+        (Segment.one GP040P091.paid210))))
+        (Segment.join 97
+        (Segment.join 94
+        (Segment.join 93
+        (Segment.join 92
+        (Segment.one GP040P092.paid210)
+        (Segment.one GP040P093Done.paid210))
+        (Segment.one GP040P094Done.paid210))
+        (Segment.join 96
+        (Segment.join 95
+        (Segment.one GP040P095.paid210)
+        (Segment.one GP040P096.paid210))
+        (Segment.one GP040P097.paid210)))
+        (Segment.join 100
+        (Segment.join 99
+        (Segment.join 98
+        (Segment.one GP040P098.paid210)
+        (Segment.one GP040P099.paid210))
+        (Segment.one GP040P100.paid210))
+        (Segment.join 101
+        (Segment.one GP040P101.paid210)
+        (Segment.one GP040P102.paid210)))))
+
+theorem frame210 : Complete Charts.extra .double₁ .first false :=
+    checkedFrame 3 40 (by decide +kernel)
+        (Segment.join 21
+        (Segment.join 12
+        (Segment.join 7
+        (Segment.join 5
+        (Segment.join 4
+        (Segment.join 3
+        (Segment.one strip210P3)
+        (Segment.one strip210P4))
+        (Segment.one strip210P5))
+        (Segment.join 6
+        (Segment.one strip210P6)
+        (Segment.one strip210P7)))
+        (Segment.join 10
+        (Segment.join 9
+        (Segment.join 8
+        (Segment.one strip210P8)
+        (Segment.one strip210P9))
+        (Segment.one strip210P10))
+        (Segment.join 11
+        (Segment.one strip210P11)
+        (Segment.one strip210P12))))
+        (Segment.join 17
+        (Segment.join 15
+        (Segment.join 14
+        (Segment.join 13
+        (Segment.one strip210P13)
+        (Segment.one strip210P14))
+        (Segment.one strip210P15))
+        (Segment.join 16
+        (Segment.one strip210P16)
+        (Segment.one strip210P17)))
+        (Segment.join 19
+        (Segment.join 18
+        (Segment.one strip210P18)
+        (Segment.one strip210P19))
+        (Segment.join 20
+        (Segment.one strip210P20)
+        (Segment.one strip210P21)))))
+        (Segment.join 31
+        (Segment.join 26
+        (Segment.join 24
+        (Segment.join 23
+        (Segment.join 22
+        (Segment.one strip210P22)
+        (Segment.one strip210P23))
+        (Segment.one strip210P24))
+        (Segment.join 25
+        (Segment.one strip210P25)
+        (Segment.one strip210P26)))
+        (Segment.join 29
+        (Segment.join 28
+        (Segment.join 27
+        (Segment.one strip210P27)
+        (Segment.one strip210P28))
+        (Segment.one strip210P29))
+        (Segment.join 30
+        (Segment.one strip210P30)
+        (Segment.one strip210P31))))
+        (Segment.join 36
+        (Segment.join 34
+        (Segment.join 33
+        (Segment.join 32
+        (Segment.one strip210P32)
+        (Segment.one strip210P33))
+        (Segment.one strip210P34))
+        (Segment.join 35
+        (Segment.one strip210P35)
+        (Segment.one strip210P36)))
+        (Segment.join 38
+        (Segment.join 37
+        (Segment.one strip210P37)
+        (Segment.one strip210P38))
+        (Segment.join 39
+        (Segment.one strip210P39)
+        (Segment.one strip210P40))))))
+
+end Witsenhausen.Anchor.Discharge.ShapeCert.Income.F210

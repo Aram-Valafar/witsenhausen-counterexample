@@ -1,0 +1,1815 @@
+import Discharge.ShapeCert.Income.GN040P003
+import Discharge.ShapeCert.Income.GN040P004
+import Discharge.ShapeCert.Income.GN040P005
+import Discharge.ShapeCert.Income.GN040P006
+import Discharge.ShapeCert.Income.GN040P007
+import Discharge.ShapeCert.Income.GN040P008
+import Discharge.ShapeCert.Income.GN040P009
+import Discharge.ShapeCert.Income.GN040P010
+import Discharge.ShapeCert.Income.GN040P011
+import Discharge.ShapeCert.Income.GN040P012
+import Discharge.ShapeCert.Income.GN040P013Done
+import Discharge.ShapeCert.Income.GN040P014
+import Discharge.ShapeCert.Income.GN040P015
+import Discharge.ShapeCert.Income.GN040P016
+import Discharge.ShapeCert.Income.GN040P017
+import Discharge.ShapeCert.Income.GN040P018
+import Discharge.ShapeCert.Income.GN040P019
+import Discharge.ShapeCert.Income.GN040P020
+import Discharge.ShapeCert.Income.GN040P021
+import Discharge.ShapeCert.Income.GN039P004
+import Discharge.ShapeCert.Income.GN039P005
+import Discharge.ShapeCert.Income.GN039P006
+import Discharge.ShapeCert.Income.GN039P007
+import Discharge.ShapeCert.Income.GN039P008
+import Discharge.ShapeCert.Income.GN039P009
+import Discharge.ShapeCert.Income.GN039P010
+import Discharge.ShapeCert.Income.GN039P011
+import Discharge.ShapeCert.Income.GN039P012
+import Discharge.ShapeCert.Income.GN039P013Done
+import Discharge.ShapeCert.Income.GN039P014Done
+import Discharge.ShapeCert.Income.GN039P015
+import Discharge.ShapeCert.Income.GN039P016
+import Discharge.ShapeCert.Income.GN039P017
+import Discharge.ShapeCert.Income.GN039P018
+import Discharge.ShapeCert.Income.GN039P019
+import Discharge.ShapeCert.Income.GN039P020
+import Discharge.ShapeCert.Income.GN039P021
+import Discharge.ShapeCert.Income.GN039P022
+import Discharge.ShapeCert.Income.GN038P005
+import Discharge.ShapeCert.Income.GN038P006
+import Discharge.ShapeCert.Income.GN038P007
+import Discharge.ShapeCert.Income.GN038P008
+import Discharge.ShapeCert.Income.GN038P009
+import Discharge.ShapeCert.Income.GN038P010
+import Discharge.ShapeCert.Income.GN038P011
+import Discharge.ShapeCert.Income.GN038P012
+import Discharge.ShapeCert.Income.GN038P013
+import Discharge.ShapeCert.Income.GN038P014Done
+import Discharge.ShapeCert.Income.GN038P015Done
+import Discharge.ShapeCert.Income.GN038P016
+import Discharge.ShapeCert.Income.GN038P017
+import Discharge.ShapeCert.Income.GN038P018
+import Discharge.ShapeCert.Income.GN038P019
+import Discharge.ShapeCert.Income.GN038P020
+import Discharge.ShapeCert.Income.GN038P021
+import Discharge.ShapeCert.Income.GN038P022
+import Discharge.ShapeCert.Income.GN038P023
+import Discharge.ShapeCert.Income.GN037P006
+import Discharge.ShapeCert.Income.GN037P007
+import Discharge.ShapeCert.Income.GN037P008
+import Discharge.ShapeCert.Income.GN037P009
+import Discharge.ShapeCert.Income.GN037P010
+import Discharge.ShapeCert.Income.GN037P011
+import Discharge.ShapeCert.Income.GN037P012
+import Discharge.ShapeCert.Income.GN037P013
+import Discharge.ShapeCert.Income.GN037P014
+import Discharge.ShapeCert.Income.GN037P015Done
+import Discharge.ShapeCert.Income.GN037P016Done
+import Discharge.ShapeCert.Income.GN037P017
+import Discharge.ShapeCert.Income.GN037P018
+import Discharge.ShapeCert.Income.GN037P019
+import Discharge.ShapeCert.Income.GN037P020
+import Discharge.ShapeCert.Income.GN037P021
+import Discharge.ShapeCert.Income.GN037P022
+import Discharge.ShapeCert.Income.GN037P023
+import Discharge.ShapeCert.Income.GN037P024
+import Discharge.ShapeCert.Income.GN036P007
+import Discharge.ShapeCert.Income.GN036P008
+import Discharge.ShapeCert.Income.GN036P009
+import Discharge.ShapeCert.Income.GN036P010
+import Discharge.ShapeCert.Income.GN036P011
+import Discharge.ShapeCert.Income.GN036P012
+import Discharge.ShapeCert.Income.GN036P013
+import Discharge.ShapeCert.Income.GN036P014
+import Discharge.ShapeCert.Income.GN036P015
+import Discharge.ShapeCert.Income.GN036P016Done
+import Discharge.ShapeCert.Income.GN036P017Done
+import Discharge.ShapeCert.Income.GN036P018
+import Discharge.ShapeCert.Income.GN036P019
+import Discharge.ShapeCert.Income.GN036P020
+import Discharge.ShapeCert.Income.GN036P021
+import Discharge.ShapeCert.Income.GN036P022
+import Discharge.ShapeCert.Income.GN036P023
+import Discharge.ShapeCert.Income.GN036P024
+import Discharge.ShapeCert.Income.GN036P025
+import Discharge.ShapeCert.Income.GN035P008
+import Discharge.ShapeCert.Income.GN035P009
+import Discharge.ShapeCert.Income.GN035P010
+import Discharge.ShapeCert.Income.GN035P011
+import Discharge.ShapeCert.Income.GN035P012
+import Discharge.ShapeCert.Income.GN035P013
+import Discharge.ShapeCert.Income.GN035P014
+import Discharge.ShapeCert.Income.GN035P015
+import Discharge.ShapeCert.Income.GN035P016
+import Discharge.ShapeCert.Income.GN035P017Done
+import Discharge.ShapeCert.Income.GN035P018Done
+import Discharge.ShapeCert.Income.GN035P019
+import Discharge.ShapeCert.Income.GN035P020
+import Discharge.ShapeCert.Income.GN035P021
+import Discharge.ShapeCert.Income.GN035P022
+import Discharge.ShapeCert.Income.GN035P023
+import Discharge.ShapeCert.Income.GN035P024
+import Discharge.ShapeCert.Income.GN035P025
+import Discharge.ShapeCert.Income.GN035P026
+import Discharge.ShapeCert.Income.GN034P009
+import Discharge.ShapeCert.Income.GN034P010
+import Discharge.ShapeCert.Income.GN034P011
+import Discharge.ShapeCert.Income.GN034P012
+import Discharge.ShapeCert.Income.GN034P013
+import Discharge.ShapeCert.Income.GN034P014
+import Discharge.ShapeCert.Income.GN034P015
+import Discharge.ShapeCert.Income.GN034P016
+import Discharge.ShapeCert.Income.GN034P017
+import Discharge.ShapeCert.Income.GN034P018Done
+import Discharge.ShapeCert.Income.GN034P019Done
+import Discharge.ShapeCert.Income.GN034P020
+import Discharge.ShapeCert.Income.GN034P021
+import Discharge.ShapeCert.Income.GN034P022
+import Discharge.ShapeCert.Income.GN034P023
+import Discharge.ShapeCert.Income.GN034P024
+import Discharge.ShapeCert.Income.GN034P025
+import Discharge.ShapeCert.Income.GN034P026
+import Discharge.ShapeCert.Income.GN034P027
+import Discharge.ShapeCert.Income.GN033P010
+import Discharge.ShapeCert.Income.GN033P011
+import Discharge.ShapeCert.Income.GN033P012
+import Discharge.ShapeCert.Income.GN033P013
+import Discharge.ShapeCert.Income.GN033P014
+import Discharge.ShapeCert.Income.GN033P015
+import Discharge.ShapeCert.Income.GN033P016
+import Discharge.ShapeCert.Income.GN033P017
+import Discharge.ShapeCert.Income.GN033P018
+import Discharge.ShapeCert.Income.GN033P019Done
+import Discharge.ShapeCert.Income.GN033P020Done
+import Discharge.ShapeCert.Income.GN033P021
+import Discharge.ShapeCert.Income.GN033P022
+import Discharge.ShapeCert.Income.GN033P023
+import Discharge.ShapeCert.Income.GN033P024
+import Discharge.ShapeCert.Income.GN033P025
+import Discharge.ShapeCert.Income.GN033P026
+import Discharge.ShapeCert.Income.GN033P027
+import Discharge.ShapeCert.Income.GN033P028
+import Discharge.ShapeCert.Income.GN032P011
+import Discharge.ShapeCert.Income.GN032P012
+import Discharge.ShapeCert.Income.GN032P013
+import Discharge.ShapeCert.Income.GN032P014
+import Discharge.ShapeCert.Income.GN032P015
+import Discharge.ShapeCert.Income.GN032P016
+import Discharge.ShapeCert.Income.GN032P017
+import Discharge.ShapeCert.Income.GN032P018
+import Discharge.ShapeCert.Income.GN032P019
+import Discharge.ShapeCert.Income.GN032P020Done
+import Discharge.ShapeCert.Income.GN032P021Done
+import Discharge.ShapeCert.Income.GN032P022
+import Discharge.ShapeCert.Income.GN032P023
+import Discharge.ShapeCert.Income.GN032P024
+import Discharge.ShapeCert.Income.GN032P025
+import Discharge.ShapeCert.Income.GN032P026
+import Discharge.ShapeCert.Income.GN032P027
+import Discharge.ShapeCert.Income.GN032P028
+import Discharge.ShapeCert.Income.GN032P029
+import Discharge.ShapeCert.Income.GN031P012
+import Discharge.ShapeCert.Income.GN031P013
+import Discharge.ShapeCert.Income.GN031P014
+import Discharge.ShapeCert.Income.GN031P015
+import Discharge.ShapeCert.Income.GN031P016
+import Discharge.ShapeCert.Income.GN031P017
+import Discharge.ShapeCert.Income.GN031P018
+import Discharge.ShapeCert.Income.GN031P019
+import Discharge.ShapeCert.Income.GN031P020
+import Discharge.ShapeCert.Income.GN031P021Done
+import Discharge.ShapeCert.Income.GN031P022Done
+import Discharge.ShapeCert.Income.GN031P023
+import Discharge.ShapeCert.Income.GN031P024
+import Discharge.ShapeCert.Income.GN031P025
+import Discharge.ShapeCert.Income.GN031P026
+import Discharge.ShapeCert.Income.GN031P027
+import Discharge.ShapeCert.Income.GN031P028
+import Discharge.ShapeCert.Income.GN031P029
+import Discharge.ShapeCert.Income.GN031P030
+import Discharge.ShapeCert.Income.GN030P013
+import Discharge.ShapeCert.Income.GN030P014
+import Discharge.ShapeCert.Income.GN030P015
+import Discharge.ShapeCert.Income.GN030P016
+import Discharge.ShapeCert.Income.GN030P017
+import Discharge.ShapeCert.Income.GN030P018
+import Discharge.ShapeCert.Income.GN030P019
+import Discharge.ShapeCert.Income.GN030P020
+import Discharge.ShapeCert.Income.GN030P021
+import Discharge.ShapeCert.Income.GN030P022Done
+import Discharge.ShapeCert.Income.GN030P023Done
+import Discharge.ShapeCert.Income.GN030P024
+import Discharge.ShapeCert.Income.GN030P025
+import Discharge.ShapeCert.Income.GN030P026
+import Discharge.ShapeCert.Income.GN030P027
+import Discharge.ShapeCert.Income.GN030P028
+import Discharge.ShapeCert.Income.GN030P029
+import Discharge.ShapeCert.Income.GN030P030
+import Discharge.ShapeCert.Income.GN030P031
+import Discharge.ShapeCert.Income.GN029P014
+import Discharge.ShapeCert.Income.GN029P015
+import Discharge.ShapeCert.Income.GN029P016
+import Discharge.ShapeCert.Income.GN029P017
+import Discharge.ShapeCert.Income.GN029P018
+import Discharge.ShapeCert.Income.GN029P019
+import Discharge.ShapeCert.Income.GN029P020
+import Discharge.ShapeCert.Income.GN029P021
+import Discharge.ShapeCert.Income.GN029P022
+import Discharge.ShapeCert.Income.GN029P023Done
+import Discharge.ShapeCert.Income.GN029P024Done
+import Discharge.ShapeCert.Income.GN029P025
+import Discharge.ShapeCert.Income.GN029P026
+import Discharge.ShapeCert.Income.GN029P027
+import Discharge.ShapeCert.Income.GN029P028
+import Discharge.ShapeCert.Income.GN029P029
+import Discharge.ShapeCert.Income.GN029P030
+import Discharge.ShapeCert.Income.GN029P031
+import Discharge.ShapeCert.Income.GN029P032
+import Discharge.ShapeCert.Income.GN028P015
+import Discharge.ShapeCert.Income.GN028P016
+import Discharge.ShapeCert.Income.GN028P017
+import Discharge.ShapeCert.Income.GN028P018
+import Discharge.ShapeCert.Income.GN028P019
+import Discharge.ShapeCert.Income.GN028P020
+import Discharge.ShapeCert.Income.GN028P021
+import Discharge.ShapeCert.Income.GN028P022
+import Discharge.ShapeCert.Income.GN028P023
+import Discharge.ShapeCert.Income.GN028P024Done
+import Discharge.ShapeCert.Income.GN028P025Done
+import Discharge.ShapeCert.Income.GN028P026
+import Discharge.ShapeCert.Income.GN028P027
+import Discharge.ShapeCert.Income.GN028P028
+import Discharge.ShapeCert.Income.GN028P029
+import Discharge.ShapeCert.Income.GN028P030
+import Discharge.ShapeCert.Income.GN028P031
+import Discharge.ShapeCert.Income.GN028P032
+import Discharge.ShapeCert.Income.GN028P033
+import Discharge.ShapeCert.Income.GN027P016
+import Discharge.ShapeCert.Income.GN027P017
+import Discharge.ShapeCert.Income.GN027P018
+import Discharge.ShapeCert.Income.GN027P019
+import Discharge.ShapeCert.Income.GN027P020
+import Discharge.ShapeCert.Income.GN027P021
+import Discharge.ShapeCert.Income.GN027P022
+import Discharge.ShapeCert.Income.GN027P023
+import Discharge.ShapeCert.Income.GN027P024
+import Discharge.ShapeCert.Income.GN027P025Done
+import Discharge.ShapeCert.Income.GN027P026Done
+import Discharge.ShapeCert.Income.GN027P027
+import Discharge.ShapeCert.Income.GN027P028
+import Discharge.ShapeCert.Income.GN027P029
+import Discharge.ShapeCert.Income.GN027P030
+import Discharge.ShapeCert.Income.GN027P031
+import Discharge.ShapeCert.Income.GN027P032
+import Discharge.ShapeCert.Income.GN027P033
+import Discharge.ShapeCert.Income.GN027P034
+import Discharge.ShapeCert.Income.GN026P017
+import Discharge.ShapeCert.Income.GN026P018
+import Discharge.ShapeCert.Income.GN026P019
+import Discharge.ShapeCert.Income.GN026P020
+import Discharge.ShapeCert.Income.GN026P021
+import Discharge.ShapeCert.Income.GN026P022
+import Discharge.ShapeCert.Income.GN026P023
+import Discharge.ShapeCert.Income.GN026P024
+import Discharge.ShapeCert.Income.GN026P025
+import Discharge.ShapeCert.Income.GN026P026Done
+import Discharge.ShapeCert.Income.GN026P027Done
+import Discharge.ShapeCert.Income.GN026P028
+import Discharge.ShapeCert.Income.GN026P029
+import Discharge.ShapeCert.Income.GN026P030
+import Discharge.ShapeCert.Income.GN026P031
+import Discharge.ShapeCert.Income.GN026P032
+import Discharge.ShapeCert.Income.GN026P033
+import Discharge.ShapeCert.Income.GN026P034
+import Discharge.ShapeCert.Income.GN026P035
+import Discharge.ShapeCert.Income.GN025P018
+import Discharge.ShapeCert.Income.GN025P019
+import Discharge.ShapeCert.Income.GN025P020
+import Discharge.ShapeCert.Income.GN025P021
+import Discharge.ShapeCert.Income.GN025P022
+import Discharge.ShapeCert.Income.GN025P023
+import Discharge.ShapeCert.Income.GN025P024
+import Discharge.ShapeCert.Income.GN025P025
+import Discharge.ShapeCert.Income.GN025P026
+import Discharge.ShapeCert.Income.GN025P027Done
+import Discharge.ShapeCert.Income.GN025P028Done
+import Discharge.ShapeCert.Income.GN025P029
+import Discharge.ShapeCert.Income.GN025P030
+import Discharge.ShapeCert.Income.GN025P031
+import Discharge.ShapeCert.Income.GN025P032
+import Discharge.ShapeCert.Income.GN025P033
+import Discharge.ShapeCert.Income.GN025P034
+import Discharge.ShapeCert.Income.GN025P035
+import Discharge.ShapeCert.Income.GN025P036
+import Discharge.ShapeCert.Income.GN024P019
+import Discharge.ShapeCert.Income.GN024P020
+import Discharge.ShapeCert.Income.GN024P021
+import Discharge.ShapeCert.Income.GN024P022
+import Discharge.ShapeCert.Income.GN024P023
+import Discharge.ShapeCert.Income.GN024P024
+import Discharge.ShapeCert.Income.GN024P025
+import Discharge.ShapeCert.Income.GN024P026
+import Discharge.ShapeCert.Income.GN024P027
+import Discharge.ShapeCert.Income.GN024P028Done
+import Discharge.ShapeCert.Income.GN024P029Done
+import Discharge.ShapeCert.Income.GN024P030
+import Discharge.ShapeCert.Income.GN024P031
+import Discharge.ShapeCert.Income.GN024P032
+import Discharge.ShapeCert.Income.GN024P033
+import Discharge.ShapeCert.Income.GN024P034
+import Discharge.ShapeCert.Income.GN024P035
+import Discharge.ShapeCert.Income.GN024P036
+import Discharge.ShapeCert.Income.GN024P037
+import Discharge.ShapeCert.Income.GN023P020
+import Discharge.ShapeCert.Income.GN023P021
+import Discharge.ShapeCert.Income.GN023P022
+import Discharge.ShapeCert.Income.GN023P023
+import Discharge.ShapeCert.Income.GN023P024
+import Discharge.ShapeCert.Income.GN023P025
+import Discharge.ShapeCert.Income.GN023P026
+import Discharge.ShapeCert.Income.GN023P027
+import Discharge.ShapeCert.Income.GN023P028
+import Discharge.ShapeCert.Income.GN023P029Done
+import Discharge.ShapeCert.Income.GN023P030Done
+import Discharge.ShapeCert.Income.GN023P031
+import Discharge.ShapeCert.Income.GN023P032
+import Discharge.ShapeCert.Income.GN023P033
+import Discharge.ShapeCert.Income.GN023P034
+import Discharge.ShapeCert.Income.GN023P035
+import Discharge.ShapeCert.Income.GN023P036
+import Discharge.ShapeCert.Income.GN023P037
+import Discharge.ShapeCert.Income.GN023P038
+import Discharge.ShapeCert.Income.GN022P021
+import Discharge.ShapeCert.Income.GN022P022
+import Discharge.ShapeCert.Income.GN022P023
+import Discharge.ShapeCert.Income.GN022P024
+import Discharge.ShapeCert.Income.GN022P025
+import Discharge.ShapeCert.Income.GN022P026
+import Discharge.ShapeCert.Income.GN022P027
+import Discharge.ShapeCert.Income.GN022P028
+import Discharge.ShapeCert.Income.GN022P029
+import Discharge.ShapeCert.Income.GN022P030Done
+import Discharge.ShapeCert.Income.GN022P031Done
+import Discharge.ShapeCert.Income.GN022P032
+import Discharge.ShapeCert.Income.GN022P033
+import Discharge.ShapeCert.Income.GN022P034
+import Discharge.ShapeCert.Income.GN022P035
+import Discharge.ShapeCert.Income.GN022P036
+import Discharge.ShapeCert.Income.GN022P037
+import Discharge.ShapeCert.Income.GN022P038
+import Discharge.ShapeCert.Income.GN022P039
+import Discharge.ShapeCert.Income.GN021P022
+import Discharge.ShapeCert.Income.GN021P023
+import Discharge.ShapeCert.Income.GN021P024
+import Discharge.ShapeCert.Income.GN021P025
+import Discharge.ShapeCert.Income.GN021P026
+import Discharge.ShapeCert.Income.GN021P027
+import Discharge.ShapeCert.Income.GN021P028
+import Discharge.ShapeCert.Income.GN021P029
+import Discharge.ShapeCert.Income.GN021P030
+import Discharge.ShapeCert.Income.GN021P031Done
+import Discharge.ShapeCert.Income.GN021P032Done
+import Discharge.ShapeCert.Income.GN021P033
+import Discharge.ShapeCert.Income.GN021P034
+import Discharge.ShapeCert.Income.GN021P035
+import Discharge.ShapeCert.Income.GN021P036
+import Discharge.ShapeCert.Income.GN021P037
+import Discharge.ShapeCert.Income.GN021P038
+import Discharge.ShapeCert.Income.GN021P039
+import Discharge.ShapeCert.Income.GN021P040
+import Discharge.ShapeCert.Income.GN020P023
+import Discharge.ShapeCert.Income.GN020P024
+import Discharge.ShapeCert.Income.GN020P025
+import Discharge.ShapeCert.Income.GN020P026
+import Discharge.ShapeCert.Income.GN020P027
+import Discharge.ShapeCert.Income.GN020P028
+import Discharge.ShapeCert.Income.GN020P029
+import Discharge.ShapeCert.Income.GN020P030
+import Discharge.ShapeCert.Income.GN020P031
+import Discharge.ShapeCert.Income.GN020P032Done
+import Discharge.ShapeCert.Income.GN020P033Done
+import Discharge.ShapeCert.Income.GN020P034
+import Discharge.ShapeCert.Income.GN020P035
+import Discharge.ShapeCert.Income.GN020P036
+import Discharge.ShapeCert.Income.GN020P037
+import Discharge.ShapeCert.Income.GN020P038
+import Discharge.ShapeCert.Income.GN020P039
+import Discharge.ShapeCert.Income.GN020P040
+import Discharge.ShapeCert.Income.GN019P024
+import Discharge.ShapeCert.Income.GN019P025
+import Discharge.ShapeCert.Income.GN019P026
+import Discharge.ShapeCert.Income.GN019P027
+import Discharge.ShapeCert.Income.GN019P028
+import Discharge.ShapeCert.Income.GN019P029
+import Discharge.ShapeCert.Income.GN019P030
+import Discharge.ShapeCert.Income.GN019P031
+import Discharge.ShapeCert.Income.GN019P032
+import Discharge.ShapeCert.Income.GN019P033Done
+import Discharge.ShapeCert.Income.GN019P034Done
+import Discharge.ShapeCert.Income.GN019P035
+import Discharge.ShapeCert.Income.GN019P036
+import Discharge.ShapeCert.Income.GN019P037
+import Discharge.ShapeCert.Income.GN019P038
+import Discharge.ShapeCert.Income.GN019P039
+import Discharge.ShapeCert.Income.GN019P040
+import Discharge.ShapeCert.Income.GN018P025
+import Discharge.ShapeCert.Income.GN018P026
+import Discharge.ShapeCert.Income.GN018P027
+import Discharge.ShapeCert.Income.GN018P028
+import Discharge.ShapeCert.Income.GN018P029
+import Discharge.ShapeCert.Income.GN018P030
+import Discharge.ShapeCert.Income.GN018P031
+import Discharge.ShapeCert.Income.GN018P032
+import Discharge.ShapeCert.Income.GN018P033
+import Discharge.ShapeCert.Income.GN018P034Done
+import Discharge.ShapeCert.Income.GN018P035Done
+import Discharge.ShapeCert.Income.GN018P036
+import Discharge.ShapeCert.Income.GN018P037
+import Discharge.ShapeCert.Income.GN018P038
+import Discharge.ShapeCert.Income.GN018P039
+import Discharge.ShapeCert.Income.GN018P040
+import Discharge.ShapeCert.Income.GN017P026
+import Discharge.ShapeCert.Income.GN017P027
+import Discharge.ShapeCert.Income.GN017P028
+import Discharge.ShapeCert.Income.GN017P029
+import Discharge.ShapeCert.Income.GN017P030
+import Discharge.ShapeCert.Income.GN017P031
+import Discharge.ShapeCert.Income.GN017P032
+import Discharge.ShapeCert.Income.GN017P033
+import Discharge.ShapeCert.Income.GN017P034
+import Discharge.ShapeCert.Income.GN017P035Done
+import Discharge.ShapeCert.Income.GN017P036Done
+import Discharge.ShapeCert.Income.GN017P037
+import Discharge.ShapeCert.Income.GN017P038
+import Discharge.ShapeCert.Income.GN017P039
+import Discharge.ShapeCert.Income.GN017P040
+import Discharge.ShapeCert.Income.GN016P027
+import Discharge.ShapeCert.Income.GN016P028
+import Discharge.ShapeCert.Income.GN016P029
+import Discharge.ShapeCert.Income.GN016P030
+import Discharge.ShapeCert.Income.GN016P031
+import Discharge.ShapeCert.Income.GN016P032
+import Discharge.ShapeCert.Income.GN016P033
+import Discharge.ShapeCert.Income.GN016P034
+import Discharge.ShapeCert.Income.GN016P035
+import Discharge.ShapeCert.Income.GN016P036Done
+import Discharge.ShapeCert.Income.GN016P037Done
+import Discharge.ShapeCert.Income.GN016P038
+import Discharge.ShapeCert.Income.GN016P039
+import Discharge.ShapeCert.Income.GN016P040
+import Discharge.ShapeCert.Income.GN015P028
+import Discharge.ShapeCert.Income.GN015P029
+import Discharge.ShapeCert.Income.GN015P030
+import Discharge.ShapeCert.Income.GN015P031
+import Discharge.ShapeCert.Income.GN015P032
+import Discharge.ShapeCert.Income.GN015P033
+import Discharge.ShapeCert.Income.GN015P034
+import Discharge.ShapeCert.Income.GN015P035
+import Discharge.ShapeCert.Income.GN015P036
+import Discharge.ShapeCert.Income.GN015P037Done
+import Discharge.ShapeCert.Income.GN015P038Done
+import Discharge.ShapeCert.Income.GN015P039
+import Discharge.ShapeCert.Income.GN015P040
+import Discharge.ShapeCert.Income.GN014P029
+import Discharge.ShapeCert.Income.GN014P030
+import Discharge.ShapeCert.Income.GN014P031
+import Discharge.ShapeCert.Income.GN014P032
+import Discharge.ShapeCert.Income.GN014P033
+import Discharge.ShapeCert.Income.GN014P034
+import Discharge.ShapeCert.Income.GN014P035
+import Discharge.ShapeCert.Income.GN014P036
+import Discharge.ShapeCert.Income.GN014P037
+import Discharge.ShapeCert.Income.GN014P038Done
+import Discharge.ShapeCert.Income.GN014P039Done
+import Discharge.ShapeCert.Income.GN014P040
+import Discharge.ShapeCert.Income.GN013P030
+import Discharge.ShapeCert.Income.GN013P031
+import Discharge.ShapeCert.Income.GN013P032
+import Discharge.ShapeCert.Income.GN013P033
+import Discharge.ShapeCert.Income.GN013P034
+import Discharge.ShapeCert.Income.GN013P035
+import Discharge.ShapeCert.Income.GN013P036
+import Discharge.ShapeCert.Income.GN013P037
+import Discharge.ShapeCert.Income.GN013P038
+import Discharge.ShapeCert.Income.GN013P039Done
+import Discharge.ShapeCert.Income.GN013P040Done
+import Discharge.ShapeCert.Income.GN012P031
+import Discharge.ShapeCert.Income.GN012P032
+import Discharge.ShapeCert.Income.GN012P033
+import Discharge.ShapeCert.Income.GN012P034
+import Discharge.ShapeCert.Income.GN012P035
+import Discharge.ShapeCert.Income.GN012P036
+import Discharge.ShapeCert.Income.GN012P037
+import Discharge.ShapeCert.Income.GN012P038
+import Discharge.ShapeCert.Income.GN012P039
+import Discharge.ShapeCert.Income.GN012P040
+import Discharge.ShapeCert.Income.GN011P032
+import Discharge.ShapeCert.Income.GN011P033
+import Discharge.ShapeCert.Income.GN011P034
+import Discharge.ShapeCert.Income.GN011P035
+import Discharge.ShapeCert.Income.GN011P036
+import Discharge.ShapeCert.Income.GN011P037
+import Discharge.ShapeCert.Income.GN011P038
+import Discharge.ShapeCert.Income.GN011P039
+import Discharge.ShapeCert.Income.GN011P040
+import Discharge.ShapeCert.Income.GN010P033
+import Discharge.ShapeCert.Income.GN010P034
+import Discharge.ShapeCert.Income.GN010P035
+import Discharge.ShapeCert.Income.GN010P036
+import Discharge.ShapeCert.Income.GN010P037
+import Discharge.ShapeCert.Income.GN010P038
+import Discharge.ShapeCert.Income.GN010P039
+import Discharge.ShapeCert.Income.GN010P040
+import Discharge.ShapeCert.Income.GN009P034
+import Discharge.ShapeCert.Income.GN009P035
+import Discharge.ShapeCert.Income.GN009P036
+import Discharge.ShapeCert.Income.GN009P037
+import Discharge.ShapeCert.Income.GN009P038
+import Discharge.ShapeCert.Income.GN009P039
+import Discharge.ShapeCert.Income.GN009P040
+import Discharge.ShapeCert.Income.GN008P035
+import Discharge.ShapeCert.Income.GN008P036
+import Discharge.ShapeCert.Income.GN008P037
+import Discharge.ShapeCert.Income.GN008P038
+import Discharge.ShapeCert.Income.GN008P039
+import Discharge.ShapeCert.Income.GN008P040
+import Discharge.ShapeCert.Income.GN007P036
+import Discharge.ShapeCert.Income.GN007P037
+import Discharge.ShapeCert.Income.GN007P038
+import Discharge.ShapeCert.Income.GN007P039
+import Discharge.ShapeCert.Income.GN007P040
+import Discharge.ShapeCert.Income.GN006P037
+import Discharge.ShapeCert.Income.GN006P038
+import Discharge.ShapeCert.Income.GN006P039
+import Discharge.ShapeCert.Income.GN006P040
+import Discharge.ShapeCert.Income.GN005P038
+import Discharge.ShapeCert.Income.GN005P039
+import Discharge.ShapeCert.Income.GN005P040
+import Discharge.ShapeCert.Income.GN004P039
+import Discharge.ShapeCert.Income.GN004P040
+import Discharge.ShapeCert.Income.GN003P040
+
+namespace Witsenhausen.Anchor.Discharge.ShapeCert.Income.F200
+
+set_option maxHeartbeats 400000000
+set_option maxRecDepth 32000
+set_option exponentiation.threshold 1024
+
+private theorem strip200N40 : RowDone Charts.extra .double₁ .central false (-40) :=
+    checkedRow (-40) 3 21 (by decide +kernel)
+        (Segment.join 12
+        (Segment.join 7
+        (Segment.join 5
+        (Segment.join 4
+        (Segment.join 3
+        (Segment.one GN040P003.paid200)
+        (Segment.one GN040P004.paid200))
+        (Segment.one GN040P005.paid200))
+        (Segment.join 6
+        (Segment.one GN040P006.paid200)
+        (Segment.one GN040P007.paid200)))
+        (Segment.join 10
+        (Segment.join 9
+        (Segment.join 8
+        (Segment.one GN040P008.paid200)
+        (Segment.one GN040P009.paid200))
+        (Segment.one GN040P010.paid200))
+        (Segment.join 11
+        (Segment.one GN040P011.paid200)
+        (Segment.one GN040P012.paid200))))
+        (Segment.join 17
+        (Segment.join 15
+        (Segment.join 14
+        (Segment.join 13
+        (Segment.one GN040P013Done.paid200)
+        (Segment.one GN040P014.paid200))
+        (Segment.one GN040P015.paid200))
+        (Segment.join 16
+        (Segment.one GN040P016.paid200)
+        (Segment.one GN040P017.paid200)))
+        (Segment.join 19
+        (Segment.join 18
+        (Segment.one GN040P018.paid200)
+        (Segment.one GN040P019.paid200))
+        (Segment.join 20
+        (Segment.one GN040P020.paid200)
+        (Segment.one GN040P021.paid200)))))
+
+private theorem strip200N39 : RowDone Charts.extra .double₁ .central false (-39) :=
+    checkedRow (-39) 4 22 (by decide +kernel)
+        (Segment.join 13
+        (Segment.join 8
+        (Segment.join 6
+        (Segment.join 5
+        (Segment.join 4
+        (Segment.one GN039P004.paid200)
+        (Segment.one GN039P005.paid200))
+        (Segment.one GN039P006.paid200))
+        (Segment.join 7
+        (Segment.one GN039P007.paid200)
+        (Segment.one GN039P008.paid200)))
+        (Segment.join 11
+        (Segment.join 10
+        (Segment.join 9
+        (Segment.one GN039P009.paid200)
+        (Segment.one GN039P010.paid200))
+        (Segment.one GN039P011.paid200))
+        (Segment.join 12
+        (Segment.one GN039P012.paid200)
+        (Segment.one GN039P013Done.paid200))))
+        (Segment.join 18
+        (Segment.join 16
+        (Segment.join 15
+        (Segment.join 14
+        (Segment.one GN039P014Done.paid200)
+        (Segment.one GN039P015.paid200))
+        (Segment.one GN039P016.paid200))
+        (Segment.join 17
+        (Segment.one GN039P017.paid200)
+        (Segment.one GN039P018.paid200)))
+        (Segment.join 20
+        (Segment.join 19
+        (Segment.one GN039P019.paid200)
+        (Segment.one GN039P020.paid200))
+        (Segment.join 21
+        (Segment.one GN039P021.paid200)
+        (Segment.one GN039P022.paid200)))))
+
+private theorem strip200N38 : RowDone Charts.extra .double₁ .central false (-38) :=
+    checkedRow (-38) 5 23 (by decide +kernel)
+        (Segment.join 14
+        (Segment.join 9
+        (Segment.join 7
+        (Segment.join 6
+        (Segment.join 5
+        (Segment.one GN038P005.paid200)
+        (Segment.one GN038P006.paid200))
+        (Segment.one GN038P007.paid200))
+        (Segment.join 8
+        (Segment.one GN038P008.paid200)
+        (Segment.one GN038P009.paid200)))
+        (Segment.join 12
+        (Segment.join 11
+        (Segment.join 10
+        (Segment.one GN038P010.paid200)
+        (Segment.one GN038P011.paid200))
+        (Segment.one GN038P012.paid200))
+        (Segment.join 13
+        (Segment.one GN038P013.paid200)
+        (Segment.one GN038P014Done.paid200))))
+        (Segment.join 19
+        (Segment.join 17
+        (Segment.join 16
+        (Segment.join 15
+        (Segment.one GN038P015Done.paid200)
+        (Segment.one GN038P016.paid200))
+        (Segment.one GN038P017.paid200))
+        (Segment.join 18
+        (Segment.one GN038P018.paid200)
+        (Segment.one GN038P019.paid200)))
+        (Segment.join 21
+        (Segment.join 20
+        (Segment.one GN038P020.paid200)
+        (Segment.one GN038P021.paid200))
+        (Segment.join 22
+        (Segment.one GN038P022.paid200)
+        (Segment.one GN038P023.paid200)))))
+
+private theorem strip200N37 : RowDone Charts.extra .double₁ .central false (-37) :=
+    checkedRow (-37) 6 24 (by decide +kernel)
+        (Segment.join 15
+        (Segment.join 10
+        (Segment.join 8
+        (Segment.join 7
+        (Segment.join 6
+        (Segment.one GN037P006.paid200)
+        (Segment.one GN037P007.paid200))
+        (Segment.one GN037P008.paid200))
+        (Segment.join 9
+        (Segment.one GN037P009.paid200)
+        (Segment.one GN037P010.paid200)))
+        (Segment.join 13
+        (Segment.join 12
+        (Segment.join 11
+        (Segment.one GN037P011.paid200)
+        (Segment.one GN037P012.paid200))
+        (Segment.one GN037P013.paid200))
+        (Segment.join 14
+        (Segment.one GN037P014.paid200)
+        (Segment.one GN037P015Done.paid200))))
+        (Segment.join 20
+        (Segment.join 18
+        (Segment.join 17
+        (Segment.join 16
+        (Segment.one GN037P016Done.paid200)
+        (Segment.one GN037P017.paid200))
+        (Segment.one GN037P018.paid200))
+        (Segment.join 19
+        (Segment.one GN037P019.paid200)
+        (Segment.one GN037P020.paid200)))
+        (Segment.join 22
+        (Segment.join 21
+        (Segment.one GN037P021.paid200)
+        (Segment.one GN037P022.paid200))
+        (Segment.join 23
+        (Segment.one GN037P023.paid200)
+        (Segment.one GN037P024.paid200)))))
+
+private theorem strip200N36 : RowDone Charts.extra .double₁ .central false (-36) :=
+    checkedRow (-36) 7 25 (by decide +kernel)
+        (Segment.join 16
+        (Segment.join 11
+        (Segment.join 9
+        (Segment.join 8
+        (Segment.join 7
+        (Segment.one GN036P007.paid200)
+        (Segment.one GN036P008.paid200))
+        (Segment.one GN036P009.paid200))
+        (Segment.join 10
+        (Segment.one GN036P010.paid200)
+        (Segment.one GN036P011.paid200)))
+        (Segment.join 14
+        (Segment.join 13
+        (Segment.join 12
+        (Segment.one GN036P012.paid200)
+        (Segment.one GN036P013.paid200))
+        (Segment.one GN036P014.paid200))
+        (Segment.join 15
+        (Segment.one GN036P015.paid200)
+        (Segment.one GN036P016Done.paid200))))
+        (Segment.join 21
+        (Segment.join 19
+        (Segment.join 18
+        (Segment.join 17
+        (Segment.one GN036P017Done.paid200)
+        (Segment.one GN036P018.paid200))
+        (Segment.one GN036P019.paid200))
+        (Segment.join 20
+        (Segment.one GN036P020.paid200)
+        (Segment.one GN036P021.paid200)))
+        (Segment.join 23
+        (Segment.join 22
+        (Segment.one GN036P022.paid200)
+        (Segment.one GN036P023.paid200))
+        (Segment.join 24
+        (Segment.one GN036P024.paid200)
+        (Segment.one GN036P025.paid200)))))
+
+private theorem strip200N35 : RowDone Charts.extra .double₁ .central false (-35) :=
+    checkedRow (-35) 8 26 (by decide +kernel)
+        (Segment.join 17
+        (Segment.join 12
+        (Segment.join 10
+        (Segment.join 9
+        (Segment.join 8
+        (Segment.one GN035P008.paid200)
+        (Segment.one GN035P009.paid200))
+        (Segment.one GN035P010.paid200))
+        (Segment.join 11
+        (Segment.one GN035P011.paid200)
+        (Segment.one GN035P012.paid200)))
+        (Segment.join 15
+        (Segment.join 14
+        (Segment.join 13
+        (Segment.one GN035P013.paid200)
+        (Segment.one GN035P014.paid200))
+        (Segment.one GN035P015.paid200))
+        (Segment.join 16
+        (Segment.one GN035P016.paid200)
+        (Segment.one GN035P017Done.paid200))))
+        (Segment.join 22
+        (Segment.join 20
+        (Segment.join 19
+        (Segment.join 18
+        (Segment.one GN035P018Done.paid200)
+        (Segment.one GN035P019.paid200))
+        (Segment.one GN035P020.paid200))
+        (Segment.join 21
+        (Segment.one GN035P021.paid200)
+        (Segment.one GN035P022.paid200)))
+        (Segment.join 24
+        (Segment.join 23
+        (Segment.one GN035P023.paid200)
+        (Segment.one GN035P024.paid200))
+        (Segment.join 25
+        (Segment.one GN035P025.paid200)
+        (Segment.one GN035P026.paid200)))))
+
+private theorem strip200N34 : RowDone Charts.extra .double₁ .central false (-34) :=
+    checkedRow (-34) 9 27 (by decide +kernel)
+        (Segment.join 18
+        (Segment.join 13
+        (Segment.join 11
+        (Segment.join 10
+        (Segment.join 9
+        (Segment.one GN034P009.paid200)
+        (Segment.one GN034P010.paid200))
+        (Segment.one GN034P011.paid200))
+        (Segment.join 12
+        (Segment.one GN034P012.paid200)
+        (Segment.one GN034P013.paid200)))
+        (Segment.join 16
+        (Segment.join 15
+        (Segment.join 14
+        (Segment.one GN034P014.paid200)
+        (Segment.one GN034P015.paid200))
+        (Segment.one GN034P016.paid200))
+        (Segment.join 17
+        (Segment.one GN034P017.paid200)
+        (Segment.one GN034P018Done.paid200))))
+        (Segment.join 23
+        (Segment.join 21
+        (Segment.join 20
+        (Segment.join 19
+        (Segment.one GN034P019Done.paid200)
+        (Segment.one GN034P020.paid200))
+        (Segment.one GN034P021.paid200))
+        (Segment.join 22
+        (Segment.one GN034P022.paid200)
+        (Segment.one GN034P023.paid200)))
+        (Segment.join 25
+        (Segment.join 24
+        (Segment.one GN034P024.paid200)
+        (Segment.one GN034P025.paid200))
+        (Segment.join 26
+        (Segment.one GN034P026.paid200)
+        (Segment.one GN034P027.paid200)))))
+
+private theorem strip200N33 : RowDone Charts.extra .double₁ .central false (-33) :=
+    checkedRow (-33) 10 28 (by decide +kernel)
+        (Segment.join 19
+        (Segment.join 14
+        (Segment.join 12
+        (Segment.join 11
+        (Segment.join 10
+        (Segment.one GN033P010.paid200)
+        (Segment.one GN033P011.paid200))
+        (Segment.one GN033P012.paid200))
+        (Segment.join 13
+        (Segment.one GN033P013.paid200)
+        (Segment.one GN033P014.paid200)))
+        (Segment.join 17
+        (Segment.join 16
+        (Segment.join 15
+        (Segment.one GN033P015.paid200)
+        (Segment.one GN033P016.paid200))
+        (Segment.one GN033P017.paid200))
+        (Segment.join 18
+        (Segment.one GN033P018.paid200)
+        (Segment.one GN033P019Done.paid200))))
+        (Segment.join 24
+        (Segment.join 22
+        (Segment.join 21
+        (Segment.join 20
+        (Segment.one GN033P020Done.paid200)
+        (Segment.one GN033P021.paid200))
+        (Segment.one GN033P022.paid200))
+        (Segment.join 23
+        (Segment.one GN033P023.paid200)
+        (Segment.one GN033P024.paid200)))
+        (Segment.join 26
+        (Segment.join 25
+        (Segment.one GN033P025.paid200)
+        (Segment.one GN033P026.paid200))
+        (Segment.join 27
+        (Segment.one GN033P027.paid200)
+        (Segment.one GN033P028.paid200)))))
+
+private theorem strip200N32 : RowDone Charts.extra .double₁ .central false (-32) :=
+    checkedRow (-32) 11 29 (by decide +kernel)
+        (Segment.join 20
+        (Segment.join 15
+        (Segment.join 13
+        (Segment.join 12
+        (Segment.join 11
+        (Segment.one GN032P011.paid200)
+        (Segment.one GN032P012.paid200))
+        (Segment.one GN032P013.paid200))
+        (Segment.join 14
+        (Segment.one GN032P014.paid200)
+        (Segment.one GN032P015.paid200)))
+        (Segment.join 18
+        (Segment.join 17
+        (Segment.join 16
+        (Segment.one GN032P016.paid200)
+        (Segment.one GN032P017.paid200))
+        (Segment.one GN032P018.paid200))
+        (Segment.join 19
+        (Segment.one GN032P019.paid200)
+        (Segment.one GN032P020Done.paid200))))
+        (Segment.join 25
+        (Segment.join 23
+        (Segment.join 22
+        (Segment.join 21
+        (Segment.one GN032P021Done.paid200)
+        (Segment.one GN032P022.paid200))
+        (Segment.one GN032P023.paid200))
+        (Segment.join 24
+        (Segment.one GN032P024.paid200)
+        (Segment.one GN032P025.paid200)))
+        (Segment.join 27
+        (Segment.join 26
+        (Segment.one GN032P026.paid200)
+        (Segment.one GN032P027.paid200))
+        (Segment.join 28
+        (Segment.one GN032P028.paid200)
+        (Segment.one GN032P029.paid200)))))
+
+private theorem strip200N31 : RowDone Charts.extra .double₁ .central false (-31) :=
+    checkedRow (-31) 12 30 (by decide +kernel)
+        (Segment.join 21
+        (Segment.join 16
+        (Segment.join 14
+        (Segment.join 13
+        (Segment.join 12
+        (Segment.one GN031P012.paid200)
+        (Segment.one GN031P013.paid200))
+        (Segment.one GN031P014.paid200))
+        (Segment.join 15
+        (Segment.one GN031P015.paid200)
+        (Segment.one GN031P016.paid200)))
+        (Segment.join 19
+        (Segment.join 18
+        (Segment.join 17
+        (Segment.one GN031P017.paid200)
+        (Segment.one GN031P018.paid200))
+        (Segment.one GN031P019.paid200))
+        (Segment.join 20
+        (Segment.one GN031P020.paid200)
+        (Segment.one GN031P021Done.paid200))))
+        (Segment.join 26
+        (Segment.join 24
+        (Segment.join 23
+        (Segment.join 22
+        (Segment.one GN031P022Done.paid200)
+        (Segment.one GN031P023.paid200))
+        (Segment.one GN031P024.paid200))
+        (Segment.join 25
+        (Segment.one GN031P025.paid200)
+        (Segment.one GN031P026.paid200)))
+        (Segment.join 28
+        (Segment.join 27
+        (Segment.one GN031P027.paid200)
+        (Segment.one GN031P028.paid200))
+        (Segment.join 29
+        (Segment.one GN031P029.paid200)
+        (Segment.one GN031P030.paid200)))))
+
+private theorem strip200N30 : RowDone Charts.extra .double₁ .central false (-30) :=
+    checkedRow (-30) 13 31 (by decide +kernel)
+        (Segment.join 22
+        (Segment.join 17
+        (Segment.join 15
+        (Segment.join 14
+        (Segment.join 13
+        (Segment.one GN030P013.paid200)
+        (Segment.one GN030P014.paid200))
+        (Segment.one GN030P015.paid200))
+        (Segment.join 16
+        (Segment.one GN030P016.paid200)
+        (Segment.one GN030P017.paid200)))
+        (Segment.join 20
+        (Segment.join 19
+        (Segment.join 18
+        (Segment.one GN030P018.paid200)
+        (Segment.one GN030P019.paid200))
+        (Segment.one GN030P020.paid200))
+        (Segment.join 21
+        (Segment.one GN030P021.paid200)
+        (Segment.one GN030P022Done.paid200))))
+        (Segment.join 27
+        (Segment.join 25
+        (Segment.join 24
+        (Segment.join 23
+        (Segment.one GN030P023Done.paid200)
+        (Segment.one GN030P024.paid200))
+        (Segment.one GN030P025.paid200))
+        (Segment.join 26
+        (Segment.one GN030P026.paid200)
+        (Segment.one GN030P027.paid200)))
+        (Segment.join 29
+        (Segment.join 28
+        (Segment.one GN030P028.paid200)
+        (Segment.one GN030P029.paid200))
+        (Segment.join 30
+        (Segment.one GN030P030.paid200)
+        (Segment.one GN030P031.paid200)))))
+
+private theorem strip200N29 : RowDone Charts.extra .double₁ .central false (-29) :=
+    checkedRow (-29) 14 32 (by decide +kernel)
+        (Segment.join 23
+        (Segment.join 18
+        (Segment.join 16
+        (Segment.join 15
+        (Segment.join 14
+        (Segment.one GN029P014.paid200)
+        (Segment.one GN029P015.paid200))
+        (Segment.one GN029P016.paid200))
+        (Segment.join 17
+        (Segment.one GN029P017.paid200)
+        (Segment.one GN029P018.paid200)))
+        (Segment.join 21
+        (Segment.join 20
+        (Segment.join 19
+        (Segment.one GN029P019.paid200)
+        (Segment.one GN029P020.paid200))
+        (Segment.one GN029P021.paid200))
+        (Segment.join 22
+        (Segment.one GN029P022.paid200)
+        (Segment.one GN029P023Done.paid200))))
+        (Segment.join 28
+        (Segment.join 26
+        (Segment.join 25
+        (Segment.join 24
+        (Segment.one GN029P024Done.paid200)
+        (Segment.one GN029P025.paid200))
+        (Segment.one GN029P026.paid200))
+        (Segment.join 27
+        (Segment.one GN029P027.paid200)
+        (Segment.one GN029P028.paid200)))
+        (Segment.join 30
+        (Segment.join 29
+        (Segment.one GN029P029.paid200)
+        (Segment.one GN029P030.paid200))
+        (Segment.join 31
+        (Segment.one GN029P031.paid200)
+        (Segment.one GN029P032.paid200)))))
+
+private theorem strip200N28 : RowDone Charts.extra .double₁ .central false (-28) :=
+    checkedRow (-28) 15 33 (by decide +kernel)
+        (Segment.join 24
+        (Segment.join 19
+        (Segment.join 17
+        (Segment.join 16
+        (Segment.join 15
+        (Segment.one GN028P015.paid200)
+        (Segment.one GN028P016.paid200))
+        (Segment.one GN028P017.paid200))
+        (Segment.join 18
+        (Segment.one GN028P018.paid200)
+        (Segment.one GN028P019.paid200)))
+        (Segment.join 22
+        (Segment.join 21
+        (Segment.join 20
+        (Segment.one GN028P020.paid200)
+        (Segment.one GN028P021.paid200))
+        (Segment.one GN028P022.paid200))
+        (Segment.join 23
+        (Segment.one GN028P023.paid200)
+        (Segment.one GN028P024Done.paid200))))
+        (Segment.join 29
+        (Segment.join 27
+        (Segment.join 26
+        (Segment.join 25
+        (Segment.one GN028P025Done.paid200)
+        (Segment.one GN028P026.paid200))
+        (Segment.one GN028P027.paid200))
+        (Segment.join 28
+        (Segment.one GN028P028.paid200)
+        (Segment.one GN028P029.paid200)))
+        (Segment.join 31
+        (Segment.join 30
+        (Segment.one GN028P030.paid200)
+        (Segment.one GN028P031.paid200))
+        (Segment.join 32
+        (Segment.one GN028P032.paid200)
+        (Segment.one GN028P033.paid200)))))
+
+private theorem strip200N27 : RowDone Charts.extra .double₁ .central false (-27) :=
+    checkedRow (-27) 16 34 (by decide +kernel)
+        (Segment.join 25
+        (Segment.join 20
+        (Segment.join 18
+        (Segment.join 17
+        (Segment.join 16
+        (Segment.one GN027P016.paid200)
+        (Segment.one GN027P017.paid200))
+        (Segment.one GN027P018.paid200))
+        (Segment.join 19
+        (Segment.one GN027P019.paid200)
+        (Segment.one GN027P020.paid200)))
+        (Segment.join 23
+        (Segment.join 22
+        (Segment.join 21
+        (Segment.one GN027P021.paid200)
+        (Segment.one GN027P022.paid200))
+        (Segment.one GN027P023.paid200))
+        (Segment.join 24
+        (Segment.one GN027P024.paid200)
+        (Segment.one GN027P025Done.paid200))))
+        (Segment.join 30
+        (Segment.join 28
+        (Segment.join 27
+        (Segment.join 26
+        (Segment.one GN027P026Done.paid200)
+        (Segment.one GN027P027.paid200))
+        (Segment.one GN027P028.paid200))
+        (Segment.join 29
+        (Segment.one GN027P029.paid200)
+        (Segment.one GN027P030.paid200)))
+        (Segment.join 32
+        (Segment.join 31
+        (Segment.one GN027P031.paid200)
+        (Segment.one GN027P032.paid200))
+        (Segment.join 33
+        (Segment.one GN027P033.paid200)
+        (Segment.one GN027P034.paid200)))))
+
+private theorem strip200N26 : RowDone Charts.extra .double₁ .central false (-26) :=
+    checkedRow (-26) 17 35 (by decide +kernel)
+        (Segment.join 26
+        (Segment.join 21
+        (Segment.join 19
+        (Segment.join 18
+        (Segment.join 17
+        (Segment.one GN026P017.paid200)
+        (Segment.one GN026P018.paid200))
+        (Segment.one GN026P019.paid200))
+        (Segment.join 20
+        (Segment.one GN026P020.paid200)
+        (Segment.one GN026P021.paid200)))
+        (Segment.join 24
+        (Segment.join 23
+        (Segment.join 22
+        (Segment.one GN026P022.paid200)
+        (Segment.one GN026P023.paid200))
+        (Segment.one GN026P024.paid200))
+        (Segment.join 25
+        (Segment.one GN026P025.paid200)
+        (Segment.one GN026P026Done.paid200))))
+        (Segment.join 31
+        (Segment.join 29
+        (Segment.join 28
+        (Segment.join 27
+        (Segment.one GN026P027Done.paid200)
+        (Segment.one GN026P028.paid200))
+        (Segment.one GN026P029.paid200))
+        (Segment.join 30
+        (Segment.one GN026P030.paid200)
+        (Segment.one GN026P031.paid200)))
+        (Segment.join 33
+        (Segment.join 32
+        (Segment.one GN026P032.paid200)
+        (Segment.one GN026P033.paid200))
+        (Segment.join 34
+        (Segment.one GN026P034.paid200)
+        (Segment.one GN026P035.paid200)))))
+
+private theorem strip200N25 : RowDone Charts.extra .double₁ .central false (-25) :=
+    checkedRow (-25) 18 36 (by decide +kernel)
+        (Segment.join 27
+        (Segment.join 22
+        (Segment.join 20
+        (Segment.join 19
+        (Segment.join 18
+        (Segment.one GN025P018.paid200)
+        (Segment.one GN025P019.paid200))
+        (Segment.one GN025P020.paid200))
+        (Segment.join 21
+        (Segment.one GN025P021.paid200)
+        (Segment.one GN025P022.paid200)))
+        (Segment.join 25
+        (Segment.join 24
+        (Segment.join 23
+        (Segment.one GN025P023.paid200)
+        (Segment.one GN025P024.paid200))
+        (Segment.one GN025P025.paid200))
+        (Segment.join 26
+        (Segment.one GN025P026.paid200)
+        (Segment.one GN025P027Done.paid200))))
+        (Segment.join 32
+        (Segment.join 30
+        (Segment.join 29
+        (Segment.join 28
+        (Segment.one GN025P028Done.paid200)
+        (Segment.one GN025P029.paid200))
+        (Segment.one GN025P030.paid200))
+        (Segment.join 31
+        (Segment.one GN025P031.paid200)
+        (Segment.one GN025P032.paid200)))
+        (Segment.join 34
+        (Segment.join 33
+        (Segment.one GN025P033.paid200)
+        (Segment.one GN025P034.paid200))
+        (Segment.join 35
+        (Segment.one GN025P035.paid200)
+        (Segment.one GN025P036.paid200)))))
+
+private theorem strip200N24 : RowDone Charts.extra .double₁ .central false (-24) :=
+    checkedRow (-24) 19 37 (by decide +kernel)
+        (Segment.join 28
+        (Segment.join 23
+        (Segment.join 21
+        (Segment.join 20
+        (Segment.join 19
+        (Segment.one GN024P019.paid200)
+        (Segment.one GN024P020.paid200))
+        (Segment.one GN024P021.paid200))
+        (Segment.join 22
+        (Segment.one GN024P022.paid200)
+        (Segment.one GN024P023.paid200)))
+        (Segment.join 26
+        (Segment.join 25
+        (Segment.join 24
+        (Segment.one GN024P024.paid200)
+        (Segment.one GN024P025.paid200))
+        (Segment.one GN024P026.paid200))
+        (Segment.join 27
+        (Segment.one GN024P027.paid200)
+        (Segment.one GN024P028Done.paid200))))
+        (Segment.join 33
+        (Segment.join 31
+        (Segment.join 30
+        (Segment.join 29
+        (Segment.one GN024P029Done.paid200)
+        (Segment.one GN024P030.paid200))
+        (Segment.one GN024P031.paid200))
+        (Segment.join 32
+        (Segment.one GN024P032.paid200)
+        (Segment.one GN024P033.paid200)))
+        (Segment.join 35
+        (Segment.join 34
+        (Segment.one GN024P034.paid200)
+        (Segment.one GN024P035.paid200))
+        (Segment.join 36
+        (Segment.one GN024P036.paid200)
+        (Segment.one GN024P037.paid200)))))
+
+private theorem strip200N23 : RowDone Charts.extra .double₁ .central false (-23) :=
+    checkedRow (-23) 20 38 (by decide +kernel)
+        (Segment.join 29
+        (Segment.join 24
+        (Segment.join 22
+        (Segment.join 21
+        (Segment.join 20
+        (Segment.one GN023P020.paid200)
+        (Segment.one GN023P021.paid200))
+        (Segment.one GN023P022.paid200))
+        (Segment.join 23
+        (Segment.one GN023P023.paid200)
+        (Segment.one GN023P024.paid200)))
+        (Segment.join 27
+        (Segment.join 26
+        (Segment.join 25
+        (Segment.one GN023P025.paid200)
+        (Segment.one GN023P026.paid200))
+        (Segment.one GN023P027.paid200))
+        (Segment.join 28
+        (Segment.one GN023P028.paid200)
+        (Segment.one GN023P029Done.paid200))))
+        (Segment.join 34
+        (Segment.join 32
+        (Segment.join 31
+        (Segment.join 30
+        (Segment.one GN023P030Done.paid200)
+        (Segment.one GN023P031.paid200))
+        (Segment.one GN023P032.paid200))
+        (Segment.join 33
+        (Segment.one GN023P033.paid200)
+        (Segment.one GN023P034.paid200)))
+        (Segment.join 36
+        (Segment.join 35
+        (Segment.one GN023P035.paid200)
+        (Segment.one GN023P036.paid200))
+        (Segment.join 37
+        (Segment.one GN023P037.paid200)
+        (Segment.one GN023P038.paid200)))))
+
+private theorem strip200N22 : RowDone Charts.extra .double₁ .central false (-22) :=
+    checkedRow (-22) 21 39 (by decide +kernel)
+        (Segment.join 30
+        (Segment.join 25
+        (Segment.join 23
+        (Segment.join 22
+        (Segment.join 21
+        (Segment.one GN022P021.paid200)
+        (Segment.one GN022P022.paid200))
+        (Segment.one GN022P023.paid200))
+        (Segment.join 24
+        (Segment.one GN022P024.paid200)
+        (Segment.one GN022P025.paid200)))
+        (Segment.join 28
+        (Segment.join 27
+        (Segment.join 26
+        (Segment.one GN022P026.paid200)
+        (Segment.one GN022P027.paid200))
+        (Segment.one GN022P028.paid200))
+        (Segment.join 29
+        (Segment.one GN022P029.paid200)
+        (Segment.one GN022P030Done.paid200))))
+        (Segment.join 35
+        (Segment.join 33
+        (Segment.join 32
+        (Segment.join 31
+        (Segment.one GN022P031Done.paid200)
+        (Segment.one GN022P032.paid200))
+        (Segment.one GN022P033.paid200))
+        (Segment.join 34
+        (Segment.one GN022P034.paid200)
+        (Segment.one GN022P035.paid200)))
+        (Segment.join 37
+        (Segment.join 36
+        (Segment.one GN022P036.paid200)
+        (Segment.one GN022P037.paid200))
+        (Segment.join 38
+        (Segment.one GN022P038.paid200)
+        (Segment.one GN022P039.paid200)))))
+
+private theorem strip200N21 : RowDone Charts.extra .double₁ .central false (-21) :=
+    checkedRow (-21) 22 40 (by decide +kernel)
+        (Segment.join 31
+        (Segment.join 26
+        (Segment.join 24
+        (Segment.join 23
+        (Segment.join 22
+        (Segment.one GN021P022.paid200)
+        (Segment.one GN021P023.paid200))
+        (Segment.one GN021P024.paid200))
+        (Segment.join 25
+        (Segment.one GN021P025.paid200)
+        (Segment.one GN021P026.paid200)))
+        (Segment.join 29
+        (Segment.join 28
+        (Segment.join 27
+        (Segment.one GN021P027.paid200)
+        (Segment.one GN021P028.paid200))
+        (Segment.one GN021P029.paid200))
+        (Segment.join 30
+        (Segment.one GN021P030.paid200)
+        (Segment.one GN021P031Done.paid200))))
+        (Segment.join 36
+        (Segment.join 34
+        (Segment.join 33
+        (Segment.join 32
+        (Segment.one GN021P032Done.paid200)
+        (Segment.one GN021P033.paid200))
+        (Segment.one GN021P034.paid200))
+        (Segment.join 35
+        (Segment.one GN021P035.paid200)
+        (Segment.one GN021P036.paid200)))
+        (Segment.join 38
+        (Segment.join 37
+        (Segment.one GN021P037.paid200)
+        (Segment.one GN021P038.paid200))
+        (Segment.join 39
+        (Segment.one GN021P039.paid200)
+        (Segment.one GN021P040.paid200)))))
+
+private theorem strip200N20 : RowDone Charts.extra .double₁ .central false (-20) :=
+    checkedRow (-20) 23 40 (by decide +kernel)
+        (Segment.join 31
+        (Segment.join 27
+        (Segment.join 25
+        (Segment.join 24
+        (Segment.join 23
+        (Segment.one GN020P023.paid200)
+        (Segment.one GN020P024.paid200))
+        (Segment.one GN020P025.paid200))
+        (Segment.join 26
+        (Segment.one GN020P026.paid200)
+        (Segment.one GN020P027.paid200)))
+        (Segment.join 29
+        (Segment.join 28
+        (Segment.one GN020P028.paid200)
+        (Segment.one GN020P029.paid200))
+        (Segment.join 30
+        (Segment.one GN020P030.paid200)
+        (Segment.one GN020P031.paid200))))
+        (Segment.join 36
+        (Segment.join 34
+        (Segment.join 33
+        (Segment.join 32
+        (Segment.one GN020P032Done.paid200)
+        (Segment.one GN020P033Done.paid200))
+        (Segment.one GN020P034.paid200))
+        (Segment.join 35
+        (Segment.one GN020P035.paid200)
+        (Segment.one GN020P036.paid200)))
+        (Segment.join 38
+        (Segment.join 37
+        (Segment.one GN020P037.paid200)
+        (Segment.one GN020P038.paid200))
+        (Segment.join 39
+        (Segment.one GN020P039.paid200)
+        (Segment.one GN020P040.paid200)))))
+
+private theorem strip200N19 : RowDone Charts.extra .double₁ .central false (-19) :=
+    checkedRow (-19) 24 40 (by decide +kernel)
+        (Segment.join 32
+        (Segment.join 28
+        (Segment.join 26
+        (Segment.join 25
+        (Segment.join 24
+        (Segment.one GN019P024.paid200)
+        (Segment.one GN019P025.paid200))
+        (Segment.one GN019P026.paid200))
+        (Segment.join 27
+        (Segment.one GN019P027.paid200)
+        (Segment.one GN019P028.paid200)))
+        (Segment.join 30
+        (Segment.join 29
+        (Segment.one GN019P029.paid200)
+        (Segment.one GN019P030.paid200))
+        (Segment.join 31
+        (Segment.one GN019P031.paid200)
+        (Segment.one GN019P032.paid200))))
+        (Segment.join 36
+        (Segment.join 34
+        (Segment.join 33
+        (Segment.one GN019P033Done.paid200)
+        (Segment.one GN019P034Done.paid200))
+        (Segment.join 35
+        (Segment.one GN019P035.paid200)
+        (Segment.one GN019P036.paid200)))
+        (Segment.join 38
+        (Segment.join 37
+        (Segment.one GN019P037.paid200)
+        (Segment.one GN019P038.paid200))
+        (Segment.join 39
+        (Segment.one GN019P039.paid200)
+        (Segment.one GN019P040.paid200)))))
+
+private theorem strip200N18 : RowDone Charts.extra .double₁ .central false (-18) :=
+    checkedRow (-18) 25 40 (by decide +kernel)
+        (Segment.join 32
+        (Segment.join 28
+        (Segment.join 26
+        (Segment.join 25
+        (Segment.one GN018P025.paid200)
+        (Segment.one GN018P026.paid200))
+        (Segment.join 27
+        (Segment.one GN018P027.paid200)
+        (Segment.one GN018P028.paid200)))
+        (Segment.join 30
+        (Segment.join 29
+        (Segment.one GN018P029.paid200)
+        (Segment.one GN018P030.paid200))
+        (Segment.join 31
+        (Segment.one GN018P031.paid200)
+        (Segment.one GN018P032.paid200))))
+        (Segment.join 36
+        (Segment.join 34
+        (Segment.join 33
+        (Segment.one GN018P033.paid200)
+        (Segment.one GN018P034Done.paid200))
+        (Segment.join 35
+        (Segment.one GN018P035Done.paid200)
+        (Segment.one GN018P036.paid200)))
+        (Segment.join 38
+        (Segment.join 37
+        (Segment.one GN018P037.paid200)
+        (Segment.one GN018P038.paid200))
+        (Segment.join 39
+        (Segment.one GN018P039.paid200)
+        (Segment.one GN018P040.paid200)))))
+
+private theorem strip200N17 : RowDone Charts.extra .double₁ .central false (-17) :=
+    checkedRow (-17) 26 40 (by decide +kernel)
+        (Segment.join 33
+        (Segment.join 29
+        (Segment.join 27
+        (Segment.join 26
+        (Segment.one GN017P026.paid200)
+        (Segment.one GN017P027.paid200))
+        (Segment.join 28
+        (Segment.one GN017P028.paid200)
+        (Segment.one GN017P029.paid200)))
+        (Segment.join 31
+        (Segment.join 30
+        (Segment.one GN017P030.paid200)
+        (Segment.one GN017P031.paid200))
+        (Segment.join 32
+        (Segment.one GN017P032.paid200)
+        (Segment.one GN017P033.paid200))))
+        (Segment.join 37
+        (Segment.join 35
+        (Segment.join 34
+        (Segment.one GN017P034.paid200)
+        (Segment.one GN017P035Done.paid200))
+        (Segment.join 36
+        (Segment.one GN017P036Done.paid200)
+        (Segment.one GN017P037.paid200)))
+        (Segment.join 39
+        (Segment.join 38
+        (Segment.one GN017P038.paid200)
+        (Segment.one GN017P039.paid200))
+        (Segment.one GN017P040.paid200))))
+
+private theorem strip200N16 : RowDone Charts.extra .double₁ .central false (-16) :=
+    checkedRow (-16) 27 40 (by decide +kernel)
+        (Segment.join 33
+        (Segment.join 30
+        (Segment.join 28
+        (Segment.join 27
+        (Segment.one GN016P027.paid200)
+        (Segment.one GN016P028.paid200))
+        (Segment.join 29
+        (Segment.one GN016P029.paid200)
+        (Segment.one GN016P030.paid200)))
+        (Segment.join 32
+        (Segment.join 31
+        (Segment.one GN016P031.paid200)
+        (Segment.one GN016P032.paid200))
+        (Segment.one GN016P033.paid200)))
+        (Segment.join 37
+        (Segment.join 35
+        (Segment.join 34
+        (Segment.one GN016P034.paid200)
+        (Segment.one GN016P035.paid200))
+        (Segment.join 36
+        (Segment.one GN016P036Done.paid200)
+        (Segment.one GN016P037Done.paid200)))
+        (Segment.join 39
+        (Segment.join 38
+        (Segment.one GN016P038.paid200)
+        (Segment.one GN016P039.paid200))
+        (Segment.one GN016P040.paid200))))
+
+private theorem strip200N15 : RowDone Charts.extra .double₁ .central false (-15) :=
+    checkedRow (-15) 28 40 (by decide +kernel)
+        (Segment.join 34
+        (Segment.join 31
+        (Segment.join 29
+        (Segment.join 28
+        (Segment.one GN015P028.paid200)
+        (Segment.one GN015P029.paid200))
+        (Segment.join 30
+        (Segment.one GN015P030.paid200)
+        (Segment.one GN015P031.paid200)))
+        (Segment.join 33
+        (Segment.join 32
+        (Segment.one GN015P032.paid200)
+        (Segment.one GN015P033.paid200))
+        (Segment.one GN015P034.paid200)))
+        (Segment.join 37
+        (Segment.join 36
+        (Segment.join 35
+        (Segment.one GN015P035.paid200)
+        (Segment.one GN015P036.paid200))
+        (Segment.one GN015P037Done.paid200))
+        (Segment.join 39
+        (Segment.join 38
+        (Segment.one GN015P038Done.paid200)
+        (Segment.one GN015P039.paid200))
+        (Segment.one GN015P040.paid200))))
+
+private theorem strip200N14 : RowDone Charts.extra .double₁ .central false (-14) :=
+    checkedRow (-14) 29 40 (by decide +kernel)
+        (Segment.join 34
+        (Segment.join 31
+        (Segment.join 30
+        (Segment.join 29
+        (Segment.one GN014P029.paid200)
+        (Segment.one GN014P030.paid200))
+        (Segment.one GN014P031.paid200))
+        (Segment.join 33
+        (Segment.join 32
+        (Segment.one GN014P032.paid200)
+        (Segment.one GN014P033.paid200))
+        (Segment.one GN014P034.paid200)))
+        (Segment.join 37
+        (Segment.join 36
+        (Segment.join 35
+        (Segment.one GN014P035.paid200)
+        (Segment.one GN014P036.paid200))
+        (Segment.one GN014P037.paid200))
+        (Segment.join 39
+        (Segment.join 38
+        (Segment.one GN014P038Done.paid200)
+        (Segment.one GN014P039Done.paid200))
+        (Segment.one GN014P040.paid200))))
+
+private theorem strip200N13 : RowDone Charts.extra .double₁ .central false (-13) :=
+    checkedRow (-13) 30 40 (by decide +kernel)
+        (Segment.join 35
+        (Segment.join 32
+        (Segment.join 31
+        (Segment.join 30
+        (Segment.one GN013P030.paid200)
+        (Segment.one GN013P031.paid200))
+        (Segment.one GN013P032.paid200))
+        (Segment.join 34
+        (Segment.join 33
+        (Segment.one GN013P033.paid200)
+        (Segment.one GN013P034.paid200))
+        (Segment.one GN013P035.paid200)))
+        (Segment.join 38
+        (Segment.join 37
+        (Segment.join 36
+        (Segment.one GN013P036.paid200)
+        (Segment.one GN013P037.paid200))
+        (Segment.one GN013P038.paid200))
+        (Segment.join 39
+        (Segment.one GN013P039Done.paid200)
+        (Segment.one GN013P040Done.paid200))))
+
+private theorem strip200N12 : RowDone Charts.extra .double₁ .central false (-12) :=
+    checkedRow (-12) 31 40 (by decide +kernel)
+        (Segment.join 35
+        (Segment.join 33
+        (Segment.join 32
+        (Segment.join 31
+        (Segment.one GN012P031.paid200)
+        (Segment.one GN012P032.paid200))
+        (Segment.one GN012P033.paid200))
+        (Segment.join 34
+        (Segment.one GN012P034.paid200)
+        (Segment.one GN012P035.paid200)))
+        (Segment.join 38
+        (Segment.join 37
+        (Segment.join 36
+        (Segment.one GN012P036.paid200)
+        (Segment.one GN012P037.paid200))
+        (Segment.one GN012P038.paid200))
+        (Segment.join 39
+        (Segment.one GN012P039.paid200)
+        (Segment.one GN012P040.paid200))))
+
+private theorem strip200N11 : RowDone Charts.extra .double₁ .central false (-11) :=
+    checkedRow (-11) 32 40 (by decide +kernel)
+        (Segment.join 36
+        (Segment.join 34
+        (Segment.join 33
+        (Segment.join 32
+        (Segment.one GN011P032.paid200)
+        (Segment.one GN011P033.paid200))
+        (Segment.one GN011P034.paid200))
+        (Segment.join 35
+        (Segment.one GN011P035.paid200)
+        (Segment.one GN011P036.paid200)))
+        (Segment.join 38
+        (Segment.join 37
+        (Segment.one GN011P037.paid200)
+        (Segment.one GN011P038.paid200))
+        (Segment.join 39
+        (Segment.one GN011P039.paid200)
+        (Segment.one GN011P040.paid200))))
+
+private theorem strip200N10 : RowDone Charts.extra .double₁ .central false (-10) :=
+    checkedRow (-10) 33 40 (by decide +kernel)
+        (Segment.join 36
+        (Segment.join 34
+        (Segment.join 33
+        (Segment.one GN010P033.paid200)
+        (Segment.one GN010P034.paid200))
+        (Segment.join 35
+        (Segment.one GN010P035.paid200)
+        (Segment.one GN010P036.paid200)))
+        (Segment.join 38
+        (Segment.join 37
+        (Segment.one GN010P037.paid200)
+        (Segment.one GN010P038.paid200))
+        (Segment.join 39
+        (Segment.one GN010P039.paid200)
+        (Segment.one GN010P040.paid200))))
+
+private theorem strip200N9 : RowDone Charts.extra .double₁ .central false (-9) :=
+    checkedRow (-9) 34 40 (by decide +kernel)
+        (Segment.join 37
+        (Segment.join 35
+        (Segment.join 34
+        (Segment.one GN009P034.paid200)
+        (Segment.one GN009P035.paid200))
+        (Segment.join 36
+        (Segment.one GN009P036.paid200)
+        (Segment.one GN009P037.paid200)))
+        (Segment.join 39
+        (Segment.join 38
+        (Segment.one GN009P038.paid200)
+        (Segment.one GN009P039.paid200))
+        (Segment.one GN009P040.paid200)))
+
+private theorem strip200N8 : RowDone Charts.extra .double₁ .central false (-8) :=
+    checkedRow (-8) 35 40 (by decide +kernel)
+        (Segment.join 37
+        (Segment.join 36
+        (Segment.join 35
+        (Segment.one GN008P035.paid200)
+        (Segment.one GN008P036.paid200))
+        (Segment.one GN008P037.paid200))
+        (Segment.join 39
+        (Segment.join 38
+        (Segment.one GN008P038.paid200)
+        (Segment.one GN008P039.paid200))
+        (Segment.one GN008P040.paid200)))
+
+private theorem strip200N7 : RowDone Charts.extra .double₁ .central false (-7) :=
+    checkedRow (-7) 36 40 (by decide +kernel)
+        (Segment.join 38
+        (Segment.join 37
+        (Segment.join 36
+        (Segment.one GN007P036.paid200)
+        (Segment.one GN007P037.paid200))
+        (Segment.one GN007P038.paid200))
+        (Segment.join 39
+        (Segment.one GN007P039.paid200)
+        (Segment.one GN007P040.paid200)))
+
+private theorem strip200N6 : RowDone Charts.extra .double₁ .central false (-6) :=
+    checkedRow (-6) 37 40 (by decide +kernel)
+        (Segment.join 38
+        (Segment.join 37
+        (Segment.one GN006P037.paid200)
+        (Segment.one GN006P038.paid200))
+        (Segment.join 39
+        (Segment.one GN006P039.paid200)
+        (Segment.one GN006P040.paid200)))
+
+private theorem strip200N5 : RowDone Charts.extra .double₁ .central false (-5) :=
+    checkedRow (-5) 38 40 (by decide +kernel)
+        (Segment.join 39
+        (Segment.join 38
+        (Segment.one GN005P038.paid200)
+        (Segment.one GN005P039.paid200))
+        (Segment.one GN005P040.paid200))
+
+private theorem strip200N4 : RowDone Charts.extra .double₁ .central false (-4) :=
+    checkedRow (-4) 39 40 (by decide +kernel)
+        (Segment.join 39
+        (Segment.one GN004P039.paid200)
+        (Segment.one GN004P040.paid200))
+
+private theorem strip200N3 : RowDone Charts.extra .double₁ .central false (-3) :=
+    checkedRow (-3) 40 40 (by decide +kernel)
+        (Segment.one GN003P040.paid200)
+
+theorem frame200 : Complete Charts.extra .double₁ .central false :=
+    checkedFrame (-40) (-3) (by decide +kernel)
+        (Segment.join (-22)
+        (Segment.join (-31)
+        (Segment.join (-36)
+        (Segment.join (-38)
+        (Segment.join (-39)
+        (Segment.join (-40)
+        (Segment.one strip200N40)
+        (Segment.one strip200N39))
+        (Segment.one strip200N38))
+        (Segment.join (-37)
+        (Segment.one strip200N37)
+        (Segment.one strip200N36)))
+        (Segment.join (-33)
+        (Segment.join (-34)
+        (Segment.join (-35)
+        (Segment.one strip200N35)
+        (Segment.one strip200N34))
+        (Segment.one strip200N33))
+        (Segment.join (-32)
+        (Segment.one strip200N32)
+        (Segment.one strip200N31))))
+        (Segment.join (-26)
+        (Segment.join (-28)
+        (Segment.join (-29)
+        (Segment.join (-30)
+        (Segment.one strip200N30)
+        (Segment.one strip200N29))
+        (Segment.one strip200N28))
+        (Segment.join (-27)
+        (Segment.one strip200N27)
+        (Segment.one strip200N26)))
+        (Segment.join (-24)
+        (Segment.join (-25)
+        (Segment.one strip200N25)
+        (Segment.one strip200N24))
+        (Segment.join (-23)
+        (Segment.one strip200N23)
+        (Segment.one strip200N22)))))
+        (Segment.join (-12)
+        (Segment.join (-17)
+        (Segment.join (-19)
+        (Segment.join (-20)
+        (Segment.join (-21)
+        (Segment.one strip200N21)
+        (Segment.one strip200N20))
+        (Segment.one strip200N19))
+        (Segment.join (-18)
+        (Segment.one strip200N18)
+        (Segment.one strip200N17)))
+        (Segment.join (-14)
+        (Segment.join (-15)
+        (Segment.join (-16)
+        (Segment.one strip200N16)
+        (Segment.one strip200N15))
+        (Segment.one strip200N14))
+        (Segment.join (-13)
+        (Segment.one strip200N13)
+        (Segment.one strip200N12))))
+        (Segment.join (-7)
+        (Segment.join (-9)
+        (Segment.join (-10)
+        (Segment.join (-11)
+        (Segment.one strip200N11)
+        (Segment.one strip200N10))
+        (Segment.one strip200N9))
+        (Segment.join (-8)
+        (Segment.one strip200N8)
+        (Segment.one strip200N7)))
+        (Segment.join (-5)
+        (Segment.join (-6)
+        (Segment.one strip200N6)
+        (Segment.one strip200N5))
+        (Segment.join (-4)
+        (Segment.one strip200N4)
+        (Segment.one strip200N3))))))
+
+end Witsenhausen.Anchor.Discharge.ShapeCert.Income.F200
