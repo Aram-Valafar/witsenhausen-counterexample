@@ -1,0 +1,1954 @@
+% The figure is drawn entirely in TikZ and needs no external converter.
+\newcommand{\DoNotLoadEpstopdf}{}
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,booktabs}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\usepackage[margin=1.02in,top=.89in,bottom=.92in]{geometry}
+\usepackage{xcolor}
+\definecolor{ink}{RGB}{27,69,93}
+\usepackage[colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink]{hyperref}
+\hypersetup{
+  pdftitle={Global Optimality in Witsenhausen's Counterexample at the Canonical Benchmark},
+  pdfauthor={Aram Valafar},
+  pdfsubject={An end-to-end Lean 4 proof of uniqueness, jump geometry and the value to 30 decimal places}
+}
+\urlstyle{same}
+
+\newcommand{\snap}{\texttt{6f3cfc89515e}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\ph}{\varphi}
+\newcommand{\Sbar}{\overline F}
+\newcommand{\code}[1]{\texttt{\detokenize{#1}}}
+\setlength{\belowcaptionskip}{5pt}
+\setlength{\emergencystretch}{1em}
+\raggedbottom
+
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries Global Optimality in Witsenhausen's Counterexample\\[2pt]
+at the Canonical Benchmark\par}
+\vspace{5pt}
+{\large Uniqueness, jump geometry and a certified value to 30 decimal places\par}
+\vspace{8pt}
+{\large Aram Valafar\par}
+\end{center}
+
+\begin{abstract}
+Introduced by Witsenhausen in 1968, the two-stage scalar
+linear--quadratic--Gaussian problem with a nonclassical information pattern
+has stood for nearly six decades as one of the most celebrated open problems
+in stochastic control, decentralized team decision theory, and information
+theory. Despite its elementary statement, Witsenhausen's counterexample
+exposed the limits of the classical separation principle by showing that
+nonlinear signaling can strictly outperform every linear control law.
+Papadimitriou and Tsitsiklis proved a discrete analogue NP-complete.
+Fifty-eight years of research spanning optimal control, information theory,
+optimal transport, variational quantization, and neural and numerical
+optimization have yielded constructions of optimal policies but left
+uniqueness open at the canonical Gaussian benchmark (\(k=1/5\), source
+variance \(25\), noise variance \(1\)).
+
+We prove global optimality, uniqueness, odd symmetry, and a 30-digit
+value enclosure at this benchmark over all Borel policies. An everywhere-odd
+optimal pair \((s_*,g_*)\) exists and is unique up to null sets.
+Every nondecreasing representative of \(s_*\) is strictly increasing,
+with jumps precisely at \(\pm T_n\), where \(T_n\sim C\rho^n\) and
+\(\rho\approx1.07729339\). Each jump exceeds \(6.3\%\) of the absolute
+input. An enclosure of width \(2.643777\times10^{-31}\) gives the
+rounded minimum \(0.166922310095540647682618268096\).
+We bound the possible jump patterns and prove a contraction coupling
+the center to both infinite tails. Lean~4 verifies the main theorems end to
+end, including all numerical certificates, using only the three standard axioms.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+How should a controller move a state when a second controller must infer
+the result through noise? A small move costs little. A larger move can
+make the state easier to identify. In centralized control, linear dynamics,
+Gaussian disturbances and quadratic costs ordinarily lead to linear
+policies. Witsenhausen \cite{wits} showed in 1968 that splitting the
+information between two controllers changes the answer. The second
+controller never sees the original state. By signaling through its
+action, the first controller can help the pair beat every linear
+strategy.
+
+We prove that at the canonical Gaussian benchmark there is exactly one
+globally optimal strategy, up to changes on null sets. We identify it
+as the unique solution of the stationary equations in an explicit
+region and prove that every minimizer lies there. This settles a basic
+symmetry question. Reflecting both policies preserves the cost. A priori, a strategy
+and its reflection could give two different optima. Uniqueness forces
+them to agree almost everywhere, which gives an odd representative.
+
+The example has shaped nearly six decades of work on decentralized
+control \cite{ho}. Complexity results for a discrete version
+\cite{papa} help explain the difficulty of general search.
+Neural approximations \cite{bpz} and hierarchical search \cite{llh}
+revealed an apparent staircase with gently sloping steps.
+For large source variance and small control weight, Ajorlou and
+Jadbabaie \cite{ajor} proved local optimality for a class of such
+quantizers. Information theory gave bounds on the optimal cost \cite{grover}.
+Optimal transport \cite{wu} and variational quantization \cite{zhu}
+recast the optimization in terms of the distribution of the signal. Lu and Li \cite{luli}
+determined exactly when a linear policy is optimal and proved uniqueness
+in that regime. The canonical benchmark lies outside it.
+
+How much of the staircase can we recover from its cost? The signal in
+Section~\ref{sec:bound} has fifteen polynomial branches on
+\([-57.55,57.55]\) and stays constant on either side. With its best
+receiver, its cost lies less than \(2.644\times10^{-31}\) above the
+minimum. Both costs round to the same thirty decimal places. Yet the
+optimal staircase continues, with jumps of unbounded size in both tails.
+We determine their asymptotic spacing and the limiting ratio of jump
+height to input magnitude.
+
+The difficulty is that a single receiver serves every step of the
+staircase. Moving one step changes the conditional mean on the whole
+observation line. We use the cost of sharing a receiver to rule out
+competing jump patterns, then bound how the receiver responds when
+all steps move together. Lean~4 checks the proof of all three main
+theorems end to end, starting from the continuous Gaussian problem.
+The numerical searches supply candidate data. Lean verifies both the
+numerical inequalities and the arguments that extend them to the
+continuum.
+
+\subsection{The canonical Gaussian benchmark}
+Let \(X\sim N(0,25)\) and \(Z\sim N(0,1)\) be independent. The first
+controller observes \(X\) and chooses a state \(S=s(X)\) at movement cost
+\(k^2(S-X)^2\) with \(k=1/5\). The second controller observes only
+\(Y=S+Z\) and chooses an estimate \(g(Y)\). For Borel functions
+\(s,g:\R\to\R\), define
+\begin{equation}\label{eq:cost}
+ J(s,g)=\E\!\left[\frac{(s(X)-X)^2}{25}+
+                  (s(X)-g(s(X)+Z))^2\right],
+ \qquad V=\inf_{s,g}J(s,g).
+\end{equation}
+We allow the value \(+\infty\) for any competitor. Write \(\mu\) for the law
+of \(X\) and \(\ph\) for the standard normal density. We identify signals
+that agree \(\mu\)-almost everywhere and receivers that agree
+Lebesgue-almost everywhere. These conventions preserve \eqref{eq:cost}
+because the conditional law of \(Y\) given \(X=x\) has a strictly positive
+density for every \(x\). No symmetry, monotonicity, discrete alphabet, or
+finiteness of the number of jumps is assumed.
+
+\subsection{Main results}
+\begin{theorem}[Global optimality and uniqueness]\label{th:main}
+There is exactly one right-continuous stationary pair \((s_*,g_*)\)
+in the region of Section~\ref{sec:uniq}, with \(g_*\) taken to be the
+continuous conditional mean. Its cost is \(V\). For every Borel pair
+\((u,v)\),
+\[
+ J(u,v)=V
+ \quad\Longleftrightarrow\quad
+ u=s_*\quad\mu\text{-a.e.}\quad\text{and}\quad
+ v=g_*\quad\text{Lebesgue-a.e.}
+\]
+The optimal class has a representative for which both functions are odd
+at every point.
+\end{theorem}
+
+\begin{theorem}[Value]\label{th:val}
+The global minimum satisfies \(L<V<U\), where
+\begin{equation}\label{eq:endpoints}
+\begin{aligned}
+ L&=0.1669223100955406476826182680956915487,\\
+ U&=0.1669223100955406476826182680959559264,\\
+ U-L&=2.643777\times10^{-31}.
+\end{aligned}
+\end{equation}
+Thus \(V\) rounds to \(0.166922310095540647682618268096\)
+at thirty decimal places.
+\end{theorem}
+
+\begin{theorem}[All jumps of an optimal signal]\label{th:jumps}
+Every nondecreasing optimal signal \(s\) is strictly increasing.
+All such signals have the same discontinuities, exactly the points
+\(\{\pm T_n:n\ge0\}\), where \(0<T_0<T_1<\cdots\) and \(T_n\to\infty\).
+Table~\ref{tab:cuts} locates the first seven positive jumps.
+The next satisfies \(T_7>57.55\), and
+\begin{equation}\label{eq:growth}
+ 1.053\,T_n\le T_{n+1}\le 1.372\,T_n \qquad(n\ge5).
+\end{equation}
+At every discontinuity \(x\), the two limits \(a=s(x-)\) and \(b=s(x+)\)
+satisfy
+\begin{equation}\label{eq:all-jump}
+ b-a>\max\{0.063\,|x|,\ 0.0608\,\max(|a|,|b|)\}.
+\end{equation}
+In fact there are constants \(C>0\), \(\rho\) and \(\theta_\infty\) such that
+\begin{equation}\label{eq:shape-limit}
+ T_n\sim C\rho^n,\qquad
+ \frac{s(T_n+)-s(T_n-)}{T_n}\longrightarrow\theta_\infty .
+\end{equation}
+Put \(\alpha=5\sqrt{26}-25\). Then
+\begin{align*}
+ 25\rho^2(\rho-1)&=(\rho+1)\big((1-\alpha)\rho+\alpha\big)^2,
+ &1.077293389681&<\rho<1.077293389682,\\
+ \theta_\infty&=\frac{25+\alpha}{26}\frac{\rho-1}{(1-\alpha)\rho+\alpha},
+ &0.072945654842&<\theta_\infty<0.072945654843 .
+\end{align*}
+\end{theorem}
+
+\begin{table}[ht]
+\centering
+\caption{Positive jumps in source coordinates. Each center \(c_i\)
+is the exact decimal in the comparison policy. The last column bounds
+\(|T_i-c_i|\), so the printed digits of a center need not all be digits
+of the optimal jump.}\label{tab:cuts}
+\begin{tabular}{c@{\qquad}r@{\qquad}r}
+\toprule
+\(i\)& \(c_i\) & Strict error bound\\
+\midrule
+0 & \(3.2946246235182816645415760748\) & \(6\times10^{-15}\)\\
+1 & \(9.9636103054499198934723907767\) & \(2\times10^{-14}\)\\
+2 & \(16.8723171208054127648972387173\) & \(7\times10^{-14}\)\\
+3 & \(24.1688412390318356513284141148\) & \(10^{-12}\)\\
+4 & \(31.9720968907385478925999073126\) & \(8\times10^{-11}\)\\
+5 & \(40.3716631109235662545275115222\) & \(4\times10^{-8}\)\\
+6 & \(49.4400840507420157937557022706\) & \(3\times10^{-4}\)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Figure~\ref{fig:branches} shows the reference curves used in the proof.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[font=\small, line cap=round, line join=round,
+    gridline/.style={black!15, very thin},
+    branch/.style={ink,line width=1.2pt},
+    highlight/.style={orange!67!black,line width=1.45pt}]
+\begin{scope}[x=.178cm, y=.099cm]
+    \node[anchor=west,font=\small\bfseries] at (-3,44.8) {Signal on six branches};
+    \foreach \t in {10,20,30,40}{
+        \draw[gridline] (0,\t) -- (41,\t);
+        \draw[gridline] (\t,0) -- (\t,40);
+    }
+    \draw[black!60] (0,40) -- (0,0) -- (41,0);
+    \foreach \t in {0,10,20,30,40}{
+        \node[below] at (\t,0) {\(\t\)};
+        \node[left] at (0,\t) {\(\t\)};
+    }
+    \draw[black!45,dashed] (0,0) -- (40,40);
+    \draw[branch] plot coordinates {
+        (0,0) (0.823656,0.029259) (1.647312,0.05851)
+        (2.470968,0.087746) (3.294625,0.116959)};
+    \draw[highlight] plot coordinates {
+        (3.294625,6.451614) (4.961871,6.509481) (6.629117,6.5678)
+        (8.296364,6.626519) (9.96361,6.685579)};
+    \draw[branch] plot coordinates {
+        (9.96361,13.195482) (11.690787,13.253186) (13.417964,13.311677)
+        (15.14514,13.370919) (16.872317,13.430862)};
+    \draw[branch] plot coordinates {
+        (16.872317,20.26842) (18.696448,20.326818) (20.520579,20.386318)
+        (22.34471,20.446889) (24.168841,20.508489)};
+    \draw[branch] plot coordinates {
+        (24.168841,27.796262) (26.119655,27.856231) (28.070469,27.917651)
+        (30.021283,27.980492) (31.972097,28.044706)};
+    \draw[branch] plot coordinates {
+        (31.972097,35.877725) (34.072823,35.939911) (36.173549,36.003966)
+        (38.274274,36.069859) (40.375,36.137534)};
+    \node[below] at (20,-4) {Input \(x\)};
+\end{scope}
+\begin{scope}[xshift=8.76cm]
+    \node[anchor=west,font=\small\bfseries] at (-.80,4.435) {Second branch, enlarged};
+    \begin{scope}[x=.81cm, y=14.14cm, shift={(-3.25,-6.42)}]
+        \foreach \t in {6.45,6.55,6.65}{
+            \draw[gridline] (3.25,\t) -- (10.1,\t);
+            \node[left] at (3.25,\t) {\(\t\)};
+        }
+        \draw[black!60] (3.25,6.70) -- (3.25,6.42) -- (10.1,6.42);
+        \foreach \t in {4,6,8,10}{
+            \draw[gridline] (\t,6.42) -- (\t,6.70);
+            \node[below] at (\t,6.42) {\(\t\)};
+        }
+        \draw[highlight] plot coordinates {
+        (3.294625,6.451614) (3.711436,6.466036) (4.128248,6.480488)
+        (4.545059,6.49497) (4.961871,6.509481) (5.378683,6.524021)
+        (5.795494,6.538587) (6.212306,6.553181) (6.629117,6.5678)
+        (7.045929,6.582445) (7.462741,6.597113) (7.879552,6.611805)
+        (8.296364,6.626519) (8.713175,6.641254) (9.129987,6.65601)
+        (9.546799,6.670785) (9.96361,6.685579)};
+        \node[below] at (6.675,6.392) {Input \(x\)};
+    \end{scope}
+\end{scope}
+\end{tikzpicture}
+\caption{Reference signal from Appendix~\ref{app:region} on \(0\le x\le40.375\).
+The dashed line is \(s=x\). At left, the signal looks almost constant
+between jumps. The enlarged branch at right rises by about \(0.234\).
+The polynomials locate the optimal branches within the bounds in the
+appendix.}\label{fig:branches}
+\end{figure}
+
+\subsection{Recent results and the proof strategy}
+A construction can select an optimal policy even when several policies
+tie. Li and ChatGPT \cite{li} use inverse thresholds to approximate the
+value, select an optimum and characterize all minimizers by limits.
+Ganz \cite{ganz} gives a convergent series for the value and a selection
+rule. His Theorem~6.1 also guarantees a large jump in each interval
+\([r,Ar]\) and \([-Ar,-r]\) for some \(A>1\) and all sufficiently
+large \(r\), in a parameter range that includes the benchmark.
+The construction in \cite[Theorem~3.1]{zhang} converges in mean square
+to an optimal pair for every positive choice of the parameters.
+These constructions allow ties. Ganz \cite[pp.~3, 89]{ganz}
+explicitly leaves uniqueness at the benchmark open.
+
+Theorem~\ref{th:main} resolves this question and supplies the
+uniqueness hypothesis that guarantees termination of two tests for
+policy accuracy. At the benchmark, the test in \cite[Section~5.3]{li}
+can therefore certify the inverse threshold to any prescribed accuracy
+on a compact interval. The test in \cite[Theorem~5.3]{ganz} can
+certify the accuracy of both control actions in mean square.
+These consequences give no bound on the first successful search level.
+
+A second line of work bounds the cost of a specified policy relative
+to the global minimum. Munif et al.\ \cite{munif} use finite sources
+to certify in Lean a policy within \(0.9\%\) of optimal.
+Quartz et al.\ \cite[Theorem~A]{quartz} obtain
+\(0.1669091\le V<0.166922310095540648\). They report a separate
+gap below \(9.21\times10^{-26}\) under the hypotheses of their
+computer-assisted comparison \cite[p.~2]{quartz}.
+Theorem~6.1 of \cite{zhang} bounds the gap of a reference signal
+by \(9.82\times10^{-26}\) and estimates its distance from every
+optimizer. The two sharper comparisons rely in part on estimates
+outside the respective Lean proofs, as detailed in the verification
+notes of \cite{quartz} and on page~24 of \cite{zhang}.
+
+Our proof uses the cost twice. First, a feasible cost rules out all
+but a narrow family of jump patterns. Within that family the distance
+\(\delta\) between any two stationary solutions satisfies
+\(\delta\le0.99\delta\), so the solutions coincide. Attainment then
+makes the unique solution globally optimal. Only after this
+identification do we need the high-precision value calculation.
+We compare the optimizer to an explicit policy and bound how much
+the receiver can save by adapting to a change in the signal.
+
+\section{Attainment, trace stationarity, and infinite tail jumps}\label{sec:attain}
+
+The choice of representative matters at a jump. We first give the
+compactness and pointwise arguments that fix that choice. We then show
+directly why arbitrarily large jumps must occur.
+
+\subsection{Policies, attainment, and trace equations}
+
+\begin{theorem}[Attainment]\label{th:attain}
+There is a Borel pair \((s,g)\) with \(J(s,g)=V<\infty\).
+\end{theorem}
+
+We give a self-contained proof of this classical result \cite{wits,wu}
+because the choice of representatives enters at every jump. We improve a
+minimizing sequence by alternately fixing each controller. For fixed \(s\),
+define the observation density \(p_s\) and posterior mean \(g_s\) by
+\begin{equation}\label{eq:bayes}
+ p_s(y)=\int\ph(y-s(x))\,d\mu(x),\qquad
+ g_s(y)=\frac{\int s(x)\ph(y-s(x))\,d\mu(x)}{p_s(y)} .
+\end{equation}
+For a Borel receiver \(g\), allowing infinite risk, put
+\begin{equation}\label{eq:risks}
+ r_g(a)=\int (g(y)-a)^2\ph(y-a)\,dy,\qquad
+ K_g(x,a)=\frac{(a-x)^2}{25}+r_g(a).
+\end{equation}
+The first operation refits the receiver to the signal. The second
+compares alternative actions while holding that estimator fixed.
+
+\begin{lemma}[Posterior improvement]\label{lem:bayes}
+For any finite-cost pair the signal is square integrable and \(g_s\) is a
+continuous receiver of at most linear growth. Replacing \(g\) by \(g_s\)
+reduces the cost by \(\int (g-g_s)^2p_s\,dy\).
+\end{lemma}
+\begin{proof}
+Use \(S^2\le 2(S-X)^2+2X^2\). The denominator in \eqref{eq:bayes} is
+positive everywhere. On compact sets of \(y\), both \(\ph(y-a)\) and
+\(a\ph(y-a)\) are bounded uniformly in \(a\), so dominated convergence
+gives continuity. For \(m=\E S^2\), Jensen's inequality gives
+\[
+ \ph(0)e^{-(y^2+m)}\le p_s(y)\le\ph(y-g_s(y)).
+\]
+For the upper bound put \(b=g_s(y)\). The exponential tangent inequality
+gives
+\[
+ \ph(y-a)\big[1+(y-b)(b-a)\big]\le\ph(y-b).
+\]
+Integrating over \(a=S\) cancels the linear term by \eqref{eq:bayes}.
+Consequently \((y-g_s(y))^2\le 2(y^2+m)\). Finally, expand the square in
+\eqref{eq:cost} about \(g_s(Y)\) and condition on \(Y\). The cross term
+vanishes, giving the stated improvement. Positivity of \(p_s\) gives
+uniqueness of the receiver up to Lebesgue-null sets.
+\end{proof}
+
+\begin{lemma}[Ordered responses]\label{lem:response}
+For a continuous \(g\) of at most linear growth, the pointwise minimum of
+\(K_g(x,\cdot)\) has a nondecreasing right-continuous selector. Both
+one-sided limits of the selector minimize \(K_g(x,\cdot)\) at each
+\(x\). All selectors agree outside a countable set.
+\end{lemma}
+\begin{proof}
+The risk is continuous by Gaussian domination on bounded action intervals.
+Movement makes the minimum coercive, locally uniformly in \(x\), so the
+minimizer set is nonempty and compact. If \(a_i\) minimizes at \(x_i\)
+with \(x_1<x_2\), adding the two comparisons with the actions interchanged
+gives \((x_2-x_1)(a_2-a_1)\ge0\). Choose the largest minimizing action.
+Its traces are minimizers by continuity. The right trace is at least the
+selected action and cannot be larger, proving right continuity. A distinct
+choice lies between the traces, so disagreement requires a discontinuity of
+a monotone function.
+\end{proof}
+
+\begin{lemma}[Compactness along improving sequences]\label{lem:compact}
+Let \(s_j\) be nondecreasing with \(J(s_j,g_{s_j})\) uniformly bounded.
+Along a subsequence the signals converge \(\mu\)-almost everywhere to a
+finite nondecreasing \(s\), and
+\[
+ J(s,g_s)\le\liminf_j J(s_j,g_{s_j})
+\]
+along that subsequence.
+\end{lemma}
+\begin{proof}
+Fix \(x\). A large positive value of \(s_j(x)\) forces a large movement
+on \((x,x+1)\), and a large negative value does so on \((x-1,x)\).
+Each interval has positive source mass. Thus \(s_j(x)\) is bounded
+uniformly in \(j\). Extract a subsequence converging on the rationals
+and take the pointwise lower limit along it. Monotonicity and a rational
+sandwich give convergence at every continuity point of the limit.
+For any \(y_j\to y\), the same uniform kernel bounds used in
+Lemma~\ref{lem:bayes} give \(g_{s_j}(y_j)\to g_s(y)\) by dominated
+convergence. In particular this holds for \(y_j=s_j(x)+z\) wherever
+\(s_j(x)\to s(x)\). Fatou's lemma applied to the nonnegative loss
+proves the inequality.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:attain}]
+The zero signal and zero receiver have cost \(1\). Given a minimizing
+sequence of finite cost, replace each receiver by its posterior, choose an
+ordered response by Lemma~\ref{lem:response}, then refit the posterior.
+None of the three operations increases cost. Apply Lemma~\ref{lem:compact}
+to obtain a pair attaining the infimum.
+\end{proof}
+
+\begin{proposition}[Equations at both traces]\label{prop:equations}
+Every minimizer agrees almost everywhere, in the two senses specified
+above, with a nondecreasing right-continuous signal \(s\) and its posterior
+\(g_s\). Let \(a_-=s(x-)\) and \(a_+=s(x+)\). At every \(x\), both
+actions minimize \(K_{g_s}(x,\cdot)\), and
+\begin{equation}\label{eq:stationary}
+ r'_{g_s}(a_\pm)=0.08(x-a_\pm),\qquad
+ K_{g_s}(x,a_-)=K_{g_s}(x,a_+).
+\end{equation}
+\end{proposition}
+\begin{proof}
+The receiver improvement must vanish. The nonnegative pointwise improvement
+from an ordered response also integrates to zero, so the original action
+minimizes almost everywhere. Lemma~\ref{lem:response} identifies it there
+with the selected response. Changing the signal on a source-null set
+preserves the posterior at every observation. Differentiate \eqref{eq:risks}
+in the action, using linear growth and Gaussian domination, and apply the
+first-order condition to each minimizer. Equality of the two costs follows
+from their minimality.
+\end{proof}
+
+We call \((s,g_s)\) \emph{stationary} if \(s\) is nondecreasing,
+right-continuous and square integrable and \eqref{eq:stationary} holds
+everywhere. We call it \emph{regular} if it also attains \(V\) and both
+traces minimize \(K_{g_s}(x,\cdot)\) for every \(x\). The distinction
+matters because the comparison in Section~\ref{sec:uniq} uses only
+stationarity and the geometric bounds. Stationarity already gives strict
+increase. If two inputs had the same right trace, the first equation in
+\eqref{eq:stationary} would assign two values to the derivative at the
+same action.
+
+\subsection{What can be proved without numerical tables}\label{sec:tails}
+
+Before using the finite certificates, we give a direct reason that the
+staircase must continue indefinitely. The following weaker conclusion
+uses only Gaussian tail estimates. It is independent of the proof of
+Theorem~\ref{th:jumps}.
+
+\begin{proposition}[Recurrence of large jumps]\label{th:tails}
+Every nondecreasing optimal signal has sequences of jump locations
+\(T\to+\infty\) and \(T\to-\infty\) along which
+\[
+ s(T+)-s(T-)>\max\{0.02755\,|T|,\ 0.02861\max(|s(T-)|,|s(T+)|)\}.
+\]
+\end{proposition}
+
+\begin{proof}
+Take a regular minimizer and work first on the right. Set
+\(\lambda=1/25\), \(g=g_s\), \(r=r_g\), and
+\[
+ c(x)=\min_u K_g(x,u),\qquad
+ q^2=\limsup_{x\to\infty}\frac{c(x)}{\lambda x^2},\qquad q\ge0.
+\]
+Comparison with action zero gives \(c(x)\le\lambda x^2+r(0)\), so
+\(q\le1\) and \(|s(x)|\le2|x|+O(1)\).
+The function \(c(x)-\lambda x^2\) is an infimum of affine functions, hence
+finite and concave. The slope at each differentiability point therefore gives
+\(c'(x)=2\lambda(x-s(x))\). In particular,
+\begin{equation}\label{eq:envelope}
+ \int_v^T s(x)\,dx=\frac{T^2-v^2}{2}+\frac{c(v)-c(T)}{2\lambda},
+ \qquad \E[c(X)\mid X>T]=c(T)+O(1).
+\end{equation}
+For the second relation integrate the bound \(|c'(x)|=O(x)\) for large
+\(x\). The ratio \(\Pr(X>\sqrt{T^2+t})/\Pr(X>T)\) is at most \(e^{-t/50}\)
+for \(t\ge0\), by changing variables from \(x\) to \(x^2\) in both tails.
+
+\smallskip\noindent\emph{A bound on the cost of keeping the tail.}
+Select \(T\to\infty\) with \(c(T)/(\lambda T^2)\to q^2\) and
+\(s(T)/T\le1-q^2+o(1)\). Indeed,
+\(U(t)=c(e^t)/(\lambda e^{2t})\) is locally absolutely continuous and
+\(U'=2(1-s(e^t)/e^t-U)\) almost everywhere. For each \(\epsilon>0\)
+there are arbitrarily late points above \(q^2-\epsilon\) where this
+identity holds and \(U'\ge-\epsilon\). Otherwise \(U\) would decrease
+at least at rate \(\epsilon\) on every late component above that level,
+so it could neither stay there nor cross back up. Take \(T=e^t\) along
+a diagonal sequence.
+
+Write \(A=(1-q^2)/2\). Uniformly for \(0\le u\le1\) we have
+\[
+ s(uT)/T\le A(1+u)+o(1).
+\]
+For \(u\) bounded away from \(0\) and \(1\), apply
+\((T-uT)s(uT)\le\int_{uT}^T s(x)\,dx\) and \eqref{eq:envelope}.
+The definition of the limsup bounds \(c(uT)\) from above. For sequences
+approaching \(0\) use linear growth, and near \(1\) use \(s(uT)\le s(T)\).
+These cases exhaust all subsequential limits of \(u\).
+
+On \(X\le T\) and \(X^2+25Z^2\le T^2\), the largest possible
+observation, divided by \(T\), is at most \(\rho_0+o(1)\), where
+\[
+ \rho_0=\max_{0\le u\le1}\left\{A(1+u)+\sqrt{1-u^2}/5\right\}
+      =A+\sqrt{A^2+1/25}.
+\]
+For \(X<0\) use \(s(X)\le s(0)\). Fix \(b_0>\gamma>\rho_0\).
+Replace the entire signal on \(X>T\) by \(b_0T\), and decode
+observations above \(\gamma T\) as \(b_0T\), keeping the old receiver
+elsewhere. A false positive on \(X\le T\) now requires
+\(X^2+25Z^2>(1+\eta)T^2\) for some fixed \(\eta>0\) and large \(T\),
+by continuity of the maximum on slightly enlarged ellipses.
+Since \(X^2/25+Z^2\) has the \(\chi^2_2\) law, even after multiplying
+by \(O(1+X^2+T^2)\) the resulting loss is
+\(o(T^2\Pr(X>T))\). On the replaced tail a decoding error requires
+\(Z\le-(b_0-\gamma)T\), so the conditional receiver loss is \(o(T^2)\)
+by linear growth. Also \(X/T\to1\) in conditional mean square on \(X>T\).
+
+Optimality and \eqref{eq:envelope} give \(q^2\le(b_0-1)^2\).
+Minimizing over \(b_0>\rho_0\) gives \(q\le(\rho_0-1)_+\). For \(q>0\),
+square \(1+q-A\le\sqrt{A^2+1/25}\). Including \(q=0\) yields
+\begin{equation}\label{eq:q}
+ q(1+q)^2\le 1/25,\qquad q<q_0=0.03719 .
+\end{equation}
+
+\smallskip\noindent\emph{Where the receiver must underestimate.}
+For all large \(x\) the action \(u=s(x)\) satisfies \(|u-x|\le q_0x\), so
+the signal has unbounded support on the right. Completing a square gives
+\[
+ r(u)\le\lambda\{q_0^2 x^2-(u-x)^2\}\le \beta^2u^2,\qquad
+ \beta=\frac{q_0}{5\sqrt{1-q_0^2}} .
+\]
+Continuity extends this estimate to every sufficiently large \(u\)
+in the support of \(S\). Differentiating the posterior gives
+\(g'(y)=\operatorname{Var}(S\mid Y=y)\ge0\). Hence for \(\epsilon>0\),
+\begin{equation}\label{eq:occupied}
+ \Pr(Z\le\epsilon u)\,[u-g((1+\epsilon)u)]_+^2\le r(u).
+\end{equation}
+
+To see that the receiver must underestimate along a sequence of high
+observations, put \(H=1+q_0\) and \(d=1/(1+25H^2)\). We have
+\(S\le C+H X_+\) for a constant \(C\). For \(t>0\),
+\[
+ p_s(y)\le\ph(0)e^{-ty+t^2/2}\E e^{tS}
+ \le 2\ph(0)\exp\!\left(-ty+tC+(1+25H^2)t^2/2\right).
+\]
+Taking \(t=dy\) gives \(\limsup_{y\to\infty} y^{-2}\log p_s(y)\le-d/2\).
+On the other hand \((\log p_s)'(y)=g(y)-y\), by \eqref{eq:bayes}.
+Integration therefore forces \(\liminf_{y\to\infty}g(y)/y\le1-d\).
+
+\smallskip\noindent\emph{Gaps in the support.}
+Let \(m(y)\) be the largest support point at most \(y\), and
+\(G=\limsup_{y\to\infty}(y-m(y))/y\). In \eqref{eq:occupied} take
+\(u=m(y/(1+\epsilon))\). Letting \(y\to\infty\), then
+\(\epsilon\downarrow0\), gives
+\[
+ (1-\beta)(1-G)\le\liminf_{y\to\infty}g(y)/y\le1-d,\qquad
+ G\ge\frac{d-\beta}{1-\beta}>0.028619 .
+\]
+For the strict inequality use \(d>0.0358499\) and \(\beta<0.0074432\), both
+verified by rational comparison (squaring the bound for \(\beta\)).
+
+Whenever \(y\) lies in a gap \((a,b)\), \((b-a)/b\ge(y-m(y))/y\)
+for large \(y\). Hence infinitely many gaps have \((b-a)/b>0.028619\).
+Each is skipped at a jump of the monotone signal because the source
+assigns positive mass to every open interval. The jump locations tend
+to infinity, with \(b/T\ge1-q_0\) eventually, and
+\(0.028619(1-q_0)>0.02755\). Reflection gives the left tail. Two
+monotone versions agreeing almost everywhere have identical one-sided
+limits, completing the proof.
+\end{proof}
+
+\section{Identifying the optimizer and certifying its cost}\label{sec:proof}
+
+\subsection{How the comparisons fit together}
+
+Moving one jump changes the posterior at every observation. The new
+posterior can in turn move every other jump. We use two comparisons to
+control this effect. To locate a minimizer we give the receiver extra
+information, which lowers its error and lets us treat adjacent bands
+separately. To distinguish two putative minimizers we keep the full
+posterior and estimate its response to the displacement of all the bands
+at once. Table~\ref{tab:stages} records the order of these arguments.
+
+\begin{table}[htbp]
+\centering
+\caption{Dependencies of the proof. Stages A through G identify the
+optimal policy. Stage H determines its cost to thirty decimal places
+and sharpens the jump locations.}\label{tab:stages}
+\small
+\begin{tabular}{@{}clp{.59\linewidth}@{}}
+\toprule
+Stage & Comparison & Consequence\\
+\midrule
+A & Central actions &
+A feasible cost \(B\) and one or two central jumps.\\[2pt]
+B & Exterior actions &
+Width and separation bounds for the next bands.\\[2pt]
+C & Adjacent bands &
+Six finite searches exclude the single jump and localize the surviving cuts.\\[2pt]
+D & Moving endpoints &
+Bounds through the fifth jump and a window for the sixth.\\[2pt]
+E & Scaled tails &
+One inductive step controls the entire tail and bounds the central shift.\\[2pt]
+F & Central response &
+Seventeen coordinates control the displacement of the central solution.\\[2pt]
+G & Tail response &
+The combined discrepancy contracts, proving uniqueness and symmetry.\\[2pt]
+H & Refitting the receiver &
+Two energy estimates bound the value and the first seven cuts.\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{From a common receiver to bounds on the first cuts (Stages~A--C)}\label{sec:cuts}
+
+An input where the signal jumps is a \emph{cut}, and a \emph{band} is an
+open interval between consecutive cuts, with each endpoint assigned the trace
+from inside the interval. Because the same observation \(Y\) can arise from
+actions in two distinct bands while the receiver outputs a single estimate,
+the two band risks cannot both be small. The following explicit comparison
+excludes an entire interval of candidate second-band actions and illustrates
+the analytic mechanism behind the Stage~B exterior exclusions.
+
+\begin{lemma}[Binary comparison for the second exterior band]\label{lem:binary}
+Let \(15/8\le d\le21/8\). For any Borel receiver \(g\) and any real \(a\),
+\[
+ 3.5\,r_g(a)+r_g(a+d)>0.81+0.42d-0.04d^2 .
+\]
+\end{lemma}
+\begin{proof}
+Translate the first action to zero. Write \(w=3.5\) and
+\(q(z)=\exp(dz-d^2/2)\). Minimizing the sum of two weighted squared
+errors pointwise in the output bounds the left side below by
+\[
+ C(d)=d^2w\,\E\frac{q(Z)}{w+q(Z)}
+ \ \ge\ d^2w\,\frac{(\E G(Z))^2}{\E[(1+w/q(Z))G(Z)^2]}
+\]
+for every measurable \(G\) with finite positive denominator, by
+Cauchy--Schwarz. Choose
+\[
+ G(z)=\exp\big(-0.39z^2+1.085dz-(47089/142400)d^2\big).
+\]
+Completing the Gaussian squares gives \(\E G(Z)=1/\sqrt{1.78}\) and
+\[
+ C(d)\ge\frac{280d^2}{89D(d)},\qquad
+ D(d)=3.5\exp\!\left(\frac{19321d^2}{182272}\right)
+          +\exp\!\left(\frac{47089d^2}{182272}\right).
+\]
+It suffices to prove \(P(d)D(d)<280/89\) for
+\(P(d)=0.81/d^2+0.42/d-0.04\). Each term \(P(d)e^{\alpha d^2}\)
+is convex on this interval. Indeed, multiplying its second derivative
+by \(d^4 e^{-\alpha d^2}\) and setting \(z=\alpha d^2\) gives
+\[
+ 0.81(4z^2-6z+6)+0.42d(3z^2-2.5z+2)+d(0.105-0.04d)(4z^2+2z)
+ \ \ge\ 0 .
+\]
+At \(15/8\) the two exponentials in \(D\) are below \(1.4516\) and \(2.4800\).
+At \(21/8\) they are below \(2.076\) and \(5.931\) (verified by summing the
+Taylor series through degree \(16\) and bounding the positive remainder by
+its first term divided by \(1-x/18\)). Substitution gives the strict
+inequality at both endpoints, hence on the entire interval.
+\end{proof}
+
+If \(r_g(a)\le0.18\) and \(r_g(a+d)\le0.18+d(2\ell-d)/25\) for some
+\(\ell<5.25\), then the weighted sum falls strictly below the right-hand side
+of Lemma~\ref{lem:binary}, excluding any second action with those allowances
+throughout \((15/8,21/8]\).
+
+\subsubsection{Central alternatives and exterior tests}
+
+Write \(s_+(x)=s(x)\) and \(s_-(x)=-s(-x)\) for the two outward orientations,
+with corresponding receivers \(g_\ell\). Both sides then satisfy identical
+formulas while retaining separate unknowns. Evaluating an explicit feasible
+thirteen-band trial policy provides the initial upper bound
+\begin{equation}\label{eq:trial}
+ J(s,g)<B=0.166922310095540647682633
+\end{equation}
+for every regular minimizer, used throughout Stages~A--E independently of the
+sharper upper endpoint \(U\) in \eqref{eq:endpoints}.
+
+Stage~A uses the same principle for the traces on either side of
+a candidate central jump. It combines upper bounds on their risks with
+the equality of conditional costs at the jump. Each regular signal then
+has either a single cut of absolute value below \(2.5\) in \([-5,5]\)
+or a pair of cuts \(-T_-\), \(T_+\), one on each side of zero. In the
+latter case \(0<T_\ell\le5\), \(5.4<T_-+T_+<7.5\), and the middle branch
+has slope in \((0,0.03915)\). In the single-cut case we set \(T_-=-T_+\).
+
+On each side, Stage~B tracks the signal outward from \(T_\ell\). Replacing a
+delayed tail by an alternative action saves movement, while refitting the
+receiver introduces a mixing cost against the prefix. At any fixed
+observation, combining two populations of likelihood weights \(p,q>0\) and
+conditional means \(a,b\) raises their unnormalized least squared error by
+\begin{equation}\label{eq:mix}
+ \frac{pq}{p+q}(a-b)^2,
+\end{equation}
+obtained by minimizing \(p(a-c)^2+q(b-c)^2\) over \(c\). Stage~B bounds
+these mixing charges, partitions the source by conditional ranks, excludes
+continuous crossings where a jump is required, and supplies both initial and
+sharpened fourth-exterior-band bounds for the subsequent search passes.
+
+\subsubsection{From continuous branches to a path of bands}
+
+Represent each population of actions by a finite measure \(A\) with
+finite second moment. Let \(D(A)\) be its least unnormalized squared
+estimation error in unit Gaussian noise. For populations \(A_1,\ldots,A_m\)
+with ordered supports, write
+\[
+ C(A,B)=D(A+B)-\tfrac12D(A)-\tfrac12D(B).
+\]
+The total error is at least
+\[
+ \tfrac12 D(A_1)+\sum_{i=1}^{m-1} C(A_i,A_{i+1})+\tfrac12 D(A_m).
+\]
+Indeed, at a fixed observation the mean of the first \(i\) populations
+is no larger than the mean of population \(i\) alone, and their total
+likelihood is at least its likelihood. Formula~\eqref{eq:mix} shows that
+merging population \(i+1\) with the prefix costs at least as much as
+merging it with population \(i\). Sum over \(i\) and integrate. This
+is the step that turns a single receiver shared by every band into a
+path problem with only adjacent interactions.
+
+On a band \((a,b)\) we use conditional rank
+\(t=(F(x)-F(a))/(F(b)-F(a))\), where \(F\) is the source distribution
+function. The \(1\,024\) bins have boundaries obtained by rounding
+\(3z^2-2z^3\), \(z=j/1\,024\), to the nearest multiple of \(2^{-21}\).
+Thus all bands have the same vector of conditional bin weights \(w_i\).
+Write \(X_i,S_i\) for the mean source and signal in a bin. Replacing
+each signal by its bin mean loses information about within-bin variation.
+The curvature estimate on the narrow action intervals retains at least
+\(0.97\) times the within-bin signal variance in the error bound. For
+deviations \(x,s\) from the bin means the remaining scalar step is
+\[
+ 0.04(s-x)^2+0.97s^2\ \ge\
+ (0.04-0.0016/1.01)x^2 .
+\]
+This term matters because the final comparisons distinguish paths whose
+costs differ by less than the total within-bin error.
+
+\subsubsection{What the trial calculations prove}
+
+Consider a shared cut. The two action ranges have width at most \(0.362\).
+The separation and mass bounds from Stage~B place the pair in one of
+five classes. In each class we need a lower bound uniform in the distance
+\(d\) between action means, with \(5\le d\le10\).
+
+A trial consists of a mass fraction \(r\in(0,1)\) and two proposed vectors
+of bin actions. Use weights \(rw_i\) and \((1-r)w_i\) to form the two
+populations. Let \(A,B\) denote their proposed actions and \(H,K\) their
+displacements. On the admissible segments the second variation estimate
+gives
+\begin{equation}\label{eq:trial-tangent}
+\begin{aligned}
+ C(A+H,B+K)\ \ge{}& C(A,B)+DC(A,B)[H,K]\\
+ &+\tfrac14\{r\operatorname{Var}_w H+
+                      (1-r)\operatorname{Var}_w K\}.
+\end{aligned}
+\end{equation}
+Here \(C\) acts on the populations with these fixed weights.
+The estimate follows by differentiating the three conditional-mean
+errors in \(C\) along the segment. The Gaussian bounds give a second
+derivative at least one half of the expression in braces. Integration
+against \(1-t\) on the unit segment gives the factor \(1/4\).
+
+For fixed coefficient vectors \(e,f\) subtract the corresponding
+weighted charges on each side, of the form
+\[
+ P_e(S)=\sum_i w_i\big\{\tfrac18(S_i-\bar S)^2+e_i(S_i-\bar S)\big\},
+ \qquad \bar S=\sum_i w_i S_i.
+\]
+To see what remains, write \(G_i=(rw_i)^{-1}\partial C/\partial A_i\)
+at the trial and use a circle for centering, \(G_i^\circ=G_i-\bar G\).
+Subtract \(r P_e(A+H)\) from the left population's contribution to the
+linear and quadratic terms of \eqref{eq:trial-tangent}. Completing a
+square in each \(H_i^\circ\) bounds the result below by
+\[
+ r\left\{\bar G\bar H-P_e(A)
+ -2\sum_i w_i\left(G_i^\circ-\tfrac14 A_i^\circ-e_i\right)^2\right\}.
+\]
+Do the same on the right. A common translation leaves \(C\) unchanged,
+so the two mean terms sum to \(r\bar G(\bar H-\bar K)\).
+Since \(\bar H-\bar K=\bar B-\bar A-d\), the result is an affine lower
+bound \(\ell(d)\). The cost and derivatives at the trial can now be
+reused across cuts with different prices. The actual bin actions need
+never coincide with the proposed ones.
+
+\subsubsection{A finite certificate at each shared cut}
+
+Suppose the left and right bands have masses \(a,b>0\). Write
+\(\lambda\) for a scalar price multiplying their mean separation.
+Its two mean terms cancel against those assigned to the individual
+bands. A list of admissible trial lines \(\ell_i\) with shares \(r_i\)
+supports a joint amount \(z\) if nonnegative weights \(\alpha_i\) satisfy
+\begin{equation}\label{eq:mixture}
+\begin{aligned}
+ \sum_i\alpha_i r_i&\le a,\qquad
+ \sum_i\alpha_i(1-r_i)\le b,\\
+ z&\le \sum_i\alpha_i\ell_i(d)+\lambda d
+                 -\tfrac14\big(a+b-\textstyle\sum_i\alpha_i\big).
+\end{aligned}
+\end{equation}
+To see why, fix the same receiver on the two sides. Its risk on a
+population, less half the separately optimized risk and the charge
+\(P_e\), is linear in the mass. The trial comparisons bound the risk
+of each weighted pair from below. Any unused unit of mass contributes
+at least \(-1/4\), by nonnegativity of the excess risk, the action width
+bound and \(|e_i|,|f_i|\le1/4\). This gives \eqref{eq:mixture} after
+summing and taking the best common receiver.
+
+It would be expensive to choose weights for every pair of adjacent
+bands. The following reduction allows each side to be treated separately.
+
+\begin{lemma}[Separate tests at a cut]\label{lem:polygon}
+For fixed \(d\), condition~\eqref{eq:mixture} is equivalent to
+\begin{equation}\label{eq:dual}
+ z\le ua+vb+\lambda d
+ \quad\text{whenever}\quad
+ u,v\ge-\tfrac14,\quad
+ ur_i+v(1-r_i)\ge \ell_i(d)\quad\text{for every }i .
+\end{equation}
+When the condition holds, two trials suffice at that \(d\).
+\end{lemma}
+\begin{proof}
+Multiplying the price inequalities by the trial weights gives one
+direction. For the other, plot \((r_i,\ell_i(d))\) together with
+\((0,-1/4)\) and \((1,-1/4)\). At share \(a/(a+b)\) the upper boundary
+of the convex hull lies on a segment between two of these points.
+A supporting line has endpoint heights \(v,u\) at \(0,1\), respectively.
+By \eqref{eq:dual} the segment height is at least
+\((z-\lambda d)/(a+b)\). Multiply the convex weights by \(a+b\).
+The two added points represent unused right or left mass.
+\end{proof}
+
+For each side make a finite list \(P\) of vertices \((m,c)\), where
+\(m\) is a mass and \(c\) is that side's contribution to the required
+joint amount. A band with data \((a,z_L)\) is covered on the left if
+\[
+ z_L-ua\le\max_{(m,c)\in P}(c-um)
+       \quad\text{for all }u\ge-1/4 .
+\]
+The analogous test on the right uses \(v,b,z_R\). If every pair of
+vertices passes \eqref{eq:dual} for the sum of its contributions, adding
+the two coverage inequalities gives the same result for \(z_L+z_R\).
+Different vertices may use different trials. In the numerical certificate
+we supply at most three weights per vertex pair, common to \(d=5\)
+and \(d=10\). Affinity gives \eqref{eq:mixture} at every intermediate
+distance. Lemma~\ref{lem:polygon} recovers two trials there, which may
+vary with \(d\).
+
+\subsubsection{Combining the local bounds}
+
+For a band of mass \(m\) let \(p\) be the sum of its signed prices on
+the mean, \(k_L,k_R\) its quadratic coefficients and \(e_i,f_i\) the
+linear coefficients on centered actions. Put
+\(x_i=X_i-\bar X\) and let \(R_X\) be the conditional mean of the
+within-bin source variances. Completing the squares in the mean and
+centered actions gives a bound on the band's movement and
+assigned charges. With the notation above it is
+\begin{equation}\label{eq:band-cost}
+\begin{aligned}
+ p\bar X-\frac{25p^2}{4m}
+ &+m\sum_i w_i\left(0.04 x_i^2-
+       \frac{(0.08x_i-e_i-f_i)^2}{4(0.04+k_L+k_R)}\right)\\
+ &+m(0.04-0.0016/1.01)R_X .
+\end{aligned}
+\end{equation}
+An interior side has \(k=1/8\). On a terminal side the half-risk left
+over at the end of the path gives \(k=0.494046\), with zero linear
+prices. We include the outer tail allowance and subtract the cost of
+moving each endpoint to the grid before rounding down.
+
+Think of a band as a vertex in a layered directed graph. An edge joins
+two consecutive bands at their common cut. In real cost units, let \(U_i\)
+be a local lower bound from \eqref{eq:band-cost}, and let \(F_i,B_i\)
+be lower bounds for the parts of the path before and after band \(i\).
+For each possible neighbor \(j\) we require
+\[
+ F_j\le F_i+U_i+z_{ij},\qquad B_i\le z_{ij}+U_j+B_j ,
+\]
+with \(F_i\le0\) at a left end and \(B_i\le0\) at a right end. The two
+required amounts are sums of terms from opposite sides of the cut,
+exactly the form in Lemma~\ref{lem:polygon}. Adding along a path shows
+that \(F_i+U_i+B_i\) bounds its cost from below for every band it visits.
+
+The six passes use source coordinates in multiples of \(1/8192\).
+The final scores have unit \(2^{-45}\), with an extra binary place in
+the local and directional bounds. For every grid band, the score must
+reach the minimum of its pass. Outside the retained range for that pass,
+it must also exceed
+\[
+ 5\,873\,056\,668\,346=\lceil 2^{45}\cdot0.166922310096\rceil .
+\]
+The endpoint interpolation estimates transfer these tests to the
+continuous cuts. In particular, every band of a regular minimizer
+in a tested layer gives a grid record with score at most \(2^{45}V\),
+and \eqref{eq:trial} excludes every record outside the retained range.
+Expanding the retained ticks by their mesh allowances gives the input
+intervals for the next pass.
+
+The certificate uses \(7\,062\) independent trials, reusing their
+reflections, for \(892\,162\) trial and price combinations. The
+separate tests cover \(12\,800\,212\) directed bands and require
+\(2\,631\,208\) pairs of polygon vertices. All these checks concern
+inequalities. The way a search chose the vertices and trial weights
+has no bearing on the proof.
+
+\begin{proposition}[Central cuts under Stages~A--C]\label{prop:two}
+Every minimizer of \eqref{eq:cost} has a monotone representative with
+exactly two jumps in \([-5,5]\), one on each side of zero, and
+\(0.166922306766\le V<B\).
+\end{proposition}
+\begin{proof}
+The coarse and fine one-cut passes force
+\[
+ J(s,g)\ \ge\ \frac{5\,873\,061\,198\,176}{2^{45}}
+ > 0.16692243884 > 0.16692231010 > B ,
+\]
+eliminating the one-cut alternative. Two passes for the two-cut case supply
+the sharper inputs for the late Stage~B comparison, and two final passes give
+\[
+ J(s,g)\ \ge\ \frac{5\,873\,056\,551\,183}{2^{45}}>0.166922306766 .
+\]
+One-sided traces are invariant across monotone representatives because every
+open source interval has positive Gaussian mass.
+\end{proof}
+
+\subsection{Locating the sixth cut and continuing to infinity (Stages~D--E)}\label{sec:cal}
+
+Denote the first six outward cuts by
+\(T_\ell,V_\ell,U_\ell,W_\ell,Y_\ell,H_\ell\). Stage~C leaves the central
+span in \([6.588134765625,6.5904541015625]\) while the midpoint
+\(\theta=(T_+-T_-)/2\) remains free, and retains the outer endpoint
+\(\min(Y_\ell,31.5)\).
+
+\subsubsection{Moving-endpoint calibration and scaled Gram bounds}
+
+To compare a band \((a,b)\) against a reference band at equal conditional
+ranks, let \(f_X\) and \(F\) be the source density and distribution function,
+\(m=F(b)-F(a)>0\), and \(Q(u)=F^{-1}(F(a)+mu)\) for \(0\le u\le1\). For a
+smooth rank profile \(h\) and antiderivative \(P'(x)=x f_X(x)\), integrating
+by parts using \(f_X(Q)Q'=m\) yields
+\begin{equation}\label{eq:parts}
+ m\int_0^1 h(u)Q(u)\,du
+ =h(1)P(b)-h(0)P(a)-\int_0^1 h'(u)P(Q(u))\,du .
+\end{equation}
+Subtracting \eqref{eq:parts} across two endpoint pairs preserves the sign of
+each boundary shift and retains cancellation between adjacent bands.
+
+The movement expansion produces a positive diagonal quadratic form
+\(\sum_i D_i z_i^2\) in the cut displacements, part of which is absorbed by
+refitting the posterior. Let \(A\) and \(B_0\) be the signed and absolute
+Gram matrices, and set \(M_{ij}=|A_{ij}|+|(B_0)_{ij}|\) (summing signed
+entries before taking absolute values). For any positive vector \(v\),
+symmetrizing \(2|z_i z_j|\le z_i^2v_j/v_i+z_j^2v_i/v_j\) gives
+\begin{equation}\label{eq:scaled}
+ \sum_{ij} M_{ij}|z_i z_j|
+ \le \sum_i\frac{z_i^2}{v_i}\sum_j M_{ij}v_j .
+\end{equation}
+Our calibration estimates verify \(\sum_j M_{ij}v_j<0.83\,D_i v_i\) for a
+common positive vector \(v\), so the two Gram forms together consume at most
+\(0.83\sum_i D_i z_i^2\).
+
+Stage~D applies this comparison with moving endpoint \(\min(Y_\ell,32.5)\),
+using concavity of the optimized squared loss in an added mass to interpolate
+between mass endpoints. Combining the terminal and two-sided phase estimates
+yields
+\[
+ |\theta|<0.004047,\qquad 24.14714<W_\ell<24.19053,\qquad
+ 31.7788<Y_\ell<32.221 .
+\]
+Together with the incident action and risk bounds, the next crossing locates
+a sixth cut \(39.125<H_\ell<42.3125\) with slope below \(0.041\) on
+\((Y_\ell,H_\ell)\).
+
+\subsubsection{Infinite tail induction from a compact domain}
+
+At a cut \(T>39\) write \(a=s_\ell(T-)\), \(b=s_\ell(T+)\) and
+\(\Sbar(t)=\mu((t,\infty))\). The induction carries a bound on the
+likelihood contributed by the earlier bands,
+\begin{equation}\label{eq:density}
+ \int_{x<T}\ph(b-1.8-s_\ell(x))\,d\mu(x)
+ \ \le\ \Sbar(T)\ph(1.8).
+\end{equation}
+Although the earlier bands are far more probable than the new band,
+\eqref{eq:density} bounds their combined likelihood near the new action
+relative to the mass of the tail. To the right of this observation the
+same comparison only improves, by the Gaussian likelihood ratio.
+
+Two variations control the next step. First replace the signal on a
+short interval \((T,R)\) by \(a\). The tie at \(T\) bounds the increase
+under the old receiver by
+\((R-T)^2 f_X(T)(s_\ell(R)-a)/25\). Refitting the receiver cannot save
+more than this increase. Dividing by \((R-T)^2\) and using Fatou's
+lemma as \(R\downarrow T\) bounds the gain without requiring a derivative
+of the signal at the cut.
+
+Second, consider replacing the entire tail by a single action \(u\).
+Normalize the action measure from \(x<T\) by \(\Sbar(T)\) and call it
+\(\nu\). The added estimation cost per unit of tail mass is
+\(D(\nu+\delta_u)-D(\nu)\). Formula~\eqref{eq:mix} expresses this
+difference as a single integral against the earlier population. Bounds
+on its first two derivatives restrict the minimizing action. A separate
+comparison of two independent draws from the conditional tail controls
+its spread through \(2\operatorname{Var}(S\mid X>T)=\E[(S_1-S_2)^2]\).
+
+For the induction we index from the sixth cut, writing
+\(t_0=H_\ell\). With \(T=t_n\), \(R=t_{n+1}\) we obtain
+\begin{align}
+ &s_\ell(T+)-s_\ell(T-)\ge6,\qquad
+  \max(0.005T,3.96)<R-T<0.12T+7.95,\label{eq:length}\\
+ &b\le\E[s_\ell(X)\mid X>T]\le b+0.055,\qquad
+   \operatorname{Var}(s_\ell(X)\mid X>T)<0.203^2 ,\notag
+\end{align}
+with derivative in \((0,1/13)\) on each open band. Parametrizing by
+\(q=1/T\) and \(t=(R-T)/T\) maps the entire unbounded tail to the compact
+domain
+\[
+ 0\le q\le1/39,\qquad
+ \max(0.005,3.96q)\le t\le\min(0.12+7.95q,1/3),
+\]
+where a 532-tile rectangle cover together with near- and wide-regime
+curvature bounds controls all scaled quantities uniformly down to \(q=0\).
+The lower bound in \eqref{eq:length} rules out finite accumulation of cuts.
+
+\subsubsection{Calibrated phase and sixth cut}
+
+The first comparison after truncating at \(39.125<H_\ell\) gives
+\[
+ 0.16692231009553765+1.06\times10^{-7}\theta^2\le J(s,g)<B ,
+\]
+so \(|\theta|<0.000168175\). We can keep a further strip of length \(5.2\)
+without crossing another jump. Indeed, at \(T=H_\ell\) the same induction
+gives \(h=b-T>2.922\) and \(r_{g_\ell}(b)<0.1h+0.04\).
+At the next cut \(R\), the outgoing action \(c\) satisfies \(c-b\ge6\).
+If \(R-T\le5.2\), comparing \(c\) with \(b\) at \(R\) would give
+\[
+ 2.5h+1>25r_{g_\ell}(b)\ge(c-R)^2-(b-R)^2
+ \ge 6(6+2h-10.4)>2.5h+1.
+\]
+Including the strip gives a common term \(I\) and two side terms
+\(b_-,b_+\), with
+\(I+b_-+b_+\le J(s,g)\). The less expensive side satisfies
+\(I+2b_\ell\le I+b_-+b_+<B\). This argument gives a phase bound before
+we know whether the two sides are symmetric. The resulting estimates are
+\begin{equation}\label{eq:cal}
+ |\theta|<0.000002326,\qquad
+ H_\ell\in[660477/16384,662428/16384]\subset(40.3123,40.4314),
+\end{equation}
+together with \(0.166922310095540647145<V<B\).
+
+\subsection{Coupled contraction and uniqueness (Stages~F--G)}\label{sec:uniq}
+
+\subsubsection{The stationary region and the distance between two tails}
+
+Let \(\mathcal R\) consist of the stationary pairs satisfying the explicit
+conditions in Appendix~\ref{app:region}. On each side these conditions
+compare the central branches to six polynomials, impose
+\eqref{eq:density} from the fifth cut onward, and control the later
+branches by the same inequalities at every index. The region makes no
+reference to \(V\) or to a minimizing property. In particular, finding
+two different stationary solutions there would invalidate the
+characterization in Theorem~\ref{th:main}.
+
+We continue to index outward from \(t_0=H_\ell\). Write
+\(A_n=s_\ell(t_n+)\), let \(A_{-1}\) denote the action after the fifth
+cut, and put \(d_n=A_n-A_{n-1}\). Among the conditions are
+\[
+ d_n\ge8.4,\quad 0.41d_n\le A_n-t_n\le0.55d_n,\quad
+ t_{n+1}-t_n\ge7.24 .
+\]
+The Lipschitz constant on each intervening branch is at most
+\(0.08/1.85<1/23\). The estimates in Stages~F and~G put a regular
+representative of every minimizer in \(\mathcal R\).
+
+Compare two members of \(\mathcal R\), indexed by \(j=1,2\). Fix an
+orientation for the moment. Write \(L_{jn}=t_{j,n+1}-t_{jn}\) and
+\(D_{jn}(y)=s_{j\ell}(t_{jn}+y)-A_{jn}\), taking the traces from
+within the band. For \(x>0\) set \(y=\min(x,L_{1n},L_{2n})\). Define
+\begin{equation}\label{eq:dist}
+ \delta=\sup_{\substack{\ell=\pm,\ n\ge0\\ x>0}}\frac{1}{24^n}
+ \max\left\{|A_{1n}-A_{2n}|,\ |t_{1n}-t_{2n}|,\
+ \frac{|D_{1n}(y)-D_{2n}(y)|}{0.04\min(y,8)}\right\}.
+\end{equation}
+The first two terms compare the heights and positions at the start of
+a branch. The third compares the rises, stopping at the shorter branch
+so that a change in jump position cannot be mistaken for a change of
+slope. Once the cuts agree, the comparison covers each full branch.
+The bounds \(40+n\le t_{jn}\le41\cdot24^n\),
+\(|A_{jn}|\le48\cdot24^n\), \(L_{jn}\le16\cdot24^n\), and
+\(|D_{jn}(y)|\le0.05y\) give \(0\le\delta\le96\).
+
+\subsubsection{Seventeen-coordinate central contraction}
+
+For each side define
+\(E_j(f)=\int_{x>H_{j\ell}} f(s_{j\ell}(x))\,d\mu(x)\). Suppose that
+\begin{equation}\label{eq:bl}
+ |E_1(f)-E_2(f)|\le b\,\Sbar(40.312)
+ \quad\text{whenever}\quad |f|\le1,\quad \operatorname{Lip}(f)\le1
+\end{equation}
+holds on both sides with \(b\ge0\). Testing \(f=1\) on the tail-mass interval
+\([40.312,40.432]\) gives \(e=\max_\ell |H_{1\ell}-H_{2\ell}|\le0.742 b\).
+
+Pull back the central branches to common intervals as in
+Appendix~\ref{app:region}. There are eleven profile components, one
+for the middle band and two for each of the next five bands. The split
+separates the last unit of a reference interval from its bulk. Take
+the larger discrepancy over the two orientations. Five moving inner
+cuts and the central shift complete the seventeen coordinates. We
+subtract the reference response to that shift before bounding the first
+sixteen differences. Denote their bounds and the shift bound by \(X\).
+
+Here is how we obtain bounds on a whole function with finitely many
+coordinates. Write the posterior as \(g=N/P\), where \(P\) is the
+observation density and \(N\) is the numerator in \eqref{eq:bayes}.
+For the reference pair write \(N_0,P_0,g_0\). The exact identity
+\[
+ P(g-g_0)=(N-N_0)-g_0(P-P_0)
+\]
+cancels the term proportional to the unknown variation of the receiver.
+On a moving interval we first integrate the endpoint contribution,
+retaining its sign on both adjoining bands. For the interior linear
+response, expand the translated Gaussian about the reference actions.
+The active terms on each side are eight moments for each of six bands
+and five signed endpoint contributions. Thus the common Gram integral
+has \(2(6\cdot8+5)=106\) rows. Its typical entry is
+\[
+ \int_{-56}^{56}\frac{\psi_i(y)\psi_j(y)}{P_0(y)}\,dy ,
+\]
+where a \(\psi_i\) is a Gaussian derivative term or the difference across
+an endpoint. We use a shared lattice of pitch \(1/800\), with \(44\,801\)
+nonnegative nodes including zero and reflection for the other half.
+The comparison includes both the quadrature error and the difference
+from the proposed matrix.
+
+Write \(A\) for the finite linear system on the moment and endpoint
+variables. To estimate a row \(r\) of the response we verify an identity
+\(w^\top A=r^\top\) and apply \(w\) to the residual. For the shift, the
+corresponding identity uses the difference of the two orientations.
+This keeps cancellations in the linear part before absolute values are
+taken. The remaining terms include the eighth-order Taylor remainder,
+the effect of endpoint motion on the integrands, and the variation of
+the denominator. We bound them on \(2\,456\) positive observation
+intervals with both orientations. Outside \([-56,56]\), Gaussian decay
+bounds the integrals directly.
+
+The first use of these estimates confines a single solution to a smaller
+region. The twelve successive inclusions require six distinct integral
+bounds. The box reached after the sixth lies inside the preceding one,
+so the remaining inclusions reuse the final estimate. The last comparison
+applies to \emph{differences} of two solutions, with every error
+proportional to the common scale of the difference. A fixed error, no
+matter how small, would leave open the possibility of two nearby roots.
+
+Specifically, for a positive vector \(v\), set
+\[
+ c=\max\left\{b,\ e/0.743,\ \max_i X_i/v_i\right\},\qquad
+ \rho_{\rm core}=0.88836069+1.77\times10^{-9}<0.889 .
+\]
+The verified difference estimate is \(X_i\le \rho_{\rm core} c v_i\) for each \(i\)
+when \(c>0\). If \(c>b\), then \(e\le0.742 b\) forces the maximum to be
+attained by a coordinate of \(X\), which is impossible. Thus \(X\le bv\).
+In particular the phase difference is at most \(1.2\times10^{-6}b\).
+
+If \(\delta=0\) then all exterior cuts, outgoing actions and branches
+coincide. Equation~\eqref{eq:bl} holds with \(b=0\), forcing \(X=0\).
+The matching endpoint and phase coordinates put the central branches
+on identical physical intervals. Their traces coincide, so right
+continuity identifies the signals everywhere. Their posteriors agree
+by \eqref{eq:bayes}.
+
+\subsubsection{Tail contraction and proof of Theorem~\ref{th:main}}
+
+Suppose \(\delta>0\). Passing to the limit over finite band sums in Stage~G
+establishes \eqref{eq:bl} with \(b=2.68\delta\), and testing the central
+perturbation in both directions with fixed receivers gives
+\(|J_1-J_2|\le0.01\delta\). Subtracting the two Euler equations and cost ties
+yields secant bounds at every tail index via adjacent-population estimates.
+
+At each index in \eqref{eq:dist}, orient the pair locally so
+\(A_{1n}\ge A_{2n}\), reversing signed cut and cost differences together if
+needed. Divide the three terms inside the maximum in \eqref{eq:dist} by
+\(24^n\delta\), retaining the sign for the cut difference \(w\), to obtain
+\(0\le u\le1\), \(|w|\le1\), and \(S\ge0\).
+
+\begin{lemma}[Uniform improvement of a tail row]\label{lem:row}
+At every tail index of two stationary solutions in \(\mathcal R\) with
+\(\delta>0\), the normalized discrepancies satisfy \(u<0.98\), \(|w|<0.90\),
+and \(S<0.99\).
+\end{lemma}
+\begin{proof}
+Let \(d\) be the smaller of the two spacings \(d_n\), and write \(x\)
+for \(d\) times the signed change of the posterior crossing, normalized
+by \(24^n\delta\). Put \(P(x)=0.75002+0.07|x|/8.4\). With \(a\) the
+preceding action discrepancy in the same normalization, the logarithmic
+secant estimate is
+\[
+ \big|c x-m\{\alpha(u-a)-\beta(u-w+f)\}\big|
+ \le6.1P(x)/8.4 ,
+\]
+where \(c\ge2.51\), \(0\le m\le1\), \(1.99\le\alpha\le2.47\),
+\(1.81\le\beta\le3.09\), \(|a|\le1/24\), and \(|f|\le0.07302/0.08\).
+Collecting the \(u\) coefficient before taking absolute values gives
+\[
+ 2.51|x|\le 1.10+2.47/24+3.09(1+0.07302/0.08)+6.1P(x)/8.4 ,
+\]
+forcing \(|x|\le3.06\). For clarity, the error in the cost tie and
+the coefficient in the shape estimate are bounded, respectively, by
+\begin{align*}
+ E(x)&=0.149+\frac{0.0017+0.004+0.44\cdot0.07302}{0.08\cdot8.4}\\
+ &\hspace{1.2em}+\frac{0.04417}{0.08}
+  \left(\frac{0.17|x|+0.19(25/24)}{8.4}
+         +\frac{4.4P(x)}{8.4^2}\right),\\
+ K(x)&=0.04417\left(1.27|x|+1.91(25/24)+10.32P(x)/8.4\right).
+\end{align*}
+Substitution gives \(E(x)\le0.280\) and \(K(x)\le0.302\).
+The resulting cost tie reads
+\[
+ |(1-e+\chi)w-(p+\chi)u|\le0.280,\qquad
+ \begin{gathered}
+ 0\le e\le0.054,\quad 0.41\le p\le0.55,\\
+ -0.004/8.4\le\chi\le0.44/8.4 .
+ \end{gathered}
+\]
+Both coefficients are positive, so
+\[
+ |w|\le\frac{p+\chi+0.280}{1-e+\chi}<0.90,\qquad
+ |u-w|\le\frac{1-e-p+0.280}{1-e+\chi}<0.94 .
+\]
+If \(u\ge0.98\), the bracketed term multiplying \(m\) is at most
+\(2.47(1+1/24)+3.09(0.90+0.07302/0.08-0.98)<5.25\), giving \(x\le2.35\) and
+\(x/d\le0.28\) since \(d\ge8.4\). The crossing bound yields
+\[
+ (1-\tau)u-tw\le x/d+0.0892+0.006|x|/8.4<0.38 ,
+\]
+whereas \(0\le t\le\min(0.60(1-\tau),0.684-1.315\tau)\) forces
+\((1-\tau)u-tw>0.38\) in both regimes \(\tau\le0.118\) and \(\tau>0.118\),
+proving \(u<0.98\). Finally, with \(h=0.08\cdot0.94+0.07302\),
+\[
+ b_1=0.0021+\frac{0.753}{23}+0.24h,\qquad
+ b_2=\frac{0.37402+h+0.21\cdot0.302}{8},
+\]
+the profile inequality gives
+\(1.85\cdot0.04 S\le\max(b_1,b_2)<1.85\cdot0.04\cdot0.99\), so \(S<0.99\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:main}]
+If \(\delta>0\), Lemma~\ref{lem:row} bounds every term inside the
+supremum in \eqref{eq:dist} by \(0.99\delta\). Taking the supremum gives
+\(\delta\le0.99\delta\), a contradiction. This argument does not require
+an index attaining the supremum. We have just shown that \(\delta=0\)
+forces equality of the stationary pairs.
+
+By Theorem~\ref{th:attain} a minimizer exists. Every minimizer has a
+regular representative in \(\mathcal R\). Hence the unique stationary
+pair there attains \(V\), and all minimizing Borel pairs agree almost
+everywhere. Conversely, almost-everywhere agreement preserves the cost.
+Reflection \((s,g)\mapsto(-s(-\,\cdot\,),-g(-\,\cdot\,))\) preserves
+both feasibility and cost. The reflected minimizer therefore agrees
+with the original almost everywhere. Averaging each component with its
+reflection gives the asserted everywhere-odd representative. Continuity
+makes the posterior itself odd everywhere. For the signal, the odd
+version \(\big(s_*(x)-s_*(-x)\big)/2\) agrees with the right-continuous
+version except at the jumps.
+\end{proof}
+
+\subsubsection{Size and spacing of every jump}
+
+We prove the structural part of Theorem~\ref{th:jumps} here and its
+location estimates in Stage~H. Work first on the positive axis. The
+first five cuts have size greater than \(5\), by the incident action
+bounds, and lie in \([0,32]\). The growth bound
+\(|s_*(x)|\le2|x|+6\) bounds both traces there by \(72\) in absolute
+value. This gives \eqref{eq:all-jump} for these cuts.
+
+Consider any later cut \(T\), with preceding cut \(S\), preceding
+outgoing action \(B\), and traces \(a,b\) at \(T\). Put \(d=b-B\).
+The geometric bounds give
+\[
+ T\le15d,\quad 0.76d\le T-S\le1.24d,\quad
+ d\le0.30S,\quad b-T\le0.55d .
+\]
+Thus \(0\le a-B\le(T-S)/23\), including the branch from the fifth to
+the sixth cut. It follows that
+\[
+ b-a\ge(1-1.24/23)d,\qquad 0\le a\le b\le15.55d ,
+\]
+which proves \eqref{eq:all-jump}. Also
+\((1-0.76/15)T\ge S\) and \(T\le(1+1.24\cdot0.30)S\), giving
+\eqref{eq:growth}.
+
+The bands are continuous in their interiors and exhaust the positive
+axis between the listed cuts. Reflection gives the negative cuts with
+the same jump sizes. Any nondecreasing version agreeing almost everywhere
+has these same traces, since the Gaussian gives positive mass to every
+open interval. A flat interval for such a version would also be flat for
+the strictly increasing right-continuous version, which is impossible.
+
+\subsubsection{Why the distant jumps have a geometric spacing}
+\label{sec:spacing}
+
+We now prove \eqref{eq:shape-limit}. Two balances determine the answer.
+The controller must be indifferent between the two actions at a switch.
+The receiver must distinguish a rare branch from its much more probable
+neighbor. The first balance fixes the action offsets. The second then
+fixes the spacing of the switches.
+
+Continue to write \(S=T_{n-1}\), \(T=T_n\), \(B=s_*(S+)\),
+\(a=s_*(T-)\), \(b=s_*(T+)\) and \(d=b-B\). Write \(W=T_{n+1}\),
+\(e=s_*(W+)-b\), \(g=g_*\), and set
+\[
+ h=b-T,\qquad c=\frac d2-\frac1d\log\left(\frac{\Sbar(S)}{\Sbar(T)}-1\right).
+\]
+If the masses on \((S,T)\) and \((T,\infty)\) were placed at \(B,b\),
+their likelihoods would coincide at \(b-c\). The tail bounds in
+Appendix~\ref{app:region} give \(2.6\le c\le0.38d\),
+\(0.41d\le h\le0.55d\) and \(r_g(b)=O(d)\). All estimates below
+are uniform for sufficiently large \(n\).
+
+\paragraph{What the receiver sees.}
+We first claim that
+\begin{equation}\label{eq:plateau}
+ g(y)=b+O(1)\qquad (b-c+2\le y\le b+0.54e).
+\end{equation}
+Monotonicity reduces the claim to a lower bound at the left endpoint and
+an upper bound at the right. At either endpoint \(y=b+w\), the interval
+\((T,T+1/T)\) alone contributes at least a constant times
+\(\Sbar(T)\ph(w)\) to the observation density. Indeed its mass is a
+fixed fraction or more of the tail by the Gaussian tail bound, and
+\(s_*(x)-b=O(1/T)\) there, while \(|w|=O(T)\).
+
+At the left endpoint put \(z=c-2\). To bound \(b-g(b-z)\) from above
+we need only the part of the posterior numerator with \(x<T\).
+Its contribution is at most a constant times \(d\,\Sbar(S)\ph(d-z)\).
+For \(S<x<T\), write \(x=S+u\). Here \(0\le s_*(x)-B\le u/23\).
+The likelihood increases over \(\ph(d-z)\) by a factor at most
+\(\exp(du/23)\), whereas the source density falls by at least the
+factor \(\exp(Su/25)\). Since \(d\le0.30S\), integration gives the
+claimed bound. For \(x<S\), use \eqref{eq:density} at \(S\). With
+\(v=B-s_*(x)\ge0\), the identity
+\[
+ \frac{\ph(d-z+v)}{\ph(d-z)}
+ =\frac{\ph(v-1.8)}{\ph(1.8)}\,e^{-(d-z+1.8)v}
+\]
+absorbs the extra factor \(d+v\) at a cost of at most \(d\).
+Dividing by the density lower bound gives \(O(d e^{-2d})\), by
+the definition of \(c\).
+
+At the right endpoint only \(x>T\) can raise the mean above \(b\).
+On \((T,W)\) the same integral estimate applies with
+\(0\le s_*(T+u)-b\le u/23\) and \(0.54e\le0.162T\).
+Beyond \(W\), the function \(v\mapsto v\ph(v-0.54e)\) decreases
+for \(v\ge e\). The contribution after division is therefore at most
+a constant times
+\[
+ e\exp(0.04e^2)\,\frac{\Sbar(W)}{\Sbar(T)}
+ \le e\exp(-0.08e^2),
+\]
+where we used the crossing bound \(c_{\rm next}\le0.38e\) at \(W\).
+This proves \eqref{eq:plateau}.
+
+\paragraph{Indifference at the switch.}
+Consider the preceding band, whose corresponding estimate holds through
+\(B+0.54d\). Near that band the best compromise between moving from
+\(T\) and being estimated as \(B\) is \(B+v\), where
+\(v=(T-B)/26=(d-h)/26\). This action lies between \(B+0.01d\)
+and \(B+0.03d\). Consequently
+\[
+ r_g(B+v)\le v^2+O(d),\qquad r_g(a)\ge(a-B)^2-O(d).
+\]
+For the first bound apply \eqref{eq:plateau} on \(|Z|\le0.01d\)
+and use linear growth of \(g\) and the Gaussian tail elsewhere.
+For the second, \(0\le a-B\le1.24d/23\), so the upper bound
+\(g(a+Z)\le B+O(1)\) on the same event suffices.
+Since \(a,b\) tie and both do at least as well as \(B+v\), completing
+the square gives
+\[
+ \frac{(d-h)^2}{26}+
+ \frac{26}{25}\left(a-B-\frac{d-h}{26}\right)^2-O(d)
+ \le \frac{h^2}{25}+r_g(b)
+ \le \frac{(d-h)^2}{26}+O(d).
+\]
+As \(0\le r_g(b)=O(d)\), the positive root of
+\(26\alpha^2=25(1-\alpha)^2\) gives
+\begin{equation}\label{eq:offset-limit}
+ h=\alpha d+O(1),\qquad
+ a-B=(1-\alpha)d/26+O(\sqrt d).
+\end{equation}
+
+The crossing cannot stay a positive fraction of the gap to the left of
+\(b\). More precisely, take \(\delta=0.01(0.99)^n\).
+If \(c>2+2\delta d\), the interval of radius \(\delta d\) about
+\(b-\delta d\) lies in \eqref{eq:plateau}. It follows that
+\(r_g(b-\delta d)\le\delta^2 d^2+O(d/\delta^2)\).
+Indeed outside \(|Z|\le\delta d\) the linear growth bound and
+\(d\le |Z|/\delta\) give \(|g-b|=O((1+|Z|)/\delta)\) at this
+observation. Inside, \(|g-b|=O(1)\). Comparing \(b\) with
+\(b-\delta d\) would then give
+\[
+ (2h/d-26\delta)\delta d^2\le O(d/\delta^2).
+\]
+This is impossible for large \(n\), since \(\delta^3d\to\infty\)
+by \eqref{eq:growth}. Thus \(c/d=O(0.99^n)\).
+
+\paragraph{A stable recurrence.}
+Write \(x_n=d/T\) and \(u_n=S/T\). The Gaussian tail formula gives
+\(\log(\Sbar(S)/\Sbar(T)-1)=(T^2-S^2)/50+O(1)\), since
+\(S/T\) is bounded away from both zero and one. The crossing and
+offset estimates now give
+\[
+ 1-25x_n^2=u_n^2+O(0.99^n),\qquad
+ u_n(1+\alpha x_{n-1})=1-(1-\alpha)x_n+O(0.99^n).
+\]
+The second identity expresses \(B\) in terms of the two successive
+switches. Eliminating \(u_n\) gives \(F(x_n,x_{n-1})=O(0.99^n)\), where
+\[
+ F(x,y)=(1-25x^2)(1+\alpha y)^2-\big(1-(1-\alpha)x\big)^2 .
+\]
+The diagonal changes sign between \(0.0743902634943\) and
+\(0.0743902634945\). Let \(m\) be a zero in this interval.
+For \(1/15\le x,y\le1/4\) the mean value theorem gives
+\[
+ 2|x-m|\le |y-m|+|F(x,y)|.
+\]
+Indeed \(-\partial_xF(x,y)\ge2.3\) and
+\(|\partial_y F(m,y)|\le1.15\). Thus \(x_n=m+O(0.99^n)\)
+by iteration. In particular
+\[
+ \frac{T_n}{T_{n-1}}=\rho+O(0.99^n),\qquad
+ \rho=\frac{1+\alpha m}{1-(1-\alpha)m}.
+\]
+The errors are summable, so \(\log(T_n/\rho^n)\) converges to a
+finite real number. This gives \(T_n\sim C\rho^n\) with \(C>0\).
+Finally, \eqref{eq:offset-limit} gives \(\theta_\infty=(25+\alpha)m/26\).
+Eliminating \(m\) with \(F(m,m)=0\) gives the cubic and substituting
+the two rational endpoints gives the stated intervals.
+
+\subsection{The value and the first seven jumps (Stage~H)}\label{sec:bound}
+
+The argument so far identifies the optimizer without computing its cost
+accurately. We now compare that optimizer with two explicit signals. Their
+positive cuts lie close to the unknown cuts. If the receiver were fixed,
+the cost difference could be estimated separately on each band. Refitting
+the receiver couples all the bands, but the exact reduction in loss is
+a sum of squares.
+
+\subsubsection{An energy estimate}
+
+Restrict the source to \((-R_0,R_0)\), retaining its original mass.
+At observation sites \(y_j=jh\), \(1\le j\le m\), fix the conditional
+mean \(g_j\) of the reference signal under this restriction. Use \(-g_j\)
+at \(-y_j\) and zero at the origin. For the competing signal, write
+\(p(y)\) for the observation density of the restricted measure and
+\(n(y)\) for its first signal moment density. By Lemma~\ref{lem:bayes}
+the saving on the positive sites from refitting the receiver is
+\[
+ \sum_{j=1}^m D_j^2,\qquad
+ D_j=\sqrt{h/p(y_j)}\big(n(y_j)-g_jp(y_j)\big).
+\]
+Odd symmetry doubles this expression. We use a bound on the entire
+vector \(D\) so that the same movement of a cut is charged only once.
+
+\begin{lemma}[Receiver gain]\label{lem:energy}
+Let \(Z_{ji}\ge0\), \(w_i>0\), \(\gamma_i<1\), and suppose
+\[
+ |D_j|\le\sum_i Z_{ji}x_i,\qquad
+ \sum_k (Z^\top Z)_{ik}w_k\le\gamma_i w_i,\qquad
+ \sum_i(x_i^2-2r_i x_i)-\sum_j D_j^2\le E/2 .
+\]
+With \(\lambda_i=1-\gamma_i\) and \(A=\sum_i r_i^2/\lambda_i\),
+we have \(E\ge-2A\) and
+\begin{equation}\label{eq:coordinate}
+ x_i\le r_i/\lambda_i+\sqrt{(E/2+A)/\lambda_i}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Square the observation bounds and apply \eqref{eq:scaled} to \(Z^\top Z\).
+This gives \(\sum_j D_j^2\le\sum_i\gamma_i x_i^2\). Completing the square
+yields \(\sum_i\lambda_i(x_i-r_i/\lambda_i)^2\le E/2+A\).
+\end{proof}
+
+There are two kinds of coordinates on the positive half of the source.
+On each band we take the square root of an integrated penalty for changing
+the action. At each cut we use a weighted absolute change in source mass.
+The first bounds come from the curvature of the price at a fixed receiver,
+the second from integrating the price difference of neighboring actions
+over the interval swept out by a cut. The linear terms \(r_i\) allow for
+the residual first variation of the reference. To control the gain, we
+bound the change in \(n(y_j)-g_jp(y_j)\) on the same pieces and use lower
+bounds on \(p(y_j)\). This gives the columns of \(Z\). The finite checks
+bound its Gram matrix entry by entry before testing the weighted row sums.
+
+We first use thirteen bands with \(R_0=47.55\), \(h=1/384\) and \(mh=60\).
+The resulting bounds on the sixth cut and its outgoing action constrain
+the next crossing. Writing \(B_i=s_*(T_i+)\) in the indexing of
+Theorem~\ref{th:jumps}, the seventh-cut tests give
+\begin{equation}\label{eq:seventh}
+ 49.353<T_6<49.534,\quad 53.867<B_6<54.144,\quad
+ 9.292<B_6-B_5<9.536 .
+\end{equation}
+The next cut satisfies \(T_7>57.55\). This is what permits the use of
+fifteen bands in the second comparison.
+
+\subsubsection{The cost beyond the retained bands}
+
+Dropping the receiver loss outside the retained source is legitimate
+for a lower bound. Dropping the movement there would lose the last
+decimal place of our result. For \(x>57.55\) we claim that
+\begin{equation}\label{eq:travel}
+ (x-s_*(x))^2\ge
+ 9.24+6.3(x-57.55)-13.2(x-58.4)_+ .
+\end{equation}
+Indeed, for \(x<T_7\) the branch estimate and \eqref{eq:seventh} give
+\[
+ s_*(x)\le 54.144+(0.08/1.85)(x-49.353).
+\]
+Use the tangent to \(z^2\) at \(z=3.3\) with \(z=x-s_*(x)\). This gives
+at least \(9.24+6.3(x-57.55)\). For \(x\ge T_7\), monotonicity and the
+outgoing action gap give \(s_*(x)\ge53.867+8.4\). Use the tangent at
+\(3.45\) with \(z=s_*(x)-x\). This gives at least
+\(14.595-6.9(x-58.4)\). The two lines meet at \(58.4\), and their
+minimum is the right side of \eqref{eq:travel}.
+
+Put \(M(t)=\E[(X-t)_+]=25f_X(t)-t\Sbar(t)\). On integrating over both
+tails, the movement cost from \(|x|>57.55\) is at least
+\begin{equation}\label{eq:omitted}
+ \frac{2}{25}\big(9.24\,\Sbar(57.55)+6.3M(57.55)-13.2M(58.4)\big)
+ \ \ge\ \Delta:=5.24\times10^{-31}.
+\end{equation}
+For the last step use
+\[
+ \frac{25}{t+25/t}\le\frac{\Sbar(t)}{f_X(t)}
+ \le\frac{25}{t}-\frac{625}{t^3}+\frac{46875}{t^5}\qquad(t>0),
+\]
+obtained by integration by parts, with
+\(f_X(57.55)\ge1.3622\times10^{-30}\) and
+\(f_X(58.4)\le1.8976\times10^{-31}\).
+
+\subsubsection{Fifteen bands and a feasible continuation}
+
+Use \(R_0=57.55\), \(h=1/608\) and \(mh=72\). The positive cuts of the
+reference are the centers in Table~\ref{tab:cuts}. On each band with
+midpoint \(m_i\) and half-length \(h_i\) its signal is
+\[
+ s_0(x)=\sum_{j=0}^{25}a_{ij}\,\mathcal T_j((x-m_i)/h_i),
+ \qquad\mathcal T_j(\cos u)=\cos(ju).
+\]
+The central band straddles zero. Each coefficient and each band
+edge is an exact multiple of \(10^{-28}\). The file
+\code{AnchorFrozenModel.lean} records the integers \(10^{28}a_{ij}\)
+as \code{Frozen.coefficients}.
+Extend the outer traces constantly beyond the two endpoints. The values
+at the cuts are immaterial.
+
+Let \(B\) denote the movement on the retained source plus the grid loss
+at its own posterior receiver. The certified calculation gives
+\[
+ |B-R|\le 2\times10^{-52},\qquad
+ R=0.166922310095540647682618268095167548812540224030075 .
+\]
+For the upper bound, keep that receiver on the grid when adding the
+tails. At a constant action the receiver loss per unit mass is constant,
+and the movement integrates using just the first two Gaussian moments
+on the tail. The combined extra charge is at most
+\(7.88377440218226\times10^{-31}+3.29\times10^{-46}\). Refitting the
+grid receiver to the full signal can only reduce the cost.
+
+For either comparison we must also pass between the best grid loss and
+the continuous receiver loss. For a finite signal measure the latter
+is the integral of the second moment density minus \(n^2/p\).
+Poisson summation bounds the discretization error by shifting the
+contour above and below the real axis. For signals supported in
+\([-55,55]\), the rotated Gaussian factors have positive real part up
+to height \(0.027\), since \(55\cdot0.027<\pi/2\). This keeps the
+denominator away from zero relative to the real-axis density. The
+discretization and omitted observation tails together cost at most
+\(\epsilon=10^{-37}\) for the second grid.
+
+\begin{proof}[Proof of Theorem~\ref{th:val}]
+Apply Lemma~\ref{lem:energy} to the restricted minimizer. Equation
+\eqref{eq:omitted} lets us take \(E=V-\Delta-(R-2\times10^{-52})+\epsilon\).
+The verified row bounds give \(2A<1.80\times10^{-52}\). For the upper
+bound use the constant continuation with its full conditional mean.
+Consequently
+\[
+\begin{aligned}
+ L&<R-2\times10^{-52}+\Delta-\epsilon-1.80\times10^{-52}<V,\\
+ V&\le R+2\times10^{-52}+7.88377440218226\times10^{-31}
+                +3.29\times10^{-46}+\epsilon<U .
+\end{aligned}
+\]
+The outer comparisons are rational. The endpoints lie strictly inside
+the same rounding interval of width \(10^{-30}\).
+\end{proof}
+
+\begin{proof}[Completion of the proof of Theorem~\ref{th:jumps}]
+The same comparison has \(E\le2.6439\times10^{-31}\). To locate the
+cuts we choose a different vector of positive weights for the same
+Gram matrix. This leaves \(\lambda_i=10^{-4}\) for each of the eight
+profile coordinates and gives, in order, the following margins for
+the seven cut coordinates
+\[
+ (0.23,\ 0.15,\ 0.40,\ 0.68,\ 0.635,\ 0.45,\ 0.15).
+\]
+Now \(|r_i|\le10^{-27}\) and \(A\le1.5\times10^{-49}\). The coordinate
+for cut \(k\) is \(q_k|F(T_k)-F(c_k)|\) with
+\[
+ q=(1.98637,\ 4.87513,\ 31.9035,\ 657.982,\ 54505,\ 24605000,\ 81000000000).
+\]
+To convert this back to source locations use
+\[
+ |F(T_k)-F(c_k)|\ge f_X(\max\{T_k,c_k\})\,|T_k-c_k| .
+\]
+The previous windows bound the seven maxima by
+\[
+ (3.29463,\ 9.96362,\ 16.87232,\ 24.16885,\ 31.97214,\ 40.37449,\ 49.534).
+\]
+Inserting these bounds in \eqref{eq:coordinate} gives the strict errors
+in Table~\ref{tab:cuts}. Together with the size and spacing estimates
+in Section~\ref{sec:uniq} and the exclusion \(T_7>57.55\), this proves
+the theorem.
+\end{proof}
+
+\section{How to check the proof}\label{sec:verification}
+
+The proofs of Theorems~\ref{th:main}--\ref{th:jumps} are formalized
+end to end in Lean~4.24.0 with Mathlib. The formal statement starts
+with the Gaussian laws in \eqref{eq:cost} and quantifies over every
+pair of Borel policies on the real line. Lean proves attainment and
+the analytic reduction, discharges all 584 component hypotheses of
+that reduction and checks that the witnesses satisfy them simultaneously.
+The resulting theorem \code{global_optimality} in \code{Discharge.lean}
+has conclusion \code{GlobalSolution} \(\land\) \code{Enclosure} and
+no hypotheses.
+
+In the same file, \code{stationary_characterization} identifies every
+minimizer, \code{optimal_value} and \code{optimal_decimals} give the
+interval and rounding in Theorem~\ref{th:val}, and \code{optimal_jumps}
+gives Theorem~\ref{th:jumps}, including the spacing law
+\eqref{eq:shape-limit}. The independent argument for
+Proposition~\ref{th:tails} illustrates why the jumps persist. The
+formal proof of the stronger Theorem~\ref{th:jumps} does not use it.
+
+The distinction between proposing a number and proving an inequality
+is important at this precision. For example, a search can supply the
+vertices and mixtures in the proof of the central bound. The checker
+verifies the resource inequalities and the claimed prices using integer
+arithmetic. A proof about the checker then gives the needed inequality
+for arbitrary real masses between the vertices. Similarly, a proposed
+bound on a Gaussian integral needs both a finite sum and a proof of the
+error bound for the continuum it represents. The searches that suggested
+these data play no part in the logical implication.
+
+The repository at
+\url{https://github.com/Aram-Valafar/witsenhausen-counterexample}
+contains the Lean sources and certificate data for revision \snap.
+To check the proof, start at the repository root with a fresh Linux
+or WSL build directory. Keep the input files alongside the Lean sources.
+The independent finite checks can be distributed across machines.
+\begingroup\small
+\begin{verbatim}
+bash research/extension/build/setup-wsl.sh
+cd ~/wits-build
+lake exe cache get
+LEAN_NUM_THREADS=1 lake build +Discharge:olean
+lake env lean -DwarningAsError=true discharge/Check.lean
+python3 discharge/leaves.py
+\end{verbatim}
+\endgroup
+The audit matches the proofs to the individual hypotheses and checks
+axiom dependencies across the entire development. The only axioms are
+\code{propext}, \code{Classical.choice} and \code{Quot.sound}.
+The numerical proofs use kernel reduction. They require no assumption
+about floating-point rounding or the correctness of the search programs.
+
+\section{Conclusion}\label{sec:conclusion}
+
+In this paper, we characterize the globally optimal policy for
+Witsenhausen's counterexample at \(k=1/5\) and source variance \(25\).
+The characterization separates two questions. The cost bounds force
+every minimizer into a common region. The stationary equations admit
+only one solution there, even when the two sides of the signal are
+allowed to differ. This is why symmetry follows from the proof.
+
+The jump sequence also explains a limitation of finite-band calculations.
+A policy with a constant continuation can determine the value to many
+decimal places while missing infinitely many branches of the optimizer.
+Far out in the tail, the distance between jumps grows in proportion
+to the input. The limiting ratio comes from balancing receiver error
+against control effort at a switch, then matching that balance to the
+Gaussian masses of the two neighboring bands. Extending the uniqueness
+argument to other parameters requires new bounds on the central jump
+patterns and on the response of the tails.
+
+\clearpage
+\appendix
+\section{An explicit region for the stationary equations}\label{app:region}
+
+This appendix specifies \(\mathcal R\) using only functions of one real
+variable and two sequences of cuts. It gives a way of defining the
+optimizer without minimizing over policies. All decimals in these
+conditions are exact.
+
+\paragraph{Stationarity.}
+Take a nondecreasing right-continuous signal \(s\) with
+\(|s(x)|\le2|x|+6\). Take its posterior \(g=g_s\), continuous and
+of at most linear growth, and impose \eqref{eq:stationary} at every
+\(x\). In particular, away from a jump the equation reads
+\(r'_g(s(x))=0.08(x-s(x))\). At a jump both limiting actions solve
+that equation and their conditional costs agree. We do not impose
+pointwise minimality.
+
+\paragraph{Orientations.}
+For each \(\ell\in\{+1,-1\}\) let \(s_\ell(x)=\ell s(\ell x)\) and
+\(g_\ell(y)=\ell g(\ell y)\). Require a strictly increasing sequence
+\(u_{\ell,0},u_{\ell,1},\ldots\) of positive cuts on each side.
+Put \(u_{\ell,-1}=-u_{-\ell,0}\) and
+\(\theta=(u_{+,0}-u_{-,0})/2\). In what follows fix a side and
+write \(u_i=u_{\ell,i}\). All branch conditions on a closed interval
+use its inward traces, the right limit at the left endpoint and the
+left limit at the right endpoint.
+
+\paragraph{Central reference.}
+For the first six cuts use the reference endpoints
+\[
+\begin{aligned}
+ (\beta_0,\beta_1,\beta_2)&=(3.294624623518283,\ 9.963610305449927,\ 16.872317120805644),\\
+ (\beta_3,\beta_4,\beta_5)&=(24.168841239096252,\ 31.972097192235628,\ 40.375).
+\end{aligned}
+\]
+Set \(\beta_{-1}=-\beta_0\). For \(0\le i\le5\) define
+\[
+ P_i(z)=10^{-15}\sum_{j=0}^{11}C_{ji}
+ \mathcal T_j\left(\frac{2(z-\beta_{i-1})}{\beta_i-\beta_{i-1}}-1\right).
+\]
+Here \(\mathcal T_j\) denotes the first-kind Chebyshev polynomial.
+Table~\ref{tab:reference} gives the coefficients. These polynomials
+specify the neighborhood for the uniqueness proof. The more accurate
+comparison used for the value has its own centers in Table~\ref{tab:cuts}.
+
+\begin{table}[ht]
+\centering
+\caption{Integers \(C_{ji}\) for the six reference polynomials.
+The common multiplier is \(10^{-15}\).}\label{tab:reference}
+\begingroup
+\fontsize{8}{10}\selectfont
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+\(j\)&\(i=0\)&\(1\)&\(2\)&\(3\)&\(4\)&\(5\)\\
+\midrule
+0 & 0 & 6568198954059681 & 13312425405511134
+    & 20387387102099504 & 27919069043051018 & 36005799848095650\\
+1 & 116979305863608 & 117000741059931 & 117704303640191
+    & 120046705271162 & 124234706855210 & 129918872612907\\
+2 & 0 & 398239187781 & 747246062679 & 1068019647852 & 1416183451707 & 1831813569554\\
+3 & -20788517351 & -18393734918 & -14266673334 & -12387273599 & -13024160434 & -14582479892\\
+4 & 0 & -442090264 & -705233826 & -948175469 & -1373116337 & -2086909633\\
+5 & 27385453 & 21630411 & 13588698 & 9949096 & 6334775 & -2719159\\
+6 & 0 & 483959 & 744292 & 1229888 & 2247450 & 4099480\\
+7 & -19668 & -13403 & -7949 & -1042 & 23629 & 89812\\
+8 & 0 & -472 & -952 & -2049 & -4131 & -8121\\
+9 & 21 & 18 & 13 & -20 & -122 & -417\\
+10 & 0 & 0 & 2 & 4 & 7 & 12\\
+11 & 0 & 0 & 0 & 0 & 0 & 2\\
+\bottomrule
+\end{tabular}
+\endgroup
+\end{table}
+
+For \(x\in[u_{i-1},u_i]\) let \(a=\beta_{i-1}\), \(b=\beta_i\),
+\(u=u_{i-1}\), \(v=u_i\), \(w=u+(b-a-1)\), and set
+\[
+ z_i(x)=
+ \begin{cases}
+ a+(x-u)(b-a)/(v-u),&i=0,\\
+ a+x-u,&i>0,\ x\le w,\\
+ b-(v-x)/(v-w),&i>0,\ x>w.
+ \end{cases}
+\]
+Thus the central band is rescaled as a whole. The other maps translate
+the branch up to the last unit of reference length and stretch only
+the remainder.
+
+\paragraph{Central bounds.}
+Require \(u_i-u_{i-1}\ge6\) for \(0\le i\le5\), and
+\[
+ |u_i-\beta_i|\le
+ \begin{cases}
+ 10^{-7},&0\le i\le3,\\
+ 4\times10^{-5},&i=4,\\
+ 0.0627,&i=5 .
+ \end{cases}
+\]
+With \(z=z_i(x)\), the inward branch must satisfy
+\[
+ |s_\ell(x)-\ell\theta-P_i(z)|\le
+ \begin{cases}
+ 10^{-7},&0\le i\le3,\\
+ 2\times10^{-6},&i=4,\\
+ 0.00012,&i=5,\ z\le\beta_5-1,\\
+ 0.00340,&i=5,\ z>\beta_5-1 .
+ \end{cases}
+\]
+The branch Lipschitz constant in the physical input \(x\) is at most
+\(0.05\) for \(i\le4\) and \(0.041\) for \(i=5\). On \([u_3,u_4]\)
+and \([u_4,u_5]\) the traces lie in \([27.7,28.4]\) and \([35.87,36.3]\),
+respectively. Also require
+\[
+\begin{gathered}
+ 3\le u_0\le4,\qquad 24\le u_3\le25,\qquad 31.97\le u_4\le32,\\
+ 40.3123\le u_5\le40.4314,\qquad 44.441\le s_\ell(u_5+)\le44.709,\\
+ s_\ell(u_4+)-s_\ell(u_4-)\ge7,\qquad
+ s_\ell(u_5+)-s_\ell(u_4+)\le8.84 .
+\end{gathered}
+\]
+
+\paragraph{Tail bounds.}
+Impose \eqref{eq:density} at \(u_i\) for every \(i\ge4\).
+For every \(i\ge5\) write \(S=u_{i-1}\), \(T=u_i\), \(W=u_{i+1}\),
+\(B=s_\ell(S+)\), \(b=s_\ell(T+)\), and
+\[
+ d=b-B,\qquad c=\frac d2-\frac1d\log\left(\frac{\Sbar(S)}{\Sbar(T)}-1\right).
+\]
+The remaining conditions are
+\[
+\begin{aligned}
+ 8.4&\le d\le0.30S,&
+ 4d&\le T\le15d,\\
+ 0.76d&\le T-S\le1.24d,&
+ 0.28d&\le B-S\le0.65d,\\
+ 0.41d&\le b-T\le0.55d,&
+ 0.03T+1.9&\le b-T\le0.056T+3.5,\\
+ r_{g_\ell}(b)&\le0.052(b-T),&
+ 2.6&\le c\le0.38d,\\
+ T&\le15(d-c),&
+ W-T&\ge7.24,\\
+ \Sbar(W)&\le e^{-13.9}\Sbar(T),&
+ W^2-T^2&\ge 50\cdot13.9 .
+\end{aligned}
+\]
+On \([T,W]\) the Lipschitz constant is at most \(0.08/1.85\).
+These conditions apply to both orientations, without assuming that
+their cut sequences coincide.
+
+\clearpage
+\begin{thebibliography}{99}
+\small\raggedright
+\bibitem{wits}
+H.~S. Witsenhausen,
+\href{https://doi.org/10.1137/0306011}{A counterexample in stochastic
+optimum control}, \emph{SIAM Journal on Control} 6 (1968), 131--147.
+\bibitem{ho}
+Y.-C. Ho,
+\href{https://doi.org/10.1109/CDC.2008.4738756}{Review of the
+Witsenhausen problem}, 47th IEEE Conference on Decision and Control,
+2008, 1611--1613.
+\bibitem{papa}
+C.~H. Papadimitriou and J.~N. Tsitsiklis,
+\href{https://doi.org/10.1137/0324038}{Intractable problems in
+control theory}, \emph{SIAM Journal on Control and Optimization} 24 (1986),
+639--654.
+\bibitem{bpz}
+M.~Baglietto, T.~Parisini and R.~Zoppoli,
+\href{https://doi.org/10.1109/9.948480}{Numerical solutions to the
+Witsenhausen counterexample by approximating networks}, \emph{IEEE
+Transactions on Automatic Control} 46 (2001), 1471--1477.
+\bibitem{llh}
+J.~T. Lee, E.~Lau and Y.-C. Ho,
+\href{https://doi.org/10.1109/9.911416}{The Witsenhausen counterexample:
+A hierarchical search approach for nonconvex optimization problems},
+\emph{IEEE Transactions on Automatic Control} 46 (2001), 382--397.
+\bibitem{ajor}
+A.~Ajorlou and A.~Jadbabaie,
+\href{https://doi.org/10.1109/TAC.2020.3016931}{Local optimality of
+almost piecewise-linear quantizers for Witsenhausen's problem},
+\emph{IEEE Transactions on Automatic Control} 66 (2021), 3152--3168.
+\bibitem{grover}
+P.~Grover, S.~Y. Park and A.~Sahai,
+\href{https://doi.org/10.1109/TAC.2013.2257595}{Approximately optimal
+solutions to the finite-dimensional Witsenhausen counterexample},
+\emph{IEEE Transactions on Automatic Control} 58 (2013), 2189--2204.
+\bibitem{wu}
+Y.~Wu and S.~Verd\'u,
+\href{https://doi.org/10.1109/CDC.2011.6160829}{Witsenhausen's
+counterexample: A view from optimal transport theory}, IEEE CDC-ECC,
+2011, 5732--5737.
+\bibitem{zhu}
+Q.~Zhu, \href{https://arxiv.org/abs/2609.18992}{From optimal transport to
+optimal quantization: A variational study of the Witsenhausen
+counterexample}, arXiv:2609.18992, 2026.
+\bibitem{luli}
+Y.~Lu and T.~Li, \href{https://arxiv.org/abs/2610.25853v2}{Linear optimality
+in the Witsenhausen's counterexample},
+arXiv:2610.25853v2, revised 10 December 2026.
+\bibitem{li}
+W.~Li and ChatGPT (OpenAI),
+\href{https://github.com/VictorLiwentao/witsenhausen-counterexample/blob/dec06ee30c4fd47e7fa9406110083f1748aea2f0/paper/witsenhausen.pdf}{Inverse
+thresholds for Witsenhausen's counterexample}, preprint, revised
+13 December 2026, revision \texttt{dec06ee30c4f}.
+\bibitem{ganz}
+D.~Ganz, \href{https://hexagonmath.org/2612.02440v1}{Optimal strategies and
+exact costs in Witsenhausen's counterexample}, Hexagon 2612.02440v1,
+15 December 2026.
+\bibitem{zhang}
+GPT-6.3 Astra (OpenAI) and K.~Zhang,
+\href{https://doi.org/10.5281/zenodo.25402366}{A constructive solution
+to Witsenhausen's counterexample}, Zenodo, v14, 18 December 2026.
+\bibitem{munif}
+H.~Munif, G.~Mergen, V.~S. Varma, S.~Lasaulce and Q.~Zhu,
+\href{https://github.com/hassanmunif/witsenhausen-scalar-certificates/blob/1b02f7f525d75a86cfee5b431821155335940cd3/paper/manuscript.pdf}{Finite
+certificates for the scalar Witsenhausen problem}, preprint,
+16 December 2026.
+\bibitem{quartz}
+T.~Quartz, I.~O. Shevchenko, H.~De Sterck and J.~Liu,
+\href{https://arxiv.org/abs/2612.29310v1}{Optimal transport, signaling
+structure and global bounds for Witsenhausen's counterexample},
+arXiv:2612.29310v1, 17 December 2026, with
+\href{https://github.com/UnicornMayo/witsenhausen-counterexample/tree/0f0d8103cbfe31fa2babbee5d7fe004338ef4ee3}{supplementary
+proofs and verification notes}.
+\end{thebibliography}
+
+\paragraph{Author contributions and disclosure on AI use.}
+I directed this research and set its mathematical objectives. Once the
+first calculations placed the cost of an explicit policy within one
+percent of the minimum, I set out to characterize every policy that
+attains it. I coordinated parallel work on the analysis and computation
+and required end-to-end formal verification of both.
+I used ChatGPT, Claude, and Gemini in this work.
+Lean's kernel independently checks the proofs of the main theorems.
+I take responsibility for the entire paper.
+\end{document}
